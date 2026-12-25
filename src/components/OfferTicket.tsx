@@ -61,11 +61,13 @@ export const OfferTicket = ({ offer, saving, bill }: Props) => {
     bill && saving?.amount && !saving.atMost
       ? { big: inr(saving.amount), small: `${isCashback(offer) ? "back on" : "off"} ${inr(bill)}` }
       : headline(offer);
-  const { percent, cap, min, upTo } = offer.discount;
+  const { percent, cap, min, upTo, partOnly } = offer.discount;
   const limits = [
     min && `On ${inr(min)} or more`,
     offer.onlyOn && `Only on ${offer.onlyOn}`,
-    percent !== undefined && !cap && !upTo && "The bank may cap this, so check the terms",
+    partOnly && "Not off the whole bill",
+    offer.termsUnread && "Conditions couldn't be read, so check the terms",
+    percent !== undefined && !cap && !upTo && !partOnly && !offer.termsUnread && "The bank may cap this, so check the terms",
   ].filter(Boolean);
   const expiry = expiryText(offer);
   return (

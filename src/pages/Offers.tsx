@@ -8,6 +8,7 @@ import { useCity } from "@/lib/places";
 import { canPay, CATEGORIES, daysLeft, inr, isCashback, PAYMENT_NAMES, rankFor, runsIn, useOffers } from "@/lib/offers";
 
 const EVERYTHING = "Everything";
+const MAX_BILL = 1_000_000;
 
 const Offers = () => {
   const query = useOffers();
@@ -18,8 +19,9 @@ const Offers = () => {
   // Food first, unless someone is searching for a name that may be anything.
   const category = params.get("in") ?? (q ? EVERYTHING : "Food & dining");
   const withCode = params.get("code") === "1";
-  const billText = params.get("bill") ?? "";
-  const bill = Number(billText) > 0 ? Math.min(Number(billText), 1_000_000) : undefined;
+  const typed = (params.get("bill") ?? "").replace(/\D/g, "");
+  const billText = typed && String(Math.min(Number(typed), MAX_BILL));
+  const bill = Number(billText) || undefined;
 
   const set = (key: string, value: string) =>
     setParams((p) => {
@@ -52,7 +54,7 @@ const Offers = () => {
     const what = `${inr(saving!.amount)} ${isCashback(offer) ? "cashback" : "off"} at ${offer.merchant}`;
     if (saving!.atMost) return `Up to ${what}. The exact amount depends on the terms.`;
     const { percent, cap } = offer.discount;
-    const unless = percent !== undefined && !cap ? ", unless the terms cap it" : "";
+    const unless = !offer.terms || (percent !== undefined && !cap) ? ", unless the terms limit it" : "";
     return `Best: ${what}, so ${inr(bill! - saving!.amount)} in the end${unless}${offer.onlyOn ? `. Only on ${offer.onlyOn}` : ""}.`;
   };
   const usedPayments = PAYMENT_NAMES.filter((n) => wallet.list.includes(n) || all.some((o) => o.payments.includes(n)));
@@ -134,13 +136,13 @@ const Offers = () => {
         </label>
       </div>
 
-      {!query.isLoading && !query.isError && (
+      {query.data && (
         <p className="mt-6 text-muted-foreground" role="status">
           {shown.length} {shown.length === 1 ? "offer" : "offers"}, {bill ? "biggest saving first" : "ending soonest first"}
         </p>
       )}
       <div className="mt-3 grid gap-4 lg:grid-cols-2">
-        {query.isLoading && Array.from({ length: 6 }, (_, i) => <TicketSkeleton key={i} />)}
+        {query.isPending && Array.from({ length: 6 }, (_, i) => <TicketSkeleton key={i} />)}
         {shown.map(({ offer, saving }) => (
           <OfferTicket key={offer.id} offer={offer} saving={saving} bill={bill} />
         ))}

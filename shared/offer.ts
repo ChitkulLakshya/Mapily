@@ -7,6 +7,8 @@ export interface Discount {
   min?: number;
   /** The percentage is a best case ("up to 50% off"), so no exact saving can be worked out. */
   upTo?: boolean;
+  /** It comes off one part of the bill, such as jewellery making charges, so no saving can be worked out. */
+  partOnly?: boolean;
 }
 
 export const CATEGORIES = ["Food & dining", "Groceries", "Shopping", "Electronics", "Travel", "Entertainment", "Health", "Other"] as const;
@@ -36,6 +38,8 @@ export interface Offer {
   onlyOn?: string;
   /** Conditions from the offer's own page, in the source's words. */
   terms?: string[];
+  /** The offer's own page could not be read, so limits may be missing here. */
+  termsUnread?: boolean;
   /** Last valid day in India, as YYYY-MM-DD. */
   validTill?: string;
   fetchedAt: string;
@@ -177,6 +181,8 @@ export function readDiscount(text: string): Discount {
     if (/up\s?to\s*$/i.test(text.slice(0, pct.index)) || /\/\s*flat\b/i.test(text)) d.upTo = true;
   }
 
+  if (/\b(?:making|convenience|delivery|processing) (?:charges?|fees?)\b/i.test(text)) d.partOnly = true;
+
   const cap = text.match(CAP) ?? text.match(BARE_CAP);
   if (cap) d.cap = num(cap[1]);
 
@@ -270,10 +276,10 @@ export interface Saving {
 }
 
 /** What an offer takes off a bill, or undefined when its terms give no figure to work with. */
-export function savingOn(bill: number, { percent, flat, cap, min, upTo }: Discount): Saving | undefined {
+export function savingOn(bill: number, { percent, flat, cap, min, upTo, partOnly }: Discount): Saving | undefined {
   // "Up to ₹150 off on ₹600 or more" is worth showing as a ceiling. Without the minimum it could mean anything.
   const ceiling = percent === undefined && flat === undefined && cap !== undefined && min !== undefined;
-  if (upTo || (percent === undefined && flat === undefined && !ceiling)) return undefined;
+  if (upTo || partOnly || (percent === undefined && flat === undefined && !ceiling)) return undefined;
   if (min && bill < min) return { amount: 0, short: min - bill };
   if (ceiling) return { amount: Math.min(cap, bill), short: 0, atMost: true };
   const raw = percent !== undefined ? (bill * percent) / 100 : flat!;

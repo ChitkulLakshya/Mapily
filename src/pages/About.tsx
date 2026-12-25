@@ -53,8 +53,9 @@ const About = () => {
       <section className="space-y-3">
         <h2 className="text-2xl font-bold">What stays private</h2>
         <p>
-          Saved places and the payment methods you pick stay in this browser. Your location is only used on your device to sort
-          places by distance.
+          Saved places and the payment methods you pick stay in this browser. Your location is never sent to
+          Mapily. If you use "Near me", places are sorted on your device and the map opens where you are, so OpenStreetMap, which
+          sends the map images, can tell roughly which area you are viewing.
         </p>
       </section>
     </div>

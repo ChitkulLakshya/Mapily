@@ -22,6 +22,17 @@ const NOT_A_BRAND = /^(emi offers|debit card|credit card|travel|shopping|dining|
 /** Some fields arrive with markup in them. */
 const plain = (s: string) => tidy(s.replace(/<[^>]*>/g, " "));
 
+/** "Credit, Debit Cards & Net Banking" → "ICICI Bank credit card, debit card or net banking". */
+function payWith(text: string): string {
+  const ways = [
+    /credit(?! card emi)/i.test(text) && "credit card",
+    /debit/i.test(text) && "debit card",
+    /\bemi\b/i.test(text) && "credit card EMI",
+    /net\s?banking/i.test(text) && "net banking",
+  ].filter(Boolean);
+  return `ICICI Bank ${ways.join(", ").replace(/, ([^,]*)$/, " or $1") || "card"}`;
+}
+
 export function parseIcici(json: string): RawOffer[] {
   const { cards } = JSON.parse(json) as { cards: IciciCard[] };
   return cards.map((c) => {
@@ -35,11 +46,7 @@ export function parseIcici(json: string): RawOffer[] {
       categoryHint: c.categoryLink.split("/").pop(),
       code: /^[A-Z0-9]{4,20}$/.test(c.offerPromoCode) ? c.offerPromoCode : undefined,
       payments: ["ICICI Bank"],
-      payWith: /credit card/i.test(c.offerPromoCodeText) && !/debit/i.test(c.offerPromoCodeText)
-        ? "ICICI Bank credit card"
-        : /debit card/i.test(c.offerPromoCodeText) && !/credit/i.test(c.offerPromoCodeText)
-          ? "ICICI Bank debit card"
-          : "ICICI Bank card",
+      payWith: payWith(`${c.offerPromoCodeText} ${c.offerPromoCode}`),
       validFrom: c.startDate.slice(0, 10),
       validTill: c.endDate.slice(0, 10),
       url: new URL(c.pagePath, site).href,
@@ -51,5 +58,5 @@ export const icici: Source = {
   id: "icici",
   name: "ICICI Bank",
   url: `${site}/offers`,
-  read: async () => parseIcici(await readPage(list, "application/json")),
+  read: async (signal) => parseIcici(await readPage(list, signal, "application/json")),
 };

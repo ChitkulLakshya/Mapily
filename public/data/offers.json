@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T07:09:14.839Z",
+ "generatedAt": "2026-12-25T07:26:36.895Z",
  "offers": [
   {
    "id": "829ae5634bcf",
@@ -17,7 +17,7 @@
     "cap": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "335370420241",
@@ -36,7 +36,7 @@
     "cap": 1000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "46e7e9800af5",
@@ -60,7 +60,7 @@
     "The offer is valid once per user and once per card during the offer period"
    ],
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "478a8cc61489",
@@ -79,7 +79,7 @@
     "cap": 6500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "c49e49ac0d4d",
@@ -98,7 +98,7 @@
     "cap": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "754d18a7f2e4",
@@ -117,7 +117,7 @@
     "cap": 12000
    },
    "validTill": "2027-02-03",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "2935e39a94fe",
@@ -136,7 +136,7 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "1345290df52b",
@@ -155,7 +155,7 @@
     "cap": 1500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "b13970ef064f",
@@ -174,7 +174,7 @@
     "cap": 1000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "38a81aa81c0e",
@@ -193,7 +193,7 @@
     "cap": 7000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "fbbfd4f6a122",
@@ -212,7 +212,7 @@
     "cap": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "3706e6ffe3e1",
@@ -231,7 +231,7 @@
     "cap": 3000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "a9c9e2f509c1",
@@ -249,7 +249,7 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "9726ee1d858c",
@@ -274,7 +274,7 @@
     "To avail an EMI plan, the bill total must be paid in full while placing the order."
    ],
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "e1b7906c2547",
@@ -293,7 +293,7 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "fc6a4b97f389",
@@ -311,7 +311,7 @@
     "cap": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "935529126293",
@@ -330,7 +330,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "91092f82b7b5",
@@ -349,7 +349,7 @@
     "cap": 2000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "95a062456a3e",
@@ -365,7 +365,7 @@
    "category": "Shopping",
    "discount": {},
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "c025698eafaa",
@@ -384,7 +384,7 @@
     "percent": 20
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "c824a29d72ef",
@@ -401,7 +401,7 @@
    "category": "Travel",
    "discount": {},
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "658b172b3d86",
@@ -420,7 +420,7 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "60a9cc6d8389",
@@ -440,7 +440,7 @@
     "flat": 500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "8b2b7966697e",
@@ -459,7 +459,7 @@
     "cap": 7500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "16630f1b7d0b",
@@ -479,7 +479,7 @@
     "flat": 400
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "67f2cb1ee5c6",
@@ -499,7 +499,7 @@
     "flat": 500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "a181aaa5fa7c",
@@ -517,7 +517,7 @@
     "cap": 12500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "07be4a79dbd6",
@@ -536,7 +536,7 @@
     "cap": 15000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "8b6e4fad307f",
@@ -555,7 +555,7 @@
     "cap": 6299
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "317f830b2699",
@@ -575,7 +575,7 @@
     "min": 30000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "23bb7cc314af",
@@ -593,7 +593,7 @@
     "cap": 3500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "4da064df5891",
@@ -612,7 +612,7 @@
     "cap": 8000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "321f24e8b6ee",
@@ -631,7 +631,7 @@
     "cap": 20000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "1b78d14748ab",
@@ -650,7 +650,7 @@
     "cap": 4000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "a69fe97a6543",
@@ -670,7 +670,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "1fb5ba2e84f1",
@@ -689,7 +689,7 @@
     "min": 999
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "2a0a3c9e88ee",
@@ -708,7 +708,7 @@
     "cap": 4500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "99e8fb2f5bc1",
@@ -727,7 +727,7 @@
     "cap": 3000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "fdf92f7fe149",
@@ -746,7 +746,7 @@
     "cap": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "3c8562ff0c51",
@@ -762,7 +762,7 @@
    "category": "Travel",
    "discount": {},
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "0267b75b3d54",
@@ -780,7 +780,7 @@
     "cap": 18000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "12af42973584",
@@ -799,7 +799,7 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "e2822ac58a87",
@@ -818,7 +818,7 @@
     "cap": 26000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "6fd7ace5a291",
@@ -837,7 +837,7 @@
     "cap": 27500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "4cacb106d0ec",
@@ -856,7 +856,7 @@
     "cap": 8000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "15eadb657c37",
@@ -875,7 +875,7 @@
     "cap": 1200
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "218e81d821df",
@@ -894,7 +894,7 @@
     "cap": 20000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "e8d90eceadb6",
@@ -913,7 +913,7 @@
     "cap": 9000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "0870897a3ef6",
@@ -932,7 +932,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "68bf775f1cd9",
@@ -951,7 +951,7 @@
     "cap": 4000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "790d29a9a156",
@@ -971,7 +971,7 @@
     "cap": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "72b82d13b727",
@@ -990,7 +990,7 @@
     "min": 40000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "02bfe5bccb12",
@@ -1009,7 +1009,7 @@
     "percent": 25
    },
    "validTill": "2027-07-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "0f5acfa87ada",
@@ -1028,7 +1028,7 @@
     "percent": 15
    },
    "validTill": "2027-07-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "046bdb52d9dd",
@@ -1048,7 +1048,7 @@
     "flat": 500
    },
    "validTill": "2027-07-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "203a636c4c47",
@@ -1067,7 +1067,7 @@
     "cap": 500
    },
    "validTill": "2027-07-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "7c391499ff1f",
@@ -1091,7 +1091,7 @@
     "The coupon code to avail this offer is INES30."
    ],
    "validTill": "2027-07-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "9fbd3803e8d1",
@@ -1110,7 +1110,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "8fdfa96659aa",
@@ -1129,7 +1129,7 @@
     "percent": 15
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "395a74211124",
@@ -1148,7 +1148,7 @@
     "cap": 1250
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "f523c06a750d",
@@ -1167,7 +1167,7 @@
     "percent": 20
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "6c47bb5f5a24",
@@ -1186,7 +1186,7 @@
     "cap": 500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "5d4ca51ce8e2",
@@ -1206,7 +1206,7 @@
     "cap": 20000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "ef618db7b453",
@@ -1227,7 +1227,7 @@
     "The coupon code to avail this offer is ADNETOUSP."
    ],
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "3f59d0ff4cab",
@@ -1244,7 +1244,7 @@
    "category": "Health",
    "discount": {},
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "09c83cda8aa2",
@@ -1264,7 +1264,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "fc65f4da2d60",
@@ -1283,7 +1283,7 @@
     "percent": 28
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "94b525973542",
@@ -1301,7 +1301,7 @@
    "category": "Travel",
    "discount": {},
    "validTill": "2027-03-18",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "5888d91bea99",
@@ -1318,10 +1318,11 @@
    "category": "Shopping",
    "discount": {
     "percent": 50,
-    "upTo": true
+    "upTo": true,
+    "partOnly": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "23967cb55e62",
@@ -1339,7 +1340,7 @@
    "category": "Travel",
    "discount": {},
    "validTill": "2027-03-18",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "634a1b9eadf2",
@@ -1358,7 +1359,7 @@
     "percent": 12
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "bdbd10d7ff4b",
@@ -1378,7 +1379,7 @@
     "flat": 150
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "868f2590dc8d",
@@ -1397,7 +1398,7 @@
     "flat": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "f7356ea78637",
@@ -1417,7 +1418,7 @@
     "flat": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "2d7c9fc1f124",
@@ -1437,7 +1438,7 @@
     "cap": 11000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "c8eca01d87bb",
@@ -1456,7 +1457,7 @@
     "percent": 18
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "d194fc1d33f3",
@@ -1474,7 +1475,7 @@
     "cap": 15000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "7fa35cad0ae2",
@@ -1494,7 +1495,7 @@
     "flat": 1000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "919cc8e1b552",
@@ -1513,7 +1514,7 @@
     "percent": 20
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "3acc2d83734a",
@@ -1531,7 +1532,7 @@
     "percent": 10
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "40f5c6816556",
@@ -1550,7 +1551,7 @@
     "flat": 500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "7a1227bc971d",
@@ -1570,7 +1571,7 @@
     "min": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "006214ad8b8e",
@@ -1596,7 +1597,7 @@
     "The offer is valid only at select KFC stores and subject to store operating hours."
    ],
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "ecd6cbd18926",
@@ -1612,7 +1613,7 @@
    "category": "Shopping",
    "discount": {},
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "5b3359efe129",
@@ -1630,7 +1631,7 @@
     "flat": 3000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "690eb782a1ea",
@@ -1649,7 +1650,7 @@
     "percent": 25
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "7be99ece3e92",
@@ -1668,7 +1669,7 @@
     "percent": 10
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "9a39c8ca762b",
@@ -1690,7 +1691,7 @@
     "Simply ask for this offer before the bill is generated and pay with your Axis Bank Mastercard card."
    ],
    "validTill": "2026-12-30",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "f6476f00331a",
@@ -1708,7 +1709,7 @@
     "percent": 35
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "16402d33deb3",
@@ -1728,7 +1729,7 @@
     "cap": 150
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "f1c832d2d505",
@@ -1747,7 +1748,7 @@
     "flat": 1000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "311dd22b1b8e",
@@ -1767,7 +1768,7 @@
     "flat": 2000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "34c69c69d0b9",
@@ -1786,7 +1787,7 @@
     "cap": 4000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "df2f52d6d32d",
@@ -1805,7 +1806,7 @@
     "percent": 10
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "4218b7fd6a4f",
@@ -1824,7 +1825,7 @@
     "flat": 500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "c201e39b6266",
@@ -1852,7 +1853,7 @@
     "The offer is applicable only on Saturdays."
    ],
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "3845ac94ebee",
@@ -1870,7 +1871,7 @@
     "cap": 15000
    },
    "validTill": "2026-12-26",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "81c5387e20f7",
@@ -1888,7 +1889,7 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "fb11ac4b1c33",
@@ -1909,7 +1910,7 @@
     "cap": 3000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "1dfebd3e6f2f",
@@ -1928,7 +1929,7 @@
     "upTo": true
    },
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "f2576a3aeacf",
@@ -1947,7 +1948,7 @@
     "min": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "71a85d270bed",
@@ -1967,7 +1968,7 @@
     "min": 1299
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "d56ab0d973bb",
@@ -1986,7 +1987,7 @@
     "min": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "05f327154d08",
@@ -2006,7 +2007,7 @@
     "cap": 20000
    },
    "validTill": "2026-12-30",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "263196eb9528",
@@ -2025,7 +2026,7 @@
     "percent": 1.5
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "125590be49fa",
@@ -2044,7 +2045,7 @@
     "percent": 10
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "afdd5e497311",
@@ -2063,7 +2064,7 @@
     "flat": 500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "63e678c9559e",
@@ -2082,7 +2083,7 @@
     "upTo": true
    },
    "validTill": "2027-03-01",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "befe683c89ad",
@@ -2101,7 +2102,7 @@
     "percent": 8
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "2d00b6f185a5",
@@ -2121,7 +2122,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "2a2265b6eac4",
@@ -2136,10 +2137,11 @@
    "payWith": "Axis Bank credit or debit card",
    "category": "Shopping",
    "discount": {
-    "percent": 20
+    "percent": 20,
+    "partOnly": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "30a63573dfc8",
@@ -2158,7 +2160,7 @@
     "percent": 10
    },
    "validTill": "2027-07-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "80a168a1af03",
@@ -2180,7 +2182,7 @@
     "Get ₹1,000* off & more across 10,000+ restaurants via EazyDiner only with eligible Axis Bank credit & debit cards."
    ],
    "validTill": "2027-01-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "27f6b470f06f",
@@ -2209,7 +2211,7 @@
     "The offer is applicable only on Saturdays."
    ],
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "bc859cd2dca6",
@@ -2238,7 +2240,7 @@
     "The offer is valid only on Axis Bank credit cards on American Express network."
    ],
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "59802178e3f1",
@@ -2266,7 +2268,7 @@
     "The offer is applicable only on Saturdays."
    ],
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "ebdd5771fa46",
@@ -2286,7 +2288,7 @@
     "min": 1200
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "6912f50d9731",
@@ -2306,7 +2308,7 @@
     "flat": 500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "7c53ea706c30",
@@ -2325,7 +2327,7 @@
     "cap": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "ca5d5f4ec691",
@@ -2343,7 +2345,25 @@
     "cap": 22000
    },
    "validTill": "2027-01-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "5679890ca613",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Spencers-21dec26.page",
+   "title": "5% Instant Discount at Spencers",
+   "merchant": "Spencers",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Groceries",
+   "discount": {
+    "percent": 5
+   },
+   "validTill": "2027-01-03",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "c03e603a6277",
@@ -2364,25 +2384,7 @@
     "cap": 12000
    },
    "validTill": "2027-01-03",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
-  },
-  {
-   "id": "5679890ca613",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Spencers-21dec26.page",
-   "title": "5% Instant Discount at Spencers",
-   "merchant": "Spencers",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Groceries",
-   "discount": {
-    "percent": 5
-   },
-   "validTill": "2027-01-03",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "a889227751ce",
@@ -2400,7 +2402,7 @@
     "cap": 15000
    },
    "validTill": "2027-01-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "422e3491d56f",
@@ -2418,7 +2420,7 @@
     "percent": 5
    },
    "validTill": "2027-01-04",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "6b35d3c52f0e",
@@ -2436,7 +2438,7 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "fa507fbb6d28",
@@ -2454,7 +2456,7 @@
     "percent": 5
    },
    "validTill": "2027-02-01",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "c131e832571f",
@@ -2472,7 +2474,7 @@
     "percent": 5
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "abd7c093685b",
@@ -2490,7 +2492,7 @@
     "cap": 7500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "aee5ba659300",
@@ -2508,7 +2510,7 @@
     "percent": 10
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "d899a157461e",
@@ -2526,7 +2528,7 @@
     "percent": 10
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "982f1cbc0da3",
@@ -2544,7 +2546,7 @@
     "flat": 200
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "00bb689295ab",
@@ -2562,7 +2564,7 @@
     "flat": 100
    },
    "validTill": "2026-12-27",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "4e6c6f28eaa1",
@@ -2581,7 +2583,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "7bd9c14a7667",
@@ -2600,7 +2602,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "28088f9da534",
@@ -2616,213 +2618,7 @@
    "category": "Entertainment",
    "discount": {},
    "validTill": "2027-01-15",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
-  },
-  {
-   "id": "07801061904e",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=OPPO-dec26.page",
-   "title": "Instant discount Up to ₹20,000 per card at OPPO",
-   "merchant": "OPPO",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Electronics",
-   "discount": {
-    "cap": 20000
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
-  },
-  {
-   "id": "489de70c07d0",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=VIVO-dec26.page",
-   "title": "10% Instant Discount / Flat discount at vivo",
-   "merchant": "vivo",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Electronics",
-   "discount": {
-    "percent": 10,
-    "upTo": true
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
-  },
-  {
-   "id": "0cb2ca22974d",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=samsung-cd-dec26.page",
-   "title": "Up to 27.5% Instant Discount at Samsung",
-   "merchant": "Samsung",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Electronics",
-   "discount": {
-    "percent": 27.5,
-    "upTo": true
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
-  },
-  {
-   "id": "d929d87355f8",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Lloyd-dec26.page",
-   "title": "Up to 25% Instant Discount at Lloyd",
-   "merchant": "Lloyd",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Electronics",
-   "discount": {
-    "percent": 25,
-    "upTo": true
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
-  },
-  {
-   "id": "bedf5d019156",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=LG-dec26.page",
-   "title": "Up to 26% Instant discount at LG",
-   "merchant": "LG",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Electronics",
-   "discount": {
-    "percent": 26,
-    "upTo": true
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
-  },
-  {
-   "id": "923a001e82f7",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=nothing-dec26.page",
-   "title": "Up to 6,000 Instant Discount at Nothing",
-   "merchant": "Nothing",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Electronics",
-   "discount": {
-    "cap": 6000
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
-  },
-  {
-   "id": "74f90e5c4df8",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Xiaomi-dec26.page",
-   "title": "Up to ₹10,000 Instant discount at Xiaomi",
-   "merchant": "Xiaomi",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Electronics",
-   "discount": {
-    "cap": 10000
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
-  },
-  {
-   "id": "8e3a02b227c2",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Panasonic-dec26.page",
-   "title": "Up to 12.50% Instant Discount at Panasonic",
-   "merchant": "Panasonic",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Electronics",
-   "discount": {
-    "percent": 12.5,
-    "upTo": true
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
-  },
-  {
-   "id": "1a3406dc5a69",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Godrej-dec26.page",
-   "title": "Up to 20% Instant discount at Godrej",
-   "merchant": "Godrej",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Electronics",
-   "discount": {
-    "percent": 20,
-    "upTo": true
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
-  },
-  {
-   "id": "d93705b970cf",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=sony-dec26.page",
-   "title": "Up to 10% Instant Discount at Sony",
-   "merchant": "Sony",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Electronics",
-   "discount": {
-    "percent": 10,
-    "upTo": true
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
-  },
-  {
-   "id": "485916e1d6d2",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Lenovo-dec26.page",
-   "title": "Up to 10% Instant Cashback at Lenovo",
-   "merchant": "Lenovo",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Electronics",
-   "discount": {
-    "percent": 10,
-    "upTo": true
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "e11fc4480084",
@@ -2841,7 +2637,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "3b081a626431",
@@ -2860,7 +2656,213 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "8e3a02b227c2",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Panasonic-dec26.page",
+   "title": "Up to 12.50% Instant Discount at Panasonic",
+   "merchant": "Panasonic",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 12.5,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "1a3406dc5a69",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Godrej-dec26.page",
+   "title": "Up to 20% Instant discount at Godrej",
+   "merchant": "Godrej",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 20,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "d93705b970cf",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=sony-dec26.page",
+   "title": "Up to 10% Instant Discount at Sony",
+   "merchant": "Sony",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "bedf5d019156",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=LG-dec26.page",
+   "title": "Up to 26% Instant discount at LG",
+   "merchant": "LG",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 26,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "485916e1d6d2",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Lenovo-dec26.page",
+   "title": "Up to 10% Instant Cashback at Lenovo",
+   "merchant": "Lenovo",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "0cb2ca22974d",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=samsung-cd-dec26.page",
+   "title": "Up to 27.5% Instant Discount at Samsung",
+   "merchant": "Samsung",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 27.5,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "d929d87355f8",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Lloyd-dec26.page",
+   "title": "Up to 25% Instant Discount at Lloyd",
+   "merchant": "Lloyd",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 25,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "923a001e82f7",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=nothing-dec26.page",
+   "title": "Up to 6,000 Instant Discount at Nothing",
+   "merchant": "Nothing",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "cap": 6000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "07801061904e",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=OPPO-dec26.page",
+   "title": "Instant discount Up to ₹20,000 per card at OPPO",
+   "merchant": "OPPO",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "cap": 20000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "489de70c07d0",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=VIVO-dec26.page",
+   "title": "10% Instant Discount / Flat discount at vivo",
+   "merchant": "vivo",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "74f90e5c4df8",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Xiaomi-dec26.page",
+   "title": "Up to ₹10,000 Instant discount at Xiaomi",
+   "merchant": "Xiaomi",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "cap": 10000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "c0ce9c8e0dc0",
@@ -2879,7 +2881,7 @@
     "upTo": true
    },
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "052f292ebbdb",
@@ -2897,7 +2899,7 @@
     "percent": 20
    },
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "276854ca4e20",
@@ -2915,7 +2917,7 @@
     "percent": 20
    },
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "8bb62719e388",
@@ -2934,7 +2936,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "03f92555c85b",
@@ -2951,7 +2953,7 @@
    "category": "Electronics",
    "discount": {},
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "9167641c7c83",
@@ -2971,7 +2973,7 @@
     "cap": 15000
    },
    "validTill": "2027-01-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "2d2af43731de",
@@ -2990,7 +2992,7 @@
     "min": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "cad4dabdbb32",
@@ -3010,7 +3012,7 @@
     "flat": 1100
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "1f1d4e050768",
@@ -3030,7 +3032,7 @@
     "cap": 1000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "d8def9a50005",
@@ -3049,7 +3051,7 @@
     "percent": 10
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "76bafd1209c6",
@@ -3068,7 +3070,7 @@
     "percent": 10
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "0ee100de4809",
@@ -3085,7 +3087,7 @@
    "category": "Food & dining",
    "discount": {},
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "e26b74353eb9",
@@ -3105,7 +3107,7 @@
     "cap": 2500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "10cd8fa826ee",
@@ -3125,7 +3127,7 @@
     "cap": 15000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "4fe179435c27",
@@ -3145,7 +3147,7 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "6eeb7a3a1cf9",
@@ -3165,7 +3167,7 @@
     "cap": 2000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "a96da715e10f",
@@ -3186,7 +3188,7 @@
     "min": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "823f05f978c3",
@@ -3206,7 +3208,7 @@
     "cap": 3000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "f16bc59f3da9",
@@ -3227,7 +3229,7 @@
     "min": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "31ec70b76fa8",
@@ -3247,7 +3249,7 @@
     "cap": 100
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "9c198a5258f8",
@@ -3260,13 +3262,13 @@
    "payments": [
     "ICICI Bank"
    ],
-   "payWith": "ICICI Bank credit card",
+   "payWith": "ICICI Bank credit card or credit card EMI",
    "category": "Electronics",
    "discount": {
     "cap": 15000
    },
    "validTill": "2026-12-26",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "a931d21e4660",
@@ -3283,7 +3285,7 @@
    "category": "Electronics",
    "discount": {},
    "validTill": "2026-12-26",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "ee5c1b0d0265",
@@ -3296,13 +3298,13 @@
    "payments": [
     "ICICI Bank"
    ],
-   "payWith": "ICICI Bank card",
+   "payWith": "ICICI Bank credit card, debit card or net banking",
    "category": "Other",
    "discount": {
     "percent": 20
    },
    "validTill": "2027-04-30",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "3ccf0dedee09",
@@ -3315,13 +3317,13 @@
    "payments": [
     "ICICI Bank"
    ],
-   "payWith": "ICICI Bank card",
+   "payWith": "ICICI Bank credit card or debit card",
    "category": "Travel",
    "discount": {
     "percent": 10
    },
    "validTill": "2027-12-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "530cd93417b1",
@@ -3334,13 +3336,13 @@
    "payments": [
     "ICICI Bank"
    ],
-   "payWith": "ICICI Bank card",
+   "payWith": "ICICI Bank credit card, debit card or net banking",
    "category": "Shopping",
    "discount": {
     "percent": 20
    },
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "aaf6997523fb",
@@ -3353,14 +3355,14 @@
    "payments": [
     "ICICI Bank"
    ],
-   "payWith": "ICICI Bank card",
+   "payWith": "ICICI Bank credit card, debit card or net banking",
    "category": "Other",
    "discount": {
     "percent": 75,
     "upTo": true
    },
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-25T07:09:14.839Z"
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
   }
  ],
  "sources": [
@@ -3370,7 +3372,7 @@
    "url": "https://www.axis.bank.in/offers",
    "state": "live",
    "count": 119,
-   "checkedAt": "2026-12-25T07:09:14.839Z"
+   "checkedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "sbi-card",
@@ -3378,7 +3380,7 @@
    "url": "https://www.sbicard.com/en/personal/offers.page",
    "state": "live",
    "count": 33,
-   "checkedAt": "2026-12-25T07:09:14.839Z"
+   "checkedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "hsbc",
@@ -3386,7 +3388,7 @@
    "url": "https://www.hsbc.bank.in/credit-cards/offers/",
    "state": "live",
    "count": 16,
-   "checkedAt": "2026-12-25T07:09:14.839Z"
+   "checkedAt": "2026-12-25T07:26:36.895Z"
   },
   {
    "id": "icici",
@@ -3394,7 +3396,7 @@
    "url": "https://www.icici.bank.in/offers",
    "state": "live",
    "count": 6,
-   "checkedAt": "2026-12-25T07:09:14.839Z"
+   "checkedAt": "2026-12-25T07:26:36.895Z"
   }
  ]
 }

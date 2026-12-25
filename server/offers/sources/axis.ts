@@ -23,6 +23,13 @@ function payWith(tags: string): string {
   return ["Axis Bank", network, [card, emi].filter(Boolean).join(" or ") || "card"].filter(Boolean).join(" ");
 }
 
+/** Detail pages get fetched, so only links within the bank's own site count. */
+function ownPage(href: string): string | undefined {
+  if (!href) return undefined;
+  const page = new URL(href, url);
+  return page.origin === new URL(url).origin ? page.href : undefined;
+}
+
 export function parseAxis(html: string): RawOffer[] {
   const $ = cheerio.load(html);
   return $(".compare-card")
@@ -43,7 +50,7 @@ export function parseAxis(html: string): RawOffer[] {
         payments: ["Axis Bank"],
         payWith: payWith(text(".span-cont")),
         validTill: readDate(text(".valid-date-cont")),
-        url: href ? new URL(href, url).href : undefined,
+        url: ownPage(href),
       };
     });
 }
@@ -58,13 +65,15 @@ export function parseAxisTerms(html: string): string[] {
  * The list leaves out minimum bills, weekdays and codes. Those are on each offer's page,
  * which is read only for food and groceries so the bank isn't asked for 100+ pages at a time.
  */
-async function withTerms(offer: RawOffer): Promise<RawOffer> {
+async function withTerms(offer: RawOffer, signal: AbortSignal): Promise<RawOffer> {
   const category = categoryOf(`${offer.merchant} ${offer.title}`, offer.categoryHint);
-  if (!offer.url || (category !== "Food & dining" && category !== "Groceries")) return offer;
+  if (category !== "Food & dining" && category !== "Groceries") return offer;
+  if (!offer.url) return { ...offer, termsUnread: true };
   try {
-    return { ...offer, terms: parseAxisTerms(await readPage(offer.url)) };
+    const terms = parseAxisTerms(await readPage(offer.url, signal));
+    return { ...offer, terms, termsUnread: !terms.length || undefined };
   } catch {
-    return offer; // Still a real offer; the ticket links to the full terms.
+    return { ...offer, termsUnread: true }; // Still a real offer, but its limits are unknown.
   }
 }
 
@@ -72,5 +81,5 @@ export const axis: Source = {
   id: "axis",
   name: "Axis Bank",
   url,
-  read: async () => Promise.all(parseAxis(await readPage(url)).map(withTerms)),
+  read: async (signal) => Promise.all(parseAxis(await readPage(url, signal)).map((o) => withTerms(o, signal))),
 };

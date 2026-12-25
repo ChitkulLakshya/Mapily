@@ -1,5 +1,5 @@
 import { Dices, List, LocateFixed, Map as MapIcon, Search } from "lucide-react";
-import { lazy, Suspense, useCallback, useDeferredValue, useEffect, useMemo, useState } from "react";
+import { lazy, Suspense, useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { toast } from "sonner";
 import { PlaceRow } from "@/components/PlaceRow";
@@ -72,7 +72,18 @@ const Places = () => {
     setLimit(PAGE);
     setActive(undefined);
   }, [found]);
-  useEffect(() => setMe(undefined), [city.id]);
+  // A location or area belongs to the city it was chosen in.
+  const cityNow = useRef(city.id);
+  useEffect(() => {
+    if (cityNow.current === city.id) return;
+    cityNow.current = city.id;
+    setMe(undefined);
+    setLocating(false);
+    setParams((p) => {
+      p.delete("area");
+      return p;
+    }, { replace: true });
+  }, [city.id, setParams]);
 
   const locate = () => {
     if (me) return setMe(undefined);
@@ -80,12 +91,14 @@ const Places = () => {
     setLocating(true);
     navigator.geolocation.getCurrentPosition(
       ({ coords }) => {
+        if (cityNow.current !== city.id) return;
         setLocating(false);
         const here: [number, number] = [coords.latitude, coords.longitude];
         if (distanceKm(here, city.centre) > 60) return void toast.error(`You seem to be outside ${city.name}`);
         setMe(here);
       },
       () => {
+        if (cityNow.current !== city.id) return;
         setLocating(false);
         toast.error("Your location isn't available. Allow it in your browser, or pick an area instead.");
       },

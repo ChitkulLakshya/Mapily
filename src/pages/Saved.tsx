@@ -5,16 +5,36 @@ import { CITIES, usePlaces } from "@/lib/places";
 
 const CityList = ({ city, name, ids }: { city: string; name: string; ids: string[] }) => {
   const query = usePlaces(city);
+  const [saved, setSaved] = useSavedPlaces();
   const places = query.data?.places.filter((p) => ids.includes(p.id)) ?? [];
+  const gone = query.data ? ids.filter((id) => !query.data.places.some((p) => p.id === id)) : [];
+  const removeGone = () => setSaved(Object.fromEntries(Object.entries(saved).filter(([id]) => !gone.includes(id))));
+  const button = "min-h-10 font-semibold underline underline-offset-4";
   return (
     <section className="mt-8">
       <h2 className="text-2xl font-bold">{name}</h2>
       <ul className="mt-2 border-t">
-        {query.isLoading && <li className="my-3 h-24 animate-pulse rounded-lg bg-muted" />}
+        {query.isPending && <li className="my-3 h-24 animate-pulse rounded-lg bg-muted" />}
         {places.map((p) => (
           <PlaceRow key={p.id} place={p} city={city} />
         ))}
       </ul>
+      {query.isError && (
+        <p className="mt-3">
+          These places couldn't be loaded.{" "}
+          <button type="button" className={button} onClick={() => query.refetch()}>
+            Try again
+          </button>
+        </p>
+      )}
+      {gone.length > 0 && (
+        <p className="mt-3">
+          {gone.length === 1 ? "1 saved place is" : `${gone.length} saved places are`} no longer listed.{" "}
+          <button type="button" className={button} onClick={removeGone}>
+            Remove
+          </button>
+        </p>
+      )}
     </section>
   );
 };

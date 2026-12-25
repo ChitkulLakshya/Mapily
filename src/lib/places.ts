@@ -68,8 +68,11 @@ export function kindLabel(kind: string): string {
     (w) => w[0].toUpperCase() + w.slice(1)).replace(/^./, (c) => c.toUpperCase());
 }
 
+/** Without an address, a name alone could lead to another branch, so the exact point is used. */
 export const directionsUrl = (p: Place) =>
-  `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent([p.name, p.address, p.area].filter(Boolean).join(", "))}`;
+  `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(
+    p.address ? [p.name, p.address, p.area].filter(Boolean).join(", ") : `${p.lat},${p.lng}`,
+  )}`;
 
 export const mapsUrl = (p: Place) =>
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${p.name} ${p.lat},${p.lng}`)}`;

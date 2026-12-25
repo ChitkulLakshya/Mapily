@@ -35,4 +35,4 @@ export function parseHsbc(html: string): RawOffer[] {
   return offers;
 }
 
-export const hsbc: Source = { id: "hsbc", name: "HSBC India", url, read: async () => parseHsbc(await readPage(url)) };
+export const hsbc: Source = { id: "hsbc", name: "HSBC India", url, read: async (signal) => parseHsbc(await readPage(url, signal)) };

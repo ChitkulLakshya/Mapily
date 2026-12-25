@@ -8,7 +8,8 @@ export interface Source {
   name: string;
   /** The page a person would open to see these offers. */
   url: string;
-  read(): Promise<RawOffer[]>;
+  /** Should stop and reject once the signal fires. */
+  read(signal: AbortSignal): Promise<RawOffer[]>;
 }
 
 /** What a source reads off a page. Anything left out is worked out from the text. */
@@ -26,6 +27,7 @@ export interface RawOffer {
   validTill?: string;
   /** Conditions from the offer's own page. */
   terms?: string[];
+  termsUnread?: boolean;
   /** City names as the source writes them. Empty or missing means everywhere. */
   cities?: string[];
 }
@@ -121,6 +123,7 @@ export function toOffer(source: Source, raw: RawOffer, fetchedAt: string): Offer
     discount,
     onlyOn: readOnlyOn(text),
     terms: terms?.length ? terms.slice(0, 8) : undefined,
+    termsUnread: raw.termsUnread,
     validTill: raw.validTill ?? readExpiry(text),
     fetchedAt,
   };

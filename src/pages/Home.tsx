@@ -12,7 +12,7 @@ function pickOffers(offers: Offer[]): Offer[] {
   const figure = ({ discount: d }: Offer) => (d.percent ?? d.flat ?? d.cap) !== undefined;
   const value = (o: Offer) => (o.category === "Food & dining" ? 0 : o.category === "Groceries" ? 4000 : 8000) + (figure(o) ? 0 : 1000);
   const sorted = [...offers].sort((a, b) => value(a) + (daysLeft(a) ?? 400) - value(b) - (daysLeft(b) ?? 400));
-  return [...new Map(sorted.reverse().map((o) => [o.merchant, o])).values()].reverse().slice(0, 4);
+  return sorted.filter((o, i) => sorted.findIndex((x) => x.merchant === o.merchant) === i).slice(0, 4);
 }
 
 const Home = () => {
@@ -80,7 +80,7 @@ const Home = () => {
         </div>
         <SourceNote query={offers} className="mt-2" />
         <div className="mt-6 grid gap-4 md:grid-cols-2">
-          {offers.isLoading && Array.from({ length: 4 }, (_, i) => <TicketSkeleton key={i} />)}
+          {offers.isPending && Array.from({ length: 4 }, (_, i) => <TicketSkeleton key={i} />)}
           {picks.map((o) => (
             <OfferTicket key={o.id} offer={o} />
           ))}

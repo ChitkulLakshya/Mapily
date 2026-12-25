@@ -9,12 +9,13 @@ async function loadOffers(): Promise<OffersResponse> {
       const res = await fetch(url);
       if (!res.ok) continue;
       const data: OffersResponse = await res.json();
-      const saved = url !== "/api/offers";
-      return {
-        ...data,
-        offers: data.offers.filter((o) => isCurrent(o)),
-        sources: saved ? data.sources.map((s) => ({ ...s, state: s.count ? "saved" : "down" })) : data.sources,
-      };
+      const offers = data.offers.filter((o) => isCurrent(o));
+      if (url === "/api/offers") return { ...data, offers };
+      const sources = data.sources.map((s) => {
+        const count = offers.filter((o) => o.sourceId === s.id).length;
+        return { ...s, count, state: count ? ("saved" as const) : ("down" as const) };
+      });
+      return { ...data, offers, sources };
     } catch {
       // Try the saved copy.
     }
@@ -43,7 +44,7 @@ export interface Ranked {
 export function rankFor(bill: number, offers: Offer[]): Ranked[] {
   const score = (s?: Saving) => (!s ? -2e9 : s.short ? -1e9 - s.short : s.atMost ? s.amount - 1e9 : s.amount);
   return offers
-    .map((offer) => ({ offer, saving: savingOn(bill, offer.discount) }))
+    .map((offer) => ({ offer, saving: offer.termsUnread ? undefined : savingOn(bill, offer.discount) }))
     .sort((a, b) => score(b.saving) - score(a.saving));
 }
 

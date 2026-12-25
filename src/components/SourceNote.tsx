@@ -6,7 +6,7 @@ const STATE = { live: "Read live", saved: "Saved copy", down: "Couldn't be read"
 
 /** Says plainly how fresh the offers are, and which sources could not be read. */
 export const SourceNote = ({ query, className }: { query: ReturnType<typeof useOffers>; className?: string }) => {
-  if (query.isLoading) return <p className={cn("text-muted-foreground", className)}>Reading offer pages…</p>;
+  if (query.isPending) return <p className={cn("text-muted-foreground", className)}>Reading offer pages…</p>;
   if (query.isError)
     return (
       <p className={className}>
@@ -16,7 +16,7 @@ export const SourceNote = ({ query, className }: { query: ReturnType<typeof useO
         </button>
       </p>
     );
-  const { sources, generatedAt } = query.data!;
+  const { sources, generatedAt } = query.data;
   const live = sources.filter((s) => s.state === "live").length;
   return (
     <details className={cn("text-muted-foreground", className)}>

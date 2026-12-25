@@ -98,3 +98,20 @@ it("shows a ceiling only once the bill reaches the minimum", () => {
   expect(savingOn(800, { cap: 150, min: 600 })).toEqual({ amount: 150, short: 0, atMost: true });
   expect(savingOn(500, { cap: 150, min: 600 })).toEqual({ amount: 0, short: 100 });
 });
+
+it("works out no saving from a discount on making charges only", () => {
+  const d = offer({ title: "20% discount on making charges for gold jewellery", merchant: "Joyalukkas" }).discount;
+  expect(d).toMatchObject({ percent: 20, partOnly: true });
+  expect(savingOn(10_000, d)).toBeUndefined();
+});
+
+it("ignores Axis links that leave the bank's site", () =>
+  expect(parseAxis('<div class="compare-card"><h3 class="Hide-Title">5% off</h3><a class="knowmore" href="https://elsewhere.test/offers/x-offers/y"></a></div>')[0].url).toBeUndefined());
+
+it("ICICI: keeps every way to pay", () => {
+  const card = { pagePath: "/x", offerTitle: "Surat Diamond", offerDesp1: "20% off", offerPromoCode: "NA", brandName: "Surat Diamond", categoryLink: "/x", startDate: "2026-01-01", endDate: "2026-12-31" };
+  const pay = (offerPromoCodeText: string) => parseIcici(JSON.stringify({ cards: [{ ...card, offerPromoCodeText }] }))[0].payWith;
+  expect(pay("Pay using ICICI Bank Credit, Debit Cards & Net Banking")).toBe("ICICI Bank credit card, debit card or net banking");
+  expect(pay("with ICICI Bank Credit Card and ICICI Bank Credit Card EMI")).toBe("ICICI Bank credit card or credit card EMI");
+  expect(pay("Use ICICI Bank Credit Cards")).toBe("ICICI Bank credit card");
+});

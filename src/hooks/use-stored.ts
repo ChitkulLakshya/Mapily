@@ -1,15 +1,17 @@
 import { useCallback, useSyncExternalStore } from "react";
 
 const listeners = new Set<() => void>();
+/** Choices the browser refused to store. They last until the page closes. */
+const unsaved = new Map<string, unknown>();
 const cache = new Map<string, { raw: string | null; value: unknown }>();
 
 function read<T>(key: string, initial: T): T {
+  if (unsaved.has(key)) return unsaved.get(key) as T;
   let raw: string | null = null;
   try {
     raw = localStorage.getItem(key);
   } catch {
-    // Storage can be blocked; the choice then lasts until the page closes.
-    raw = cache.get(key)?.raw ?? null;
+    // Storage is blocked: use the default.
   }
   const hit = cache.get(key);
   if (hit && hit.raw === raw) return hit.value as T;
@@ -41,8 +43,9 @@ export function useStored<T>(key: string, initial: T): [T, (next: T) => void] {
       cache.set(key, { raw, value: next });
       try {
         localStorage.setItem(key, raw);
+        unsaved.delete(key);
       } catch {
-        // See read().
+        unsaved.set(key, next);
       }
       listeners.forEach((fn) => fn());
     },

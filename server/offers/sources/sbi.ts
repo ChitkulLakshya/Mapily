@@ -51,5 +51,5 @@ export const sbi: Source = {
   id: "sbi-card",
   name: "SBI Card",
   url,
-  read: async () => parseSbi(await readPage(url)),
+  read: async (signal) => parseSbi(await readPage(url, signal)),
 };
