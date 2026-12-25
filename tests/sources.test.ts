@@ -114,4 +114,7 @@ it("ICICI: keeps every way to pay", () => {
   expect(pay("Pay using ICICI Bank Credit, Debit Cards & Net Banking")).toBe("ICICI Bank credit card, debit card or net banking");
   expect(pay("with ICICI Bank Credit Card and ICICI Bank Credit Card EMI")).toBe("ICICI Bank credit card or credit card EMI");
   expect(pay("Use ICICI Bank Credit Cards")).toBe("ICICI Bank credit card");
+  expect(pay("Only on ICICI Bank Debit Card EMI")).toBe("ICICI Bank debit card EMI");
+  expect(pay("Pay with ICICI Bank Debit Cards or Credit Card EMI")).toBe("ICICI Bank debit card or credit card EMI");
+  expect(pay("Pay with ICICI Bank EMI")).toBe("ICICI Bank EMI");
 });

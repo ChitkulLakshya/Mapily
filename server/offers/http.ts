@@ -42,27 +42,51 @@ async function get(url: string, accept: string, init: RequestInit = {}): Promise
   });
 }
 
-const robotsCache = new Map<string, { text: Promise<string>; until: number }>();
+interface Robots {
+  text: Promise<string>;
+  until: number;
+  waiting: number;
+  request: AbortController;
+}
 
-function robotsFor(origin: string): Promise<string> {
-  const hit = robotsCache.get(origin);
-  if (hit && hit.until > Date.now()) return hit.text;
+const robotsCache = new Map<string, Robots>();
+
+function requestRobots(origin: string): Robots {
+  const request = new AbortController();
   // A missing robots.txt means no restrictions; a server error means we can't tell, so we stay out.
-  const text = get(`${origin}/robots.txt`, "text/plain").then((r) => {
+  const text = get(`${origin}/robots.txt`, "text/plain", { signal: request.signal }).then((r) => {
     if (r.status >= 500) throw new Error(`robots.txt answered ${r.status}`);
     return r.ok ? r.text() : "";
   });
-  const entry = { text, until: Date.now() + ROBOTS_TTL_MS };
+  const entry = { text, until: Date.now() + ROBOTS_TTL_MS, waiting: 0, request };
   robotsCache.set(origin, entry);
   text.catch(() => robotsCache.get(origin) === entry && robotsCache.delete(origin));
-  return text;
+  return entry;
+}
+
+/** Readers share one request per site. It is cancelled once every reader waiting for it has given up. */
+async function robotsFor(origin: string, signal?: AbortSignal): Promise<string> {
+  signal?.throwIfAborted();
+  const hit = robotsCache.get(origin);
+  const entry = hit && hit.until > Date.now() ? hit : requestRobots(origin);
+  const gaveUp = new Promise<never>((_, reject) => signal?.addEventListener("abort", () => reject(signal.reason), { once: true }));
+  entry.waiting++;
+  try {
+    return await Promise.race([entry.text, gaveUp]);
+  } finally {
+    entry.waiting--;
+    if (signal?.aborted && !entry.waiting) {
+      if (robotsCache.get(origin) === entry) robotsCache.delete(origin);
+      entry.request.abort();
+    }
+  }
 }
 
 /** Fetch a page as text, if robots.txt allows it and every page it redirects to. */
 export async function readPage(url: string, signal?: AbortSignal, accept = "text/html,application/json"): Promise<string> {
   let next = new URL(url);
   for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
-    if (!robotsAllow(await robotsFor(next.origin), next.pathname + next.search)) throw new Error("robots.txt does not allow this page");
+    if (!robotsAllow(await robotsFor(next.origin, signal), next.pathname + next.search)) throw new Error("robots.txt does not allow this page");
     const res = await get(next.href, accept, { signal, redirect: "manual" });
     const to = res.status >= 300 && res.status < 400 ? res.headers.get("location") : null;
     if (!to) {

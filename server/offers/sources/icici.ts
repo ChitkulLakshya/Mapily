@@ -25,9 +25,11 @@ const plain = (s: string) => tidy(s.replace(/<[^>]*>/g, " "));
 /** "Credit, Debit Cards & Net Banking" → "ICICI Bank credit card, debit card or net banking". */
 function payWith(text: string): string {
   const ways = [
-    /credit(?! card emi)/i.test(text) && "credit card",
-    /debit/i.test(text) && "debit card",
-    /\bemi\b/i.test(text) && "credit card EMI",
+    /credit(?! cards? emi)/i.test(text) && "credit card",
+    /debit(?! cards? emi)/i.test(text) && "debit card",
+    /credit cards? emi/i.test(text) && "credit card EMI",
+    /debit cards? emi/i.test(text) && "debit card EMI",
+    /(?<!(credit|debit) cards? )\bemi\b/i.test(text) && "EMI",
     /net\s?banking/i.test(text) && "net banking",
   ].filter(Boolean);
   return `ICICI Bank ${ways.join(", ").replace(/, ([^,]*)$/, " or $1") || "card"}`;

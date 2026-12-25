@@ -29,6 +29,7 @@ function subscribe(fn: () => void) {
   // Another tab managed to store a newer choice, so it replaces one this tab couldn't store.
   const onStorage = (e: StorageEvent) => {
     if (e.key) unsaved.delete(e.key);
+    else unsaved.clear(); // The other tab cleared everything.
     fn();
   };
   listeners.add(fn);

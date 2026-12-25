@@ -91,6 +91,37 @@ describe("readPage", () => {
     await expect(readPage("https://b.test/offers")).rejects.toThrow("robots.txt");
     expect(vi.mocked(fetch).mock.calls.map(([u]) => u)).not.toContain("https://c.test/private");
   });
+  describe("when robots.txt is slow", () => {
+    /** A fetch that only ends when it is cancelled. Returns the signal each request was given. */
+    const hang = () => {
+      const signals: AbortSignal[] = [];
+      vi.stubGlobal("fetch", vi.fn((_: string, init: RequestInit) => new Promise((_, reject) => {
+        signals.push(init.signal!);
+        init.signal!.addEventListener("abort", () => reject(init.signal!.reason));
+      })));
+      return signals;
+    };
+
+    it("cancels the request at the source's deadline, and asks afresh next time", async () => {
+      const signals = hang();
+      const slow = source(async (signal) => [{ title: await readPage("https://e.test/x", signal) }]);
+      expect((await collectOffers([slow], undefined, now, 30)).sources[0].state).toBe("down");
+      expect(signals.map((s) => s.aborted)).toEqual([true]);
+      site({ "https://e.test/x": () => new Response("ok") });
+      expect(await readPage("https://e.test/x")).toBe("ok");
+    });
+    it("keeps it going while another reader still waits for it", async () => {
+      const signals = hang();
+      const [first, second] = [new AbortController(), new AbortController()];
+      const reads = [first, second].map((c) => readPage("https://f.test/x", c.signal).catch(() => "stopped"));
+      first.abort();
+      expect(await reads[0]).toBe("stopped");
+      expect(signals.map((s) => s.aborted)).toEqual([false]);
+      second.abort();
+      expect(await reads[1]).toBe("stopped");
+      expect(signals.map((s) => s.aborted)).toEqual([true]);
+    });
+  });
   it("reads robots.txt again after an hour", async () => {
     vi.useFakeTimers({ toFake: ["Date"] });
     site({ "https://d.test/x": () => new Response("ok") });
