@@ -1,0 +1,3402 @@
+{
+ "generatedAt": "2026-12-25T07:26:36.895Z",
+ "offers": [
+  {
+   "id": "829ae5634bcf",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/reliance-digital-offers/instant-discount-up-to-inr-5000-on-reliance-digital",
+   "title": "Instant discount up to ₹5,000 on Reliance Digital",
+   "merchant": "Reliance Digital",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "cap": 5000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "335370420241",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/flipkart-offers/10-percent-instant-discount-up-to-inr-1000",
+   "title": "10% instant discount up to ₹1,000 on Flipkart",
+   "merchant": "Flipkart",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Shopping",
+   "discount": {
+    "percent": 10,
+    "cap": 1000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "46e7e9800af5",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/zepto-offers/5-percent-off-up-to-inr-4000",
+   "title": "5% off up to ₹4,000 on Zepto",
+   "merchant": "Zepto",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Groceries",
+   "discount": {
+    "percent": 5,
+    "cap": 4000,
+    "min": 3000
+   },
+   "terms": [
+    "5% off up to ₹4,000 on orders above ₹3,000 on Axis Bank credit card EMI transactions.",
+    "The offer is valid once per user and once per card during the offer period"
+   ],
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "478a8cc61489",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/toshiba-offers/12-percent-instant-discount-up-to-inr-6500",
+   "title": "12% instant discount up to ₹6,500 on Toshiba",
+   "merchant": "Toshiba",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 12,
+    "cap": 6500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "c49e49ac0d4d",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/durian-offers/7-5-percent-instant-discount-up-to-inr-5000",
+   "title": "7.5% instant discount up to ₹5,000 on Durian",
+   "merchant": "Durian",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 7.5,
+    "cap": 5000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "754d18a7f2e4",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/emirates-offers/exclusive-savings-of-up-to-inr-12000-on-emirates-flights",
+   "title": "Enjoy exclusive savings of up to ₹12,000 on Emirates flights",
+   "merchant": "Emirates",
+   "code": "INAXIS1",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card",
+   "category": "Travel",
+   "discount": {
+    "cap": 12000
+   },
+   "validTill": "2027-02-03",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "2935e39a94fe",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/tcl-offers/10-percent-instant-cashback-up-to-inr-10000",
+   "title": "10% instant cashback up to ₹10,000 on TCL",
+   "merchant": "TCL",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 10000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "1345290df52b",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/tata-cliq-offers/12-percent-instant-discount-up-to-inr-1500",
+   "title": "12% instant discount up to ₹1,500 on Tata Cliq",
+   "merchant": "Tata Cliq",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Shopping",
+   "discount": {
+    "percent": 12,
+    "cap": 1500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "b13970ef064f",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/hul-offers/10-percent-instant-discount-up-to-inr-1000",
+   "title": "10% instant discount up to ₹1,000 on HUL",
+   "merchant": "HUL",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 1000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "38a81aa81c0e",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/bose-offers/10-percent-instant-discount-up-to-inr-7000",
+   "title": "10% instant discount up to ₹7,000 on Bose",
+   "merchant": "Bose",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 7000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "fbbfd4f6a122",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/canon-offers/10-percent-instant-discount-up-to-inr-5000",
+   "title": "10% instant discount up to ₹5,000 on Canon",
+   "merchant": "Canon",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 5000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "3706e6ffe3e1",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/liebehrr-offers/10-percent-instant-discount-up-to-inr-3000",
+   "title": "10% instant discount up to ₹3,000 on Liebehrr",
+   "merchant": "Liebherr",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 3000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "a9c9e2f509c1",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/xiaomi-offers/instant-discount-up-to-inr-10000",
+   "title": "Instant discount up to ₹10,000 on Xiaomi",
+   "merchant": "Xiaomi",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "cap": 10000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "9726ee1d858c",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/blinkit-offers/5-percent-off-up-to-inr-1000-on-orders-of-inr-4999-and-above",
+   "title": "5% off up to ₹1,000 on orders of ₹4,999 and above on Blinkit",
+   "merchant": "Blinkit",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Groceries",
+   "discount": {
+    "percent": 5,
+    "cap": 1000,
+    "min": 4999
+   },
+   "terms": [
+    "5% off up to ₹1,000 on orders of ₹4,999 and above on Axis Bank credit card EMI transactions on Blinkit.",
+    "Once the order gets delivered, the bank will process your EMI in the next 3-5 days.",
+    "To avail an EMI plan, the bill total must be paid in full while placing the order."
+   ],
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "e1b7906c2547",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/acer-offers/5-percent-cashback-up-to-inr-10000",
+   "title": "5% percent instant cashback up to ₹10,000 on Acer",
+   "merchant": "Acer",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 5,
+    "cap": 10000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "fc6a4b97f389",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/marshall-offers/instant-cashback-up-to-inr-5000-on-marshall",
+   "title": "Instant cashback up to ₹5,000 on Marshall",
+   "merchant": "Marshall",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "cap": 5000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "935529126293",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/jbl-offers/up-to-10-percent-instant-cashback",
+   "title": "Up to 10% instant cashback on JBL",
+   "merchant": "JBL",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "91092f82b7b5",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/kent-offers/10-percent-instant-discount-up-to-inr-2000",
+   "title": "10% instant discount up to ₹2,000 on Kent",
+   "merchant": "Kent",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 2000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "95a062456a3e",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/ather-offers/instant-discounts-on-ather",
+   "title": "Instant discounts on Ather",
+   "merchant": "Ather",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Shopping",
+   "discount": {},
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "c025698eafaa",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/lionsgate-offers/20-percent-off-on-lionsgate-play-annual-subscription",
+   "title": "Get 20% off on Lionsgate Play Annual subscription",
+   "merchant": "Lionsgate",
+   "code": "PROMOADLGPA",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Entertainment",
+   "discount": {
+    "percent": 20
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "c824a29d72ef",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/cleartrip-offers/instant-discount-offers-on-cleartrip",
+   "title": "Instant discount offers on Cleartrip",
+   "merchant": "Cleartrip",
+   "code": "SELECTADN500",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Travel",
+   "discount": {},
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "658b172b3d86",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/vivo-offers/10-percent-instant-discount-up-to-inr-10000",
+   "title": "10% instant discount up to ₹10,000 on Vivo",
+   "merchant": "vivo",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 10000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "60a9cc6d8389",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/jack-and-jones-offers/get-inr-500-off-on-purchases-of-inr-2999-or-more",
+   "title": "Get ₹500 off on purchases of ₹2,999 or more on Jack & Jones",
+   "merchant": "Jack & Jones",
+   "code": "JJADN500",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "min": 2999,
+    "flat": 500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "8b2b7966697e",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/oppo-offers/10-percent-instant-discount-up-to-inr-7500",
+   "title": "10% instant discount up to ₹7,500 on Oppo",
+   "merchant": "Oppo",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 7500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "16630f1b7d0b",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/only-offers/get-inr-400-off-on-a-minimum-purchase-of-inr-2199",
+   "title": "Get ₹400 off on a minimum purchase of ₹2,199 on Only",
+   "merchant": "Only",
+   "code": "ONLYADN400",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "min": 2199,
+    "flat": 400
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "67f2cb1ee5c6",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/selected-offers/get-inr-500-off-on-a-purchase-of-inr-3999-on-selected",
+   "title": "Get ₹500 off on a purchase of ₹3,999 on Selected",
+   "merchant": "Selected",
+   "code": "SELECTADN500",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "min": 3999,
+    "flat": 500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "a181aaa5fa7c",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/motorola-offers/discount-up-to-inr-12500",
+   "title": "Up to ₹12,500 discount on Motorola",
+   "merchant": "Motorola",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "cap": 12500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "07be4a79dbd6",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/electrolux-offers/45-percent-off-up-to-inr-15000",
+   "title": "45% off up to ₹15,000 on Electrolux",
+   "merchant": "Electrolux",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 45,
+    "cap": 15000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "8b6e4fad307f",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/realme-offers/10-percent-off-up-to-inr-6299",
+   "title": "10% off up to ₹6,299 on RealMe",
+   "merchant": "realme",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 6299
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "317f830b2699",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/bonito-designs-offers/5-percent-cashback-up-to-inr-10000",
+   "title": "5% cashback up to ₹10,000 on a minimum transaction value of ₹30,000 on Bonito Designs",
+   "merchant": "Bonito Designs",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Shopping",
+   "discount": {
+    "percent": 5,
+    "cap": 10000,
+    "min": 30000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "23bb7cc314af",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/ao-smith-offers/20-percent-off-on-lionsgate-play-annual-subscription",
+   "title": "Instant cashback up to ₹3,500 on A.O. Smith",
+   "merchant": "A.O. Smith",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "cap": 3500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "4da064df5891",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/godrej-appliances-offers/20-percent-off-up-to-inr-8000-on-godrej-appliances",
+   "title": "20% off up to ₹8,000 on Godrej Appliances",
+   "merchant": "Godrej Appliances",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 20,
+    "cap": 8000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "321f24e8b6ee",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/whirlpool-offers/20-percent-instant-cashback-up-to-inr-20000",
+   "title": "20% instant cashback up to ₹20,000 on Whirlpool",
+   "merchant": "Whirlpool",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 20,
+    "cap": 20000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "1b78d14748ab",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/voltas-offers/10-percent-off-up-to-inr-4000-on-voltas",
+   "title": "10% off up to ₹4,000 on Voltas",
+   "merchant": "Voltas",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 4000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "a69fe97a6543",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/yatra-offers/up-to-12-percent-instant-discount-on-flight-bookings",
+   "title": "Up to 12% instant discount on flight bookings on Yatra",
+   "merchant": "Yatra",
+   "code": "AXISFEST",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Travel",
+   "discount": {
+    "percent": 12,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "1fb5ba2e84f1",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/ajio-offers/flat-20-percent-off-on-orders-above-inr-999",
+   "title": "Flat 20% off on orders above ₹999 on Ajio",
+   "merchant": "Ajio",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 20,
+    "min": 999
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "2a0a3c9e88ee",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/nothing-offers/10-percent-off-up-to-inr-4500",
+   "title": "10% off up to ₹4,500 on Nothing",
+   "merchant": "Nothing",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 4500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "99e8fb2f5bc1",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/dyson-offers/10-percent-instant-discount-up-to-inr-3000",
+   "title": "10% instant discount up to ₹3,000 on Dyson",
+   "merchant": "Dyson",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 3000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "fdf92f7fe149",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/eureka-forbes-offers/10-percent-off-up-to-inr-5000",
+   "title": "10% instant cash back up ₹5,000 on Eureka Forbes",
+   "merchant": "Eureka Forbes",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 5000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "3c8562ff0c51",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/air-india-offers/discount-on-flight-bookings",
+   "title": "Discounts on flight bookings on Air India",
+   "merchant": "Air India",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Travel",
+   "discount": {},
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "0267b75b3d54",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/hp-offers/up-to-inr-18000-off",
+   "title": "Up to ₹18,000 off on HP",
+   "merchant": "HP",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "cap": 18000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "12af42973584",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/lenovo-offers/10-percent-off-up-to-inr-10000",
+   "title": "10% instant discount up to ₹10,000 on Lenovo",
+   "merchant": "Lenovo",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 10000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "e2822ac58a87",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/haier-offers/25-percent-off-up-to-inr-26000",
+   "title": "25% instant discount up to ₹26,000 on Haier",
+   "merchant": "Haier",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 25,
+    "cap": 26000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "6fd7ace5a291",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/sony-offers/10-percent-off-up-to-inr-27500",
+   "title": "10% off up to ₹27,500 on Sony",
+   "merchant": "Sony",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 27500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "4cacb106d0ec",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/lloyd-offers/25-percent-off-up-to-inr-8000",
+   "title": "25% off up to ₹8,000 on Lloyd",
+   "merchant": "Lloyd",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 25,
+    "cap": 8000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "15eadb657c37",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/ixigo-offers/flat-12-percent-off-up-to-inr-1200",
+   "title": "Flat 12% off up ₹1,200 on Ixigo",
+   "merchant": "Ixigo",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Travel",
+   "discount": {
+    "percent": 12,
+    "cap": 1200
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "218e81d821df",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/dell-offers/10-percent-instant-discount-up-to-inr-20000",
+   "title": "10% instant discount up to ₹20,000 on Dell",
+   "merchant": "Dell",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 20000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "e8d90eceadb6",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/ifb-offers/20-percent-instant-discount-up-to-inr-9000",
+   "title": "20% instant discount up to ₹9,000 on IFB",
+   "merchant": "IFB",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 20,
+    "cap": 9000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "0870897a3ef6",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/bosch-offers/up-to-20-percent-instant-discount",
+   "title": "Up to 20% instant discount on Bosch",
+   "merchant": "Bosch",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 20,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "68bf775f1cd9",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/bluestar-offers/10-percent-instant-discount-up-to-inr-4000",
+   "title": "10% instant discount up to ₹4,000 on Blue Star",
+   "merchant": "Blue Star",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 4000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "790d29a9a156",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/paytm-travel-offers/flat-8-percent-instant-discount-up-to-inr-5000-on-flight-ticket-bookings",
+   "title": "Flat 8% instant discount up to ₹5,000 on flight ticket bookings on Paytm Travel",
+   "merchant": "Paytm Travel",
+   "code": "FLYAXISEMI",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Travel",
+   "discount": {
+    "percent": 8,
+    "cap": 5000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "72b82d13b727",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/swiggy-offers/up-to-inr-2500-discount-on-emi-orders-above-inr-40000",
+   "title": "Up to ₹2,500 discount on EMI orders above ₹40,000 on Swiggy",
+   "merchant": "Swiggy",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Shopping",
+   "discount": {
+    "cap": 2500,
+    "min": 40000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "02bfe5bccb12",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/giva-offers/additional-25-percent-off-on-jewellery-on-giva",
+   "title": "Additional 25% off on jewellery on Giva",
+   "merchant": "GIVA",
+   "code": "RUPAYADNETO25",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank RuPay credit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 25
+   },
+   "validTill": "2027-07-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "0f5acfa87ada",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/jbl-offers/flat-15-percent-off-on-JBL-bestsellers",
+   "title": "Get flat 15% off on JBL bestsellers",
+   "merchant": "JBL",
+   "code": "JBLTRDYTRUPAY15",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank RuPay credit card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 15
+   },
+   "validTill": "2027-07-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "046bdb52d9dd",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/lifestyle-offers/inr-500-off-on-order-value-inr-2499-and-above",
+   "title": "Get ₹500 off on order value ₹2,499 and above on Lifestyle",
+   "merchant": "Lifestyle",
+   "code": "RUPAYINS500",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank RuPay credit card",
+   "category": "Shopping",
+   "discount": {
+    "min": 2499,
+    "flat": 500
+   },
+   "validTill": "2027-07-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "203a636c4c47",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/redbus-offers/up-to-inr-500-off-on-bus-bookings",
+   "title": "Get up to ₹500 off on bus bookings on redBus",
+   "merchant": "redBus",
+   "code": "RBINDIA500",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank RuPay credit card",
+   "category": "Travel",
+   "discount": {
+    "cap": 500
+   },
+   "validTill": "2027-07-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "7c391499ff1f",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/eatsure-offers/30-percent-off-on-orders-above-inr-249-at-eatsure",
+   "title": "Get 30% off on orders above ₹249 at Eatsure",
+   "merchant": "EatSure",
+   "code": "INES30",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank RuPay credit card",
+   "category": "Food & dining",
+   "discount": {
+    "percent": 30,
+    "min": 249
+   },
+   "terms": [
+    "Get 30% off on orders above ₹249 at Eatsure.",
+    "The coupon code to avail this offer is INES30."
+   ],
+   "validTill": "2027-07-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "9fbd3803e8d1",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/samsung-offers/up-to-22-5-percent-instant-cashback",
+   "title": "Up to 22.5% instant discount on Samsung",
+   "merchant": "Samsung",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 22.5,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "8fdfa96659aa",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/goibibo-offers/15-percent-instant-discount-on-flights-and-hotels-bookings",
+   "title": "15% instant discount on flights and hotel bookings on Goibibo",
+   "merchant": "Goibibo",
+   "code": "GOAXISEMI",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Travel",
+   "discount": {
+    "percent": 15
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "395a74211124",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/amazon-offers/10-percent-instant-discount-up-to-inr-1250",
+   "title": "10% instant discount up to ₹1,250 on Amazon",
+   "merchant": "Amazon",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Shopping",
+   "discount": {
+    "percent": 10,
+    "cap": 1250
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "f523c06a750d",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/sonyliv-offers/get-20-percent-discount",
+   "title": "Get 20% discount on Sony LIV",
+   "merchant": "Sony LIV",
+   "code": "INS25",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Entertainment",
+   "discount": {
+    "percent": 20
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "6c47bb5f5a24",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/abhibus-offers/save-up-to-inr-500-on-bus-bookings",
+   "title": "Save up to ₹500 on bus bookings made on AbhiBus",
+   "merchant": "AbhiBus",
+   "code": "ABINS",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Travel",
+   "discount": {
+    "cap": 500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "5d4ca51ce8e2",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/saffronstays-offers/get-15-percent-discount-up-to-inr-20000-on-saffronstays",
+   "title": "Get 15% discount up to ₹20,000 on SaffronStays",
+   "merchant": "SaffronStays",
+   "code": "ADNETO20",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Travel",
+   "discount": {
+    "percent": 15,
+    "cap": 20000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "ef618db7b453",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/us-pizza-offers/buy-1-get-1-free-on-us-pizza",
+   "title": "Buy 1 Get 1 Free on U.S. Pizza",
+   "merchant": "U.S. Pizza",
+   "code": "ADNETOUSP",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Food & dining",
+   "discount": {},
+   "terms": [
+    "Buy 1 Get 1 Free on U.S. Pizza",
+    "The coupon code to avail this offer is ADNETOUSP."
+   ],
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "3f59d0ff4cab",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/apollo-247-offers/get-apollo-india-full-health-screen-at-inr-799",
+   "title": "Get Apollo India Full Health Screen at ₹799",
+   "merchant": "Apollo 247",
+   "code": "ADNETO15",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Health",
+   "discount": {},
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "09c83cda8aa2",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/cleartax-offers/up-to-71-percent-off-on-all-itr-plans",
+   "title": "Get up to 71% off on all ITR plans on ClearTax",
+   "merchant": "ClearTax",
+   "code": "CTBADNETO",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Other",
+   "discount": {
+    "percent": 71,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "fc65f4da2d60",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/giva-offers/flat-28-percent-off-on-all-silver-jewellery-with-no-minimum-order-value",
+   "title": "Get flat 28% off on all silver jewellery with no minimum order value on GIVA",
+   "merchant": "GIVA",
+   "code": "AXISADNETO28",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 28
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "94b525973542",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/goibibo-offers/exclusive-offer-on-long-weekend-travel-bookings",
+   "title": "Exclusive offer on Long Weekend Travel bookings",
+   "detail": "Exclusive offer on Long Weekend Travel bookings on Goibibo",
+   "merchant": "Goibibo",
+   "code": "GOAXISFEST",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card",
+   "category": "Travel",
+   "discount": {},
+   "validTill": "2027-03-18",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "5888d91bea99",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/senco-gold-offers/50-percent-discount-on-making-charges",
+   "title": "Get up to 50% discount in making charges at Senco Gold",
+   "merchant": "Senco Gold",
+   "code": "SENADN101",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 50,
+    "upTo": true,
+    "partOnly": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "23967cb55e62",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/makemytrip-offers/exclusive-offer-on-long-weekend-travel-bookings",
+   "title": "Exclusive offer on Long Weekend Travel bookings",
+   "detail": "Exclusive offer on Long Weekend Travel bookings on MakeMyTrip",
+   "merchant": "MakeMyTrip",
+   "code": "MMTAXISFEST",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card",
+   "category": "Travel",
+   "discount": {},
+   "validTill": "2027-03-18",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "634a1b9eadf2",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/netmeds-offers/flat-12-percent-discount-on-medicines-plus-10-percent-extra-discount-for-new-users",
+   "title": "Flat 12% discount on medicines across the platform plus 10% extra discount for new users on Netmeds",
+   "merchant": "Netmeds",
+   "code": "SPANEW",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Health",
+   "discount": {
+    "percent": 12
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "bdbd10d7ff4b",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/muscleblaze-offers/flat-inr-150-off-on-a-minimum-purchase-of-inr-1999",
+   "title": "Flat ₹150 off on a minimum order value of ₹1,999 on Muscleblaze",
+   "merchant": "MuscleBlaze",
+   "code": "MBAD150",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Health",
+   "discount": {
+    "min": 1999,
+    "flat": 150
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "868f2590dc8d",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/lenovo-offers/additional-inr-5000-off-on-pcs-or-laptops-at-lenovo-online-store",
+   "title": "Get additional ₹5,000 off on PCs/laptops at Lenovo online store",
+   "merchant": "Lenovo",
+   "code": "ADNETO5000",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Electronics",
+   "discount": {
+    "flat": 5000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "f7356ea78637",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/home-centre-offers/inr-5000-discount-on-shopping-of-furniture-worth-inr-24999-and-above",
+   "title": "Get ₹5,000 discount on shopping of furniture worth ₹24,999 & above on HomeCentre",
+   "merchant": "HomeCentre",
+   "code": "HCFUR5K",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "min": 24999,
+    "flat": 5000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "2d7c9fc1f124",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/pepperfry-offers/5-percent-instant-discount-up-to-inr-11000",
+   "title": "Get 5% instant discount up to ₹11,000 on Pepperfry",
+   "merchant": "Pepperfry",
+   "code": "PEPAD10K",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 5,
+    "cap": 11000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "c8eca01d87bb",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/nua-offers/18-percent-off-on-all-products",
+   "title": "Get 18% off on all products at Nua",
+   "merchant": "Nua",
+   "code": "NUAADBK18",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 18
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "d194fc1d33f3",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/apple-offers/10-percent-instant-discount-up-to-inr-15000",
+   "title": "Instant discount up to ₹15,000 at Apple",
+   "merchant": "Apple",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card or credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "cap": 15000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "7fa35cad0ae2",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/the-pant-project-offers/inr-1000-off-on-orders-above-inr-5000",
+   "title": "Get ₹1,000 off on orders above ₹5,000 on The Pant Project",
+   "merchant": "The Pant Project",
+   "code": "BKTPP1K",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "min": 5000,
+    "flat": 1000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "919cc8e1b552",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/tattva-wellness-spa-offers/flat-20-percent-off-on-full-body-massage",
+   "title": "Flat 20% off on full body massage at Tattva Wellness Spa",
+   "merchant": "Tattva Wellness Spa",
+   "code": "TTVADNETO20",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Health",
+   "discount": {
+    "percent": 20
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "3acc2d83734a",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/united-colors-of-benetton-offers/flat-10-percent-off-on-eligible-products",
+   "title": "Flat 10% off on eligible products at United Colors of Benetton",
+   "merchant": "United Colors of Benetton",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 10
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "40f5c6816556",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/bata-offers/get-inr-500-off-on-minimum-shopping-of-inr-2999",
+   "title": "Get ₹500 off on minimum shopping of ₹2,999 on Bata",
+   "merchant": "Bata",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "min": 2999,
+    "flat": 500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "7a1227bc971d",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/urban-ladder-offers/additional-10-percent-off-on-orders-above-inr-5000",
+   "title": "Get additional 10% off on orders above ₹5,000 on Urban Ladder",
+   "merchant": "Urban Ladder",
+   "code": "ULADN10",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 10,
+    "min": 5000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "006214ad8b8e",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/kfc-offers/get-free-large-fries-on-orders-above-inr-499",
+   "title": "Get free large fries on orders above ₹499 on KFC",
+   "merchant": "KFC",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Food & dining",
+   "discount": {
+    "min": 499
+   },
+   "terms": [
+    "Get free large fries on minimum order of ₹499 on KFC.",
+    "This offer is applicable only on dine-in and takeaway orders.",
+    "Orders must be placed through KFC kiosk or KFC mobile app only.",
+    "This offer is not valid on cash counter (POS) or delivery orders.",
+    "The offer is not applicable on third-party platforms like Swiggy, Zomato, etc.",
+    "The offer is valid only at select KFC stores and subject to store operating hours."
+   ],
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "ecd6cbd18926",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/snitch-offers/instant-discount-offers-on-snitch",
+   "title": "Instant discount offers on SNITCH",
+   "merchant": "SNITCH",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {},
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "5b3359efe129",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/air-india-offers/aditional-discount-of-inr-3000",
+   "title": "Get additional discount of ₹3,000 on Air India",
+   "merchant": "Air India",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Travel",
+   "discount": {
+    "flat": 3000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "690eb782a1ea",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/fabhotels-offers/flat-25-percent-off-on-hotels",
+   "title": "Flat 25% off on hotels booked on FabHotels",
+   "merchant": "FabHotels",
+   "code": "FABADN10",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Travel",
+   "discount": {
+    "percent": 25
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "7be99ece3e92",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/originate-offers/10-percent-on-total-bill",
+   "title": "10% off on total bill on Originate",
+   "merchant": "Originate",
+   "code": "ORG10MASTER",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank Mastercard credit or debit card",
+   "category": "Other",
+   "discount": {
+    "percent": 10
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "9a39c8ca762b",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/chicago-offers/15-percent-off-on-food-and-soft-beverages",
+   "title": "15% off on food & soft beverages on Chicago Pizza",
+   "merchant": "Chicago Pizza",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank Mastercard credit or debit card",
+   "category": "Food & dining",
+   "discount": {
+    "percent": 15
+   },
+   "terms": [
+    "15% off on food & soft beverages on Chicago Pizza",
+    "Simply ask for this offer before the bill is generated and pay with your Axis Bank Mastercard card."
+   ],
+   "validTill": "2026-12-30",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "f6476f00331a",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/the-wall-street-journal-offers/get-35-percent-off-on-the-annual-subscription",
+   "title": "Get 35% off on the annual subscription of The Wall Street Journal",
+   "merchant": "The Wall Street Journal",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Entertainment",
+   "discount": {
+    "percent": 35
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "16402d33deb3",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/hamleys-offers/additional-20-percent-off-up-to-inr-150",
+   "title": "Additional 20% off up to ₹150 on Hamleys",
+   "merchant": "Hamleys",
+   "code": "ADNETO20",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 20,
+    "cap": 150
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "f1c832d2d505",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/hushpuppies-offers/inr-1000-off-on-a-minimum-purchase-of-inr-4999",
+   "title": "Get ₹1,000 off on a minimum purchase of ₹4,999 on Hush Puppies",
+   "merchant": "Hush Puppies",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "min": 4999,
+    "flat": 1000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "311dd22b1b8e",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/gehna-offers/get-flat-inr-2000-off-on-a-minimum-purchase-of-inr-25000",
+   "title": "Get flat ₹2,000 off on a minimum purchase of ₹25,000 at Gehna",
+   "merchant": "Gehna",
+   "code": "ADNG2000",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "min": 25000,
+    "flat": 2000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "34c69c69d0b9",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/daikin-offers/10-percent-instant-discount-up-to-inr-4000",
+   "title": "10% instant discount up to ₹4,000 on Daikin",
+   "merchant": "Daikin",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "cap": 4000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "df2f52d6d32d",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/noise-offers/15-percent-off-on-a-minimum-transaction-of-inr-499",
+   "title": "Get 10% sitewide discount on Noise",
+   "merchant": "Noise",
+   "code": "NXADNETO10",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank Visa credit card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "4218b7fd6a4f",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/giva-offers/flat-inr-500-off-on-a-minimum-purchase-of-inr-1499",
+   "title": "Get flat ₹500 off on a minimum purchase of ₹1,499 on GIVA",
+   "merchant": "GIVA",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank Visa credit card",
+   "category": "Shopping",
+   "discount": {
+    "min": 1499,
+    "flat": 500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "c201e39b6266",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/swiggy-offers/up-to-inr-150-off",
+   "title": "Up to ₹150 off on Swiggy",
+   "merchant": "Swiggy",
+   "code": "AMEX150",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank American Express credit card",
+   "category": "Food & dining",
+   "discount": {
+    "cap": 150,
+    "min": 600
+   },
+   "onlyOn": "Saturdays",
+   "terms": [
+    "Get up to ₹150 off on minimum spends of ₹600.",
+    "The coupon code for this offer is AMEX150.",
+    "The maximum discount that can be availed is ₹150.",
+    "This offer can be redeemed only once per month per user.",
+    "The offer is applicable only on Saturdays."
+   ],
+   "validTill": "2027-03-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "3845ac94ebee",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/apple-reseller-offers/get-instant-discount-at-apple-authorised-resellers-stores",
+   "title": "Get instant discount up to ₹15,000* at Apple authorised reseller stores",
+   "merchant": "Apple resellers",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card or credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "cap": 15000
+   },
+   "validTill": "2026-12-26",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "81c5387e20f7",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/cathay-pacific-offers/get-discount-up-to-inr-10000",
+   "title": "Get discount up to ₹10,000 on Cathay Pacific",
+   "merchant": "Cathay Pacific",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card",
+   "category": "Travel",
+   "discount": {
+    "cap": 10000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "fb11ac4b1c33",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/lg-offers/up-to-26-percent-instant-cashback",
+   "title": "Up to 26% instant cashback on LG",
+   "detail": "Up to 26% instant cashback up to ₹3,000 on LG",
+   "merchant": "LG",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 26,
+    "upTo": true,
+    "cap": 3000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "1dfebd3e6f2f",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/doconline-offers/up-to-32-percent-off-on-select-doconline-smart-health-plans",
+   "title": "Up to 32% off on select DocOnline smart health plans",
+   "merchant": "DocOnline",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card",
+   "category": "Health",
+   "discount": {
+    "percent": 32,
+    "upTo": true
+   },
+   "validTill": "2027-03-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "f2576a3aeacf",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/colorplus-offers/5-percent-off-on-minimum-spends-of-inr-5000",
+   "title": "5% off on minimum spends of ₹5,000 on ColorPlus",
+   "merchant": "ColorPlus",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 5,
+    "min": 5000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "71a85d270bed",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/ferns-and-petals-offers/flat-20-percent-off-on-a-minimum-transaction-of-inr-1299",
+   "title": "Flat 20% off on a minimum transaction of ₹1,299 at Ferns N Petals online store",
+   "merchant": "Ferns And Petals",
+   "code": "ADNFNP",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 20,
+    "min": 1299
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "d56ab0d973bb",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/raymond-offers/5-percent-off-on-minimum-spends-of-inr-5000",
+   "title": "5% off on minimum spends of ₹5000 on Raymond",
+   "merchant": "Raymond",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 5,
+    "min": 5000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "05f327154d08",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/makemytrip-offers/instant-discount-on-international-flights-and-hotels",
+   "title": "Flat 20% off up to ₹20,000 on international flights and hotels",
+   "merchant": "MakeMyTrip",
+   "code": "MMTAXISBIZ",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card",
+   "category": "Travel",
+   "discount": {
+    "percent": 20,
+    "cap": 20000
+   },
+   "validTill": "2026-12-30",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "263196eb9528",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/grt-jewellers-offers/flat-1-5-percent-off-on-gold-jewellery",
+   "title": "Get flat 1.5% off on gold jewellery on GRT Jewellers",
+   "merchant": "GRT Jewellers",
+   "code": "GRTADN1500",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 1.5
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "125590be49fa",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/loccitane-offers/10-percent-discount-on-all-individual-services",
+   "title": "10% discount on all individual services on L'Occitane",
+   "merchant": "L'Occitane",
+   "code": "ADNL101",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 10
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "afdd5e497311",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/colorbar-offers/inr-500-off-on-purchase-of-inr-2500-and-above",
+   "title": "Get ₹500 off on purchase of ₹2,500 & above on Colorbar",
+   "merchant": "Colorbar",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "min": 2500,
+    "flat": 500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "63e678c9559e",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/international-offers/up-to-30-percent-off-on-international-travel-deals",
+   "title": "Up to 30% off on international travel deals",
+   "merchant": "Axis Bank",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card",
+   "category": "Travel",
+   "discount": {
+    "percent": 30,
+    "upTo": true
+   },
+   "validTill": "2027-03-01",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "befe683c89ad",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/netmeds-offers/additional-8-percent-off-on-prescription-medicines-plus-12-percent-website-discount",
+   "title": "Additional 8% off on prescription medicines plus 12% website discount on Netmeds",
+   "merchant": "Netmeds",
+   "code": "ADNS25NMS",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank Visa credit card",
+   "category": "Health",
+   "discount": {
+    "percent": 8
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "2d00b6f185a5",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/makemytrip-offers/up-to-25-percent-instant-discount",
+   "title": "Up to 25% instant discount on MakeMyTrip",
+   "detail": "Codes: AXISEMI, AXISINTEMI",
+   "merchant": "MakeMyTrip",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card EMI",
+   "category": "Travel",
+   "discount": {
+    "percent": 25,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "2a2265b6eac4",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/joyalukkas-offers/20-percent-discount-on-making-charges-for-gold-diamond-and-silver-jewellery",
+   "title": "20% discount on making charges for gold, diamond and silver jewellery from the barcode rate on Joyalukkas",
+   "merchant": "Joyalukkas",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 20,
+    "partOnly": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "30a63573dfc8",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/apollo-pharmacy-offers/flat-10-percent-off-on-prescription-medicines",
+   "title": "Flat 10% off on prescription medicines on Apollo Pharmacy",
+   "merchant": "Apollo Pharmacy",
+   "code": "10098",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank RuPay credit card",
+   "category": "Health",
+   "discount": {
+    "percent": 10
+   },
+   "validTill": "2027-07-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "80a168a1af03",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/dining-delights/up-to-inr-1000-off-on-the-axis-bank-dining-program",
+   "title": "Up to ₹1000 Off on the Axis Bank Dining Program",
+   "detail": "Get ₹1000* off & more across 10,000+ restaurants via EazyDiner only with Axis Bank Credit & Debit Cards.",
+   "merchant": "EazyDiner",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Food & dining",
+   "discount": {
+    "cap": 1000
+   },
+   "terms": [
+    "Get ₹1,000* off & more across 10,000+ restaurants via EazyDiner only with eligible Axis Bank credit & debit cards."
+   ],
+   "validTill": "2027-01-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "27f6b470f06f",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/zomato-offers/up-to-inr-150-off",
+   "title": "Up to ₹150 off on Zomato",
+   "merchant": "Zomato",
+   "code": "AMEXWEEKEND",
+   "otherCode": "AMEXNETWORK",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank American Express credit card",
+   "category": "Food & dining",
+   "discount": {
+    "cap": 150,
+    "min": 600
+   },
+   "onlyOn": "Saturdays",
+   "terms": [
+    "Get up to ₹150 off on minimum spends of ₹600 on Zomato.",
+    "Use coupon code AMEXNETWORK to avail this offer",
+    "The maximum discount applicable is ₹150.",
+    "The offer can be redeemed once per month per user.",
+    "The offer is applicable only on Saturdays."
+   ],
+   "validTill": "2027-03-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "bc859cd2dca6",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/swiggy-instamart-offers/up-to-inr-150-off",
+   "title": "Up to ₹150 off on Swiggy Instamart",
+   "merchant": "Swiggy Instamart",
+   "code": "AMEX150",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank American Express credit card",
+   "category": "Groceries",
+   "discount": {
+    "cap": 150,
+    "min": 700
+   },
+   "onlyOn": "Saturdays",
+   "terms": [
+    "Get up to ₹150 off on minimum spends of ₹700.",
+    "The coupon code for this offer is AMEX150.",
+    "The maximum discount that can be availed is ₹150.",
+    "This offer can be redeemed only once per user.",
+    "The offer is applicable only on Saturdays.",
+    "The offer is valid only on Axis Bank credit cards on American Express network."
+   ],
+   "validTill": "2027-03-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "59802178e3f1",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/blinkit-offers/up-to-inr-150-off",
+   "title": "Up to ₹150 off on Blinkit",
+   "merchant": "Blinkit",
+   "code": "AMEXWEEKEND",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank American Express credit card",
+   "category": "Groceries",
+   "discount": {
+    "cap": 150,
+    "min": 1500
+   },
+   "onlyOn": "Saturdays",
+   "terms": [
+    "Get up to ₹150 off on minimum spends of ₹1,500.",
+    "The coupon code for this offer is AMEXWEEKEND.",
+    "The maximum discount that can be availed is ₹150.",
+    "This offer can be redeemed only once per month per user.",
+    "The offer is applicable only on Saturdays."
+   ],
+   "validTill": "2027-03-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "ebdd5771fa46",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/igp-offers/20-percent-off-on-a-minimum-spend-of-inr-1200",
+   "title": "20% off on a minimum spend of ₹1,200 on IGP",
+   "merchant": "IGP",
+   "code": "IGPINS20",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 20,
+    "min": 1200
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "6912f50d9731",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/max-offers/flat-inr-500-off-on-orders-worth-inr-1999-and-above",
+   "title": "Get flat ₹500 off on orders worth ₹1,999 & above on Max",
+   "merchant": "Max",
+   "code": "REWARDS250",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit or debit card",
+   "category": "Shopping",
+   "discount": {
+    "min": 1999,
+    "flat": 500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "7c53ea706c30",
+   "sourceId": "axis",
+   "sourceName": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers/yatra-offers/up-to-inr-5000-off-on-domestic-hotels",
+   "title": "Up to ₹5000 off on domestic hotels",
+   "merchant": "Yatra",
+   "code": "YATRADNHOTEL",
+   "payments": [
+    "Axis Bank"
+   ],
+   "payWith": "Axis Bank credit card",
+   "category": "Travel",
+   "discount": {
+    "cap": 5000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "ca5d5f4ec691",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Pittappillil-dec26.page",
+   "title": "Up to ₹22,000 Instant Discount at Pittappillil",
+   "merchant": "Pittappillil",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "cap": 22000
+   },
+   "validTill": "2027-01-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "5679890ca613",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Spencers-21dec26.page",
+   "title": "5% Instant Discount at Spencers",
+   "merchant": "Spencers",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Groceries",
+   "discount": {
+    "percent": 5
+   },
+   "validTill": "2027-01-03",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "c03e603a6277",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Lulu-Hypermarket-21dec26.page",
+   "title": "Up to ₹12,000 Instant Discount at Lulu Hypermarket",
+   "merchant": "Lulu Hypermarket",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Groceries",
+   "cities": [
+    "bengaluru"
+   ],
+   "discount": {
+    "cap": 12000
+   },
+   "validTill": "2027-01-03",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "a889227751ce",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=hp-dec26.page",
+   "title": "Up to ₹15,000 Instant Discount at HP",
+   "merchant": "HP",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "cap": 15000
+   },
+   "validTill": "2027-01-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "422e3491d56f",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Vijay-Sales-dec26.page",
+   "title": "5% Instant Discount at Vijay Sales",
+   "merchant": "Vijay Sales",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 5
+   },
+   "validTill": "2027-01-04",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "6b35d3c52f0e",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Birla-Opus-dec26.page",
+   "title": "Up to ₹10,000 Instant Discount at Birla Opus",
+   "merchant": "Birla Opus",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Shopping",
+   "discount": {
+    "cap": 10000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "fa507fbb6d28",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Woodland-5aug26.page",
+   "title": "5% Extra Cashback at Woodland",
+   "merchant": "Woodland",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 5
+   },
+   "validTill": "2027-02-01",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "c131e832571f",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=zepto-2dec26.page",
+   "title": "5% Instant Discount at Zepto",
+   "merchant": "Zepto",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Groceries",
+   "discount": {
+    "percent": 5
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "abd7c093685b",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Yatra-1dec26.page",
+   "title": "Up to ₹7,500 Instant Discount on Flight bookings at Yatra",
+   "merchant": "Yatra",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Travel",
+   "discount": {
+    "cap": 7500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "aee5ba659300",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=amazon-nov26.page",
+   "title": "10% Instant Discount at Amazon",
+   "merchant": "Amazon",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 10
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "d899a157461e",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=flipkart-nov26.page",
+   "title": "10% Instant Discount at Flipkart",
+   "merchant": "Flipkart",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 10
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "982f1cbc0da3",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Abhibus-2nov26.page",
+   "title": "Flat ₹200 Instant Discount at AbhiBus",
+   "merchant": "AbhiBus",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Travel",
+   "discount": {
+    "flat": 200
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "00bb689295ab",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Intrcity-22oct26.page",
+   "title": "Flat ₹100 Instant Discount at IntrCity",
+   "merchant": "IntrCity",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Travel",
+   "discount": {
+    "flat": 100
+   },
+   "validTill": "2026-12-27",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "4e6c6f28eaa1",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Acer-dec26.page",
+   "title": "Up to 10% Instant Discount at Acer",
+   "merchant": "Acer",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "7bd9c14a7667",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Realme-dec26.page",
+   "title": "10% / Flat Instant Discount at realme",
+   "merchant": "realme",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "28088f9da534",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=PVR-INOX-13oct26.page",
+   "title": "Earn 10X Accelerated Rewards at PVR INOX",
+   "merchant": "PVR INOX",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Entertainment",
+   "discount": {},
+   "validTill": "2027-01-15",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "e11fc4480084",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=IFB-dec26.page",
+   "title": "Up to 20% Instant Discount at IFB",
+   "merchant": "IFB",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 20,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "3b081a626431",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Bosch-dec26.page",
+   "title": "Up to 20% Instant Discount at Bosch",
+   "merchant": "Bosch",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 20,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "8e3a02b227c2",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Panasonic-dec26.page",
+   "title": "Up to 12.50% Instant Discount at Panasonic",
+   "merchant": "Panasonic",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 12.5,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "1a3406dc5a69",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Godrej-dec26.page",
+   "title": "Up to 20% Instant discount at Godrej",
+   "merchant": "Godrej",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 20,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "d93705b970cf",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=sony-dec26.page",
+   "title": "Up to 10% Instant Discount at Sony",
+   "merchant": "Sony",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "bedf5d019156",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=LG-dec26.page",
+   "title": "Up to 26% Instant discount at LG",
+   "merchant": "LG",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 26,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "485916e1d6d2",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Lenovo-dec26.page",
+   "title": "Up to 10% Instant Cashback at Lenovo",
+   "merchant": "Lenovo",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "0cb2ca22974d",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=samsung-cd-dec26.page",
+   "title": "Up to 27.5% Instant Discount at Samsung",
+   "merchant": "Samsung",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 27.5,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "d929d87355f8",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Lloyd-dec26.page",
+   "title": "Up to 25% Instant Discount at Lloyd",
+   "merchant": "Lloyd",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 25,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "923a001e82f7",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=nothing-dec26.page",
+   "title": "Up to 6,000 Instant Discount at Nothing",
+   "merchant": "Nothing",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "cap": 6000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "07801061904e",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=OPPO-dec26.page",
+   "title": "Instant discount Up to ₹20,000 per card at OPPO",
+   "merchant": "OPPO",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "cap": 20000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "489de70c07d0",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=VIVO-dec26.page",
+   "title": "10% Instant Discount / Flat discount at vivo",
+   "merchant": "vivo",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 10,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "74f90e5c4df8",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Xiaomi-dec26.page",
+   "title": "Up to ₹10,000 Instant discount at Xiaomi",
+   "merchant": "Xiaomi",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "cap": 10000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "c0ce9c8e0dc0",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Medibuddy-16july26.page",
+   "title": "Up to 72% Off at MediBuddy",
+   "merchant": "MediBuddy",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Health",
+   "discount": {
+    "percent": 72,
+    "upTo": true
+   },
+   "validTill": "2027-03-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "052f292ebbdb",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=igp-1june26.page",
+   "title": "20% Instant Discount at IGP",
+   "merchant": "IGP",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 20
+   },
+   "validTill": "2027-03-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "276854ca4e20",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Interflora-1june26.page",
+   "title": "20% Instant Discount at Interflora",
+   "merchant": "Interflora",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 20
+   },
+   "validTill": "2027-03-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "8bb62719e388",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Haier-dec26.page",
+   "title": "Up to 27.50% Instant Discount at Haier",
+   "merchant": "Haier",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 27.5,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "03f92555c85b",
+   "sourceId": "hsbc",
+   "sourceName": "HSBC India",
+   "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/offers/unicorn-cardholder-offer-tncs.pdf",
+   "title": "Earn up to 6X reward points. Enjoy 2X reward points on newly launched Apple products and up to 6X reward points on existing Apple products with select HSBC credit cards on purchases via the HSBC Unicorn portal. Offer applies to HSBC Prive, Premier, Visa Platinum and RuPay Platinum credit cards.",
+   "detail": "Offer valid until 31 December 2026",
+   "merchant": "HSBC",
+   "payments": [
+    "HSBC"
+   ],
+   "payWith": "HSBC credit card",
+   "category": "Electronics",
+   "discount": {},
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "9167641c7c83",
+   "sourceId": "hsbc",
+   "sourceName": "HSBC India",
+   "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/offers/cashback-rupay-cb-tnc.pdf",
+   "title": "Save on international spends. Enjoy 5% cashback, up to ₹15,000 per calendar month, 0% forex mark-up and 0% dynamic currency conversion charges on HSBC RuPay Credit Card international point-of-sale transactions. Offer applies to HSBC RuPay Platinum and RuPay Cashback credit card. For persons in India.",
+   "detail": "Offer valid until 31 January 2027",
+   "merchant": "HSBC",
+   "payments": [
+    "HSBC"
+   ],
+   "payWith": "HSBC credit card",
+   "category": "Other",
+   "discount": {
+    "percent": 5,
+    "cap": 15000
+   },
+   "validTill": "2027-01-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "2d2af43731de",
+   "sourceId": "hsbc",
+   "sourceName": "HSBC India",
+   "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/offers/dyson-offer-tnc.pdf",
+   "title": "Get up to 10X accelerated reward points when you spend over ₹10,000.",
+   "detail": "Offer valid until 31 December 2026",
+   "merchant": "Dyson",
+   "payments": [
+    "HSBC"
+   ],
+   "payWith": "HSBC credit card",
+   "category": "Electronics",
+   "discount": {
+    "min": 10000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "cad4dabdbb32",
+   "sourceId": "hsbc",
+   "sourceName": "HSBC India",
+   "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/offers/lakme-salon-tnc.pdf",
+   "title": "Get ₹1,100 off when you spend ₹3,000 or more.",
+   "detail": "Offer valid until 31 December 2026",
+   "merchant": "Lakme Salon",
+   "payments": [
+    "HSBC"
+   ],
+   "payWith": "HSBC credit card",
+   "category": "Health",
+   "discount": {
+    "min": 3000,
+    "flat": 1100
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "1f1d4e050768",
+   "sourceId": "hsbc",
+   "sourceName": "HSBC India",
+   "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/offers/nykaa-tnc-lounge-credit-card.pdf",
+   "title": "Enjoy 10% off up to ₹1,000 on Nykaa Beauty and Nykaa Fashion.",
+   "detail": "Offer valid until 31 December 2026.",
+   "merchant": "Nykaa",
+   "payments": [
+    "HSBC"
+   ],
+   "payWith": "HSBC credit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 10,
+    "cap": 1000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "d8def9a50005",
+   "sourceId": "hsbc",
+   "sourceName": "HSBC India",
+   "url": "https://www.hsbc.bank.in/credit-cards/offers/",
+   "title": "Enjoy 10% off live events and get buy-one-get-one-free movie tickets on Saturdays with your HSBC credit card.",
+   "detail": "Offer valid until 31 December 2026",
+   "merchant": "BookMyShow Lounge",
+   "payments": [
+    "HSBC"
+   ],
+   "payWith": "HSBC credit card",
+   "category": "Entertainment",
+   "discount": {
+    "percent": 10
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "76bafd1209c6",
+   "sourceId": "hsbc",
+   "sourceName": "HSBC India",
+   "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/offers/district-by-zomato-offer-on-hsbc-credit-cards.pdf",
+   "title": "Save 10% on dining, activities and shopping. Plus, enjoy buy-one-get-one cinema tickets for less and enjoy movies on the big screen for less.",
+   "detail": "Offer valid until 31 December 2026",
+   "merchant": "District",
+   "payments": [
+    "HSBC"
+   ],
+   "payWith": "HSBC credit card",
+   "category": "Food & dining",
+   "discount": {
+    "percent": 10
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "0ee100de4809",
+   "sourceId": "hsbc",
+   "sourceName": "HSBC India",
+   "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/offers/starbucks-offer-tnc.pdf",
+   "title": "It starts with a SIP! Apply for an HSBC credit card and get ₹200 off on your next Starbucks purchase.",
+   "detail": "Offer valid until 31 December 2026",
+   "merchant": "Starbucks",
+   "payments": [
+    "HSBC"
+   ],
+   "payWith": "HSBC credit card",
+   "category": "Food & dining",
+   "discount": {},
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "e26b74353eb9",
+   "sourceId": "hsbc",
+   "sourceName": "HSBC India",
+   "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/offers/klook-tnc-taj-credit-card.pdf",
+   "title": "Enjoy 20% off up to ₹2,500",
+   "detail": "Offer valid until 31 December 2026.",
+   "merchant": "Klook",
+   "payments": [
+    "HSBC"
+   ],
+   "payWith": "HSBC Taj Credit Card",
+   "category": "Travel",
+   "discount": {
+    "percent": 20,
+    "cap": 2500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "10cd8fa826ee",
+   "sourceId": "hsbc",
+   "sourceName": "HSBC India",
+   "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/offers/tata-cliq-tnc-taj-credit-card.pdf",
+   "title": "Enjoy 20% off up to ₹15,000",
+   "detail": "Offer valid until 31 December 2026.",
+   "merchant": "Tata CliQ Luxury",
+   "payments": [
+    "HSBC"
+   ],
+   "payWith": "HSBC Taj Credit Card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 20,
+    "cap": 15000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "4fe179435c27",
+   "sourceId": "hsbc",
+   "sourceName": "HSBC India",
+   "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/offers/vijay-sales-tnc-taj-credit-card.pdf",
+   "title": "Enjoy 20% off up to ₹10,000",
+   "detail": "Offer valid until 31 December 2026.",
+   "merchant": "Vijay Sales",
+   "payments": [
+    "HSBC"
+   ],
+   "payWith": "HSBC Taj Credit Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 20,
+    "cap": 10000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "6eeb7a3a1cf9",
+   "sourceId": "hsbc",
+   "sourceName": "HSBC India",
+   "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/offers/nykaa-tnc-taj-credit-card.pdf",
+   "title": "Enjoy 20% off up to ₹2,000",
+   "detail": "Offer valid until 31 December 2026.",
+   "merchant": "Nykaa Beauty",
+   "payments": [
+    "HSBC"
+   ],
+   "payWith": "HSBC Taj Credit Card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 20,
+    "cap": 2000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "a96da715e10f",
+   "sourceId": "hsbc",
+   "sourceName": "HSBC India",
+   "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/offers/amazon-taj-tnc.pdf",
+   "title": "Enjoy 20% off, up to ₹3,000, when you spend ₹10,000 or more.",
+   "detail": "Offer valid until 31 December 2026.",
+   "merchant": "Amazon",
+   "payments": [
+    "HSBC"
+   ],
+   "payWith": "HSBC Taj Credit Card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 20,
+    "cap": 3000,
+    "min": 10000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "823f05f978c3",
+   "sourceId": "hsbc",
+   "sourceName": "HSBC India",
+   "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/offers/cleartrip-taj-tnc.pdf",
+   "title": "Enjoy 20% off, up to ₹3,000 on domestic flights and ₹10,000 on international flights.",
+   "detail": "Offer valid until 31 December 2026.",
+   "merchant": "Cleartrip",
+   "payments": [
+    "HSBC"
+   ],
+   "payWith": "HSBC Taj Credit Card",
+   "category": "Travel",
+   "discount": {
+    "percent": 20,
+    "cap": 3000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "f16bc59f3da9",
+   "sourceId": "hsbc",
+   "sourceName": "HSBC India",
+   "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/offers/myntra-offer-tnc.pdf",
+   "title": "Enjoy 20% off, up to ₹2,500, when you spend ₹10,000 or more.",
+   "detail": "Offer valid until 31 December 2026.",
+   "merchant": "Myntra",
+   "payments": [
+    "HSBC"
+   ],
+   "payWith": "HSBC Taj Credit Card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 20,
+    "cap": 2500,
+    "min": 10000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "31ec70b76fa8",
+   "sourceId": "hsbc",
+   "sourceName": "HSBC India",
+   "url": "https://www.hsbc.bank.in/content/dam/hsbc/in/documents/credit-cards/offers/hsbc-serve-playbook.pdf",
+   "title": "Enjoy 10% off, up to ₹100, on racquet sports court bookings across India, and get one complimentary slot per month, with the Hudle app.",
+   "detail": "Offer valid until 31 December 2026.",
+   "merchant": "HSBC SERVE",
+   "payments": [
+    "HSBC"
+   ],
+   "payWith": "HSBC Taj Credit Card",
+   "category": "Other",
+   "discount": {
+    "percent": 10,
+    "cap": 100
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "9c198a5258f8",
+   "sourceId": "icici",
+   "sourceName": "ICICI Bank",
+   "url": "https://www.icici.bank.in/offers/apple",
+   "title": "Up to ₹15,000 instant cashback on Apple",
+   "detail": "with ICICI Bank Credit Card and ICICI Bank Credit Card EMI",
+   "merchant": "Apple",
+   "payments": [
+    "ICICI Bank"
+   ],
+   "payWith": "ICICI Bank credit card or credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "cap": 15000
+   },
+   "validTill": "2026-12-26",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "a931d21e4660",
+   "sourceId": "icici",
+   "sourceName": "ICICI Bank",
+   "url": "https://www.icici.bank.in/offers/iphone-credit-card-offer",
+   "title": "Upgrade to iPhone 17 at 75% of the price on iPhone for Life",
+   "detail": "Use ICICI Bank Credit Cards",
+   "merchant": "Apple",
+   "payments": [
+    "ICICI Bank"
+   ],
+   "payWith": "ICICI Bank credit card",
+   "category": "Electronics",
+   "discount": {},
+   "validTill": "2026-12-26",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "ee5c1b0d0265",
+   "sourceId": "icici",
+   "sourceName": "ICICI Bank",
+   "url": "https://www.icici.bank.in/offers/tax-buddy-discount-offer",
+   "title": "20% off on all tax related services on TaxBuddy",
+   "detail": "Pay using ICICI Bank Credit, Debit Cards & Net Banking",
+   "merchant": "TaxBuddy",
+   "payments": [
+    "ICICI Bank"
+   ],
+   "payWith": "ICICI Bank credit card, debit card or net banking",
+   "category": "Other",
+   "discount": {
+    "percent": 20
+   },
+   "validTill": "2027-04-30",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "3ccf0dedee09",
+   "sourceId": "icici",
+   "sourceName": "ICICI Bank",
+   "url": "https://www.icici.bank.in/offers/insigh-vacation",
+   "title": "10% off on Travel in style",
+   "detail": "Using your ICICI Bank Debit Card,Credit Card",
+   "merchant": "Insight Vacations",
+   "payments": [
+    "ICICI Bank"
+   ],
+   "payWith": "ICICI Bank credit card or debit card",
+   "category": "Travel",
+   "discount": {
+    "percent": 10
+   },
+   "validTill": "2027-12-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "530cd93417b1",
+   "sourceId": "icici",
+   "sourceName": "ICICI Bank",
+   "url": "https://www.icici.bank.in/offers/get-20-percent-instant-discount-at-surat-diamond",
+   "title": "20% off on Surat Diamond",
+   "detail": "ICICI Bank Credit Cards, Debit Cards and Net Banking",
+   "merchant": "Surat Diamond",
+   "payments": [
+    "ICICI Bank"
+   ],
+   "payWith": "ICICI Bank credit card, debit card or net banking",
+   "category": "Shopping",
+   "discount": {
+    "percent": 20
+   },
+   "validTill": "2027-03-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "aaf6997523fb",
+   "sourceId": "icici",
+   "sourceName": "ICICI Bank",
+   "url": "https://www.icici.bank.in/offers/cleartax",
+   "title": "Up to 75% discount. Up to 75% off on tax filing plans and services.",
+   "detail": "Applicable on ICICI Bank Credit Cards, Debit Cards and Net Banking.",
+   "merchant": "ClearTax",
+   "payments": [
+    "ICICI Bank"
+   ],
+   "payWith": "ICICI Bank credit card, debit card or net banking",
+   "category": "Other",
+   "discount": {
+    "percent": 75,
+    "upTo": true
+   },
+   "validTill": "2027-03-31",
+   "fetchedAt": "2026-12-25T07:26:36.895Z"
+  }
+ ],
+ "sources": [
+  {
+   "id": "axis",
+   "name": "Axis Bank",
+   "url": "https://www.axis.bank.in/offers",
+   "state": "live",
+   "count": 119,
+   "checkedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "sbi-card",
+   "name": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers.page",
+   "state": "live",
+   "count": 33,
+   "checkedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "hsbc",
+   "name": "HSBC India",
+   "url": "https://www.hsbc.bank.in/credit-cards/offers/",
+   "state": "live",
+   "count": 16,
+   "checkedAt": "2026-12-25T07:26:36.895Z"
+  },
+  {
+   "id": "icici",
+   "name": "ICICI Bank",
+   "url": "https://www.icici.bank.in/offers",
+   "state": "live",
+   "count": 6,
+   "checkedAt": "2026-12-25T07:26:36.895Z"
+  }
+ ]
+}

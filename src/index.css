@@ -1,120 +1,150 @@
+@import "@fontsource-variable/anek-latin/standard.css";
+@import "@fontsource/dm-mono/latin-500.css";
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
-
+/* Offers are drawn as bus tickets: one paper colour per kind of spending, always dark ink on paper. */
 @layer base {
   :root {
-    --background: 222 47% 11%;
-    --foreground: 210 40% 98%;
-
-    --card: 217 33% 17%;
-    --card-foreground: 210 40% 98%;
-
-    --popover: 222 47% 11%;
-    --popover-foreground: 210 40% 98%;
-
-    --primary: 217 91% 60%;
+    --background: 270 25% 97%;
+    --foreground: 281 42% 13%;
+    --card: 0 0% 100%;
+    --card-foreground: 281 42% 13%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 281 42% 13%;
+    --primary: 281 42% 16%;
     --primary-foreground: 0 0% 100%;
-
-    --secondary: 217 33% 17%;
-    --secondary-foreground: 210 40% 98%;
-
-    --muted: 217 33% 17%;
-    --muted-foreground: 215 20% 65%;
-
-    --accent: 217 91% 60%;
-    --accent-foreground: 0 0% 100%;
-
-    --destructive: 0 63% 31%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 217 33% 17%;
-    --input: 217 33% 17%;
-    --ring: 217 91% 60%;
-
+    --secondary: 275 20% 92%;
+    --secondary-foreground: 281 42% 13%;
+    --muted: 275 20% 93%;
+    --muted-foreground: 280 12% 38%;
+    --accent: 275 20% 90%;
+    --accent-foreground: 281 42% 13%;
+    --destructive: 356 72% 42%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 275 15% 86%;
+    --input: 275 12% 56%;
+    --ring: 281 60% 40%;
     --radius: 0.75rem;
 
-    /* Custom design tokens */
-    --shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
-    --shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4);
-    --shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5);
-    --shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.6);
-    
-    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  }
-}
+    --turmeric: 44 100% 55%;
+    --chilli: 356 72% 42%;
 
-@layer base {
+    --ticket-ink: 281 42% 13%;
+    --ticket-food: 46 100% 74%;
+    --ticket-travel: 214 88% 86%;
+    --ticket-grocery: 138 50% 82%;
+    --ticket-shop: 343 90% 89%;
+    --ticket-other: 258 70% 90%;
+  }
+
+  .dark {
+    --background: 278 30% 8%;
+    --foreground: 275 25% 95%;
+    --card: 278 25% 13%;
+    --card-foreground: 275 25% 95%;
+    --popover: 278 25% 13%;
+    --popover-foreground: 275 25% 95%;
+    --primary: 44 100% 55%;
+    --primary-foreground: 281 42% 10%;
+    --secondary: 278 20% 19%;
+    --secondary-foreground: 275 25% 95%;
+    --muted: 278 20% 17%;
+    --muted-foreground: 275 12% 70%;
+    --accent: 278 20% 22%;
+    --accent-foreground: 275 25% 95%;
+    --destructive: 356 80% 68%;
+    --destructive-foreground: 281 42% 10%;
+    --border: 278 18% 23%;
+    --input: 278 12% 48%;
+    --ring: 44 100% 55%;
+    --chilli: 356 80% 70%;
+  }
+
   * {
     @apply border-border;
   }
 
-  body {
-    @apply bg-background text-foreground antialiased;
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+  html {
+    -webkit-text-size-adjust: 100%;
   }
 
-  h1, h2, h3, h4, h5, h6 {
-    @apply font-semibold tracking-tight;
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+    font-size: 1.0625rem;
+    line-height: 1.5;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
   }
 }
 
-@layer utilities {
-  .text-balance {
-    text-wrap: balance;
-  }
-  
-  .shadow-card {
-    box-shadow: var(--shadow-md);
-  }
-  
-  .shadow-card-hover {
-    box-shadow: var(--shadow-lg);
-  }
-  
-  .transition-smooth {
-    transition: var(--transition-smooth);
+@layer components {
+  .display {
+    font-stretch: 85%;
+    @apply font-extrabold leading-[0.95] tracking-tight;
   }
 
-  /* Desktop background styling - sharper and cleaner */
-  .desktop-background {
-    background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #334155 100%);
+  /* The notches sit on the tear line, which is --stub from the left. */
+  .ticket {
+    --stub: 7.25rem;
+    --notch: 0.55rem;
+    @apply grid text-ticket-ink;
+    grid-template-columns: var(--stub) minmax(0, 1fr);
+    border-radius: 0.5rem;
+    mask:
+      radial-gradient(circle var(--notch) at var(--stub) 0, #0000 98%, #000) top / 100% 51% no-repeat,
+      radial-gradient(circle var(--notch) at var(--stub) 100%, #0000 98%, #000) bottom / 100% 51% no-repeat;
   }
 
-  .desktop-background iframe {
-    filter: brightness(1.1) contrast(1.15) saturate(1.2) blur(0px);
-    image-rendering: -webkit-optimize-contrast;
-    image-rendering: crisp-edges;
-    transform: scale(1.5);
-    transform-origin: center center;
+  .ticket-stub {
+    border-right: 2px dashed hsl(var(--ticket-ink) / 0.35);
   }
 
-  /* Mobile background styling - different from desktop */
-  .mobile-background {
-    background: linear-gradient(135deg, #581c87 0%, #1e3a8a 50%, #312e81 100%);
-    position: relative;
+  .chip {
+    @apply inline-flex min-h-10 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border bg-card px-4 text-base transition-colors hover:border-foreground/40;
   }
 
-  .mobile-background::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: 
-      radial-gradient(circle at 20% 50%, rgba(120, 119, 198, 0.3) 0%, transparent 50%),
-      radial-gradient(circle at 80% 80%, rgba(139, 92, 246, 0.3) 0%, transparent 50%);
-    animation: gradientShift 15s ease infinite;
+  .chip[aria-pressed="true"],
+  .chip[aria-current="page"] {
+    @apply border-primary bg-primary text-primary-foreground;
   }
 
-  @keyframes gradientShift {
-    0%, 100% {
-      opacity: 1;
-    }
-    50% {
-      opacity: 0.8;
-    }
+  .field {
+    @apply h-11 rounded-lg border border-input bg-card px-3 text-base text-foreground placeholder:text-muted-foreground;
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.leaflet-container {
+  font: inherit;
+  background: hsl(var(--muted));
+  z-index: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
 }

@@ -1,92 +1,63 @@
-import { Mail, MapPin, Phone } from 'lucide-react';
+import { useOffers } from "@/lib/offers";
+import { useCity, usePlaces } from "@/lib/places";
+
+const link = "font-semibold underline underline-offset-4";
 
 const About = () => {
+  const { city } = useCity();
+  const release = usePlaces(city.id).data?.release.slice(0, 10);
+  const sources = useOffers().data?.sources ?? [];
   return (
-    <div className="min-h-screen bg-background py-16 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-4xl mx-auto">
-        {/* Header */}
-        <div className="text-center mb-12 animate-fade-in">
-          <h1 className="text-4xl sm:text-5xl font-bold text-foreground mb-4">
-            About Maply
-          </h1>
-          <div className="w-20 h-1 bg-primary mx-auto rounded-full" />
-        </div>
-
-        {/* Content */}
-        <div className="space-y-8 animate-fade-in">
-          {/* Mission */}
-          <div className="bg-card rounded-2xl p-8 shadow-card">
-            <h2 className="text-2xl font-bold text-foreground mb-4">Our Mission</h2>
-            <p className="text-muted-foreground leading-relaxed text-lg">
-              Maply is dedicated to helping you discover the best local places in your city. 
-              Whether you're looking for a cozy cafe to work from, a restaurant for a special 
-              dinner, or a quick bite from a food truck, we've got you covered.
-            </p>
-          </div>
-
-          {/* What We Offer */}
-          <div className="bg-card rounded-2xl p-8 shadow-card">
-            <h2 className="text-2xl font-bold text-foreground mb-4">What We Offer</h2>
-            <p className="text-muted-foreground leading-relaxed text-lg mb-4">
-              Our platform provides a curated collection of the finest establishments, complete 
-              with ratings, descriptions, and locations. We make it easy to find exactly what 
-              you're looking for with our intuitive category filters.
-            </p>
-            <ul className="space-y-3 text-muted-foreground">
-              <li className="flex items-start">
-                <span className="text-primary mr-2 text-xl">•</span>
-                <span>Comprehensive listings of cafes, restaurants, and food spots</span>
-              </li>
-              <li className="flex items-start">
-                <span className="text-primary mr-2 text-xl">•</span>
-                <span>User ratings and detailed descriptions</span>
-              </li>
-              <li className="flex items-start">
-                <span className="text-primary mr-2 text-xl">•</span>
-                <span>Easy-to-use category filters</span>
-              </li>
-              <li className="flex items-start">
-                <span className="text-primary mr-2 text-xl">•</span>
-                <span>Regularly updated information</span>
-              </li>
-            </ul>
-          </div>
-
-          {/* Contact */}
-          <div className="bg-card rounded-2xl p-8 shadow-card">
-            <h2 className="text-2xl font-bold text-foreground mb-6">Get in Touch</h2>
-            <div className="space-y-4">
-              <div className="flex items-center space-x-4">
-                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
-                  <Mail className="h-6 w-6 text-primary" />
-                </div>
-                <div>
-                  <p className="text-sm text-muted-foreground">Email</p>
-                  <p className="text-foreground font-medium">hello@localspots.com</p>
-                </div>
-              </div>
-              <div className="flex items-center space-x-4">
-                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
-                  <Phone className="h-6 w-6 text-primary" />
-                </div>
-                <div>
-                  <p className="text-sm text-muted-foreground">Phone</p>
-                  <p className="text-foreground font-medium">+1 (555) 123-4567</p>
-                </div>
-              </div>
-              <div className="flex items-center space-x-4">
-                <div className="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center">
-                  <MapPin className="h-6 w-6 text-primary" />
-                </div>
-                <div>
-                  <p className="text-sm text-muted-foreground">Location</p>
-                  <p className="text-foreground font-medium">123 Main Street, Your City</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
+    <div className="mx-auto max-w-2xl space-y-10 px-4 pt-10 text-lg sm:px-6">
+      <header>
+        <h1 className="display text-5xl sm:text-6xl">About Mapily</h1>
+        <p className="mt-5 text-xl">
+          Mapily helps you find somewhere to eat and the offer that takes the most off the bill.
+        </p>
+      </header>
+      <section className="space-y-3">
+        <h2 className="text-2xl font-bold">Where offers come from</h2>
+        <p>
+          Mapily reads the public offer pages of the banks below and refreshes them about every half hour. Each offer links to the page it
+          came from. If a page can't be read, you see the last saved copy with its age, never a made-up offer.
+        </p>
+        <ul className="list-disc space-y-1 pl-6">
+          {sources.map((s) => (
+            <li key={s.id}>
+              <a className={link} href={s.url} target="_blank" rel="noopener noreferrer">
+                {s.name}
+              </a>
+            </li>
+          ))}
+        </ul>
+        <p>
+          Savings are worked out from the wording of each offer. Some offers leave out limits, and the bank has the final say, so check the terms before
+          you pay.
+        </p>
+      </section>
+      <section className="space-y-3">
+        <h2 className="text-2xl font-bold">Where places come from</h2>
+        <p>
+          Places are from the{" "}
+          <a className={link} href="https://overturemaps.org" target="_blank" rel="noopener noreferrer">
+            Overture Maps Foundation
+          </a>
+          {release && `, ${release} release`}, which combines open data from Meta, Foursquare, Microsoft and others. Some may have
+          moved or closed. Map tiles are from{" "}
+          <a className={link} href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">
+            OpenStreetMap
+          </a>{" "}
+          contributors.
+        </p>
+      </section>
+      <section className="space-y-3">
+        <h2 className="text-2xl font-bold">What stays private</h2>
+        <p>
+          Saved places and the payment methods you pick stay in this browser. Your location is never sent to
+          Mapily. If you use "Near me", places are sorted on your device and the map opens where you are, so OpenStreetMap, which
+          sends the map images, can tell roughly which area you are viewing.
+        </p>
+      </section>
     </div>
   );
 };
