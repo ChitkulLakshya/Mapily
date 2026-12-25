@@ -26,11 +26,16 @@ function read<T>(key: string, initial: T): T {
 }
 
 function subscribe(fn: () => void) {
+  // Another tab managed to store a newer choice, so it replaces one this tab couldn't store.
+  const onStorage = (e: StorageEvent) => {
+    if (e.key) unsaved.delete(e.key);
+    fn();
+  };
   listeners.add(fn);
-  window.addEventListener("storage", fn);
+  window.addEventListener("storage", onStorage);
   return () => {
     listeners.delete(fn);
-    window.removeEventListener("storage", fn);
+    window.removeEventListener("storage", onStorage);
   };
 }
 

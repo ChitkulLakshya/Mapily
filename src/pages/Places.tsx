@@ -74,9 +74,12 @@ const Places = () => {
   }, [found]);
   // A location or area belongs to the city it was chosen in.
   const cityNow = useRef(city.id);
+  /** Goes up with each request and city change, so a late answer to an old request is ignored. */
+  const locateRequest = useRef(0);
   useEffect(() => {
     if (cityNow.current === city.id) return;
     cityNow.current = city.id;
+    locateRequest.current++;
     setMe(undefined);
     setLocating(false);
     setParams((p) => {
@@ -89,16 +92,17 @@ const Places = () => {
     if (me) return setMe(undefined);
     if (!navigator.geolocation) return void toast.error("This browser can't share your location");
     setLocating(true);
+    const request = ++locateRequest.current;
     navigator.geolocation.getCurrentPosition(
       ({ coords }) => {
-        if (cityNow.current !== city.id) return;
+        if (request !== locateRequest.current) return;
         setLocating(false);
         const here: [number, number] = [coords.latitude, coords.longitude];
         if (distanceKm(here, city.centre) > 60) return void toast.error(`You seem to be outside ${city.name}`);
         setMe(here);
       },
       () => {
-        if (cityNow.current !== city.id) return;
+        if (request !== locateRequest.current) return;
         setLocating(false);
         toast.error("Your location isn't available. Allow it in your browser, or pick an area instead.");
       },
