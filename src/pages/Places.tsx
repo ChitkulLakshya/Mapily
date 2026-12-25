@@ -1,276 +1,225 @@
-import { useState, useEffect, useRef } from "react";
-import { useParams, useNavigate } from "react-router-dom";
-import { fetchPlacesByCategory } from "@/services/sheetService";
-import PlaceCard from "@/components/PlaceCard";
-import { Loader2 } from "lucide-react";
-import { useToast } from "@/hooks/use-toast";
-import AOS from "aos";
-import "aos/dist/aos.css";
+import { Dices, List, LocateFixed, Map as MapIcon, Search } from "lucide-react";
+import { lazy, Suspense, useCallback, useDeferredValue, useEffect, useMemo, useState } from "react";
+import { useNavigate, useParams, useSearchParams } from "react-router-dom";
+import { toast } from "sonner";
+import { PlaceRow } from "@/components/PlaceRow";
+import { findMerchant, runsIn, useOffers } from "@/lib/offers";
+import { CATEGORIES, distanceKm, kindLabel, useCity, usePlaces, type Place } from "@/lib/places";
+import { cn } from "@/lib/utils";
 
-/* ====== Types ====== */
-export interface Place {
-  Name: string;
-  Links: string;
-  Cost: string | number;
-  Collections: string;
-  Cuisines: string;
-  Timings: string;
-  Photo_URL: string;
-  category: string;
-  latitude?: string | number;
-  longitude?: string | number;
-}
+const PlacesMap = lazy(() => import("@/components/PlacesMap"));
+const PAGE = 30;
 
-/* ====== Categories ====== */
-const categories = [
-  { name: "Cafes", image: "/images/cafes.jpg" },
-  { name: "Restaurants", image: "/images/restaurants.jpg" },
-  { name: "Food Trucks", image: "/images/foodtrucks.jpg" },
-  { name: "Breakfast", image: "/images/breakfast.jpg" },
-  { name: "Fast Food", image: "/images/fastfood.jpg" },
-  { name: "Snacks", image: "/images/snacks.jpg" },
-  { name: "Desserts", image: "/images/desserts.jpg" },
-];
-
-/* ====== Main Category Layout (tall cards) ====== */
-// We will handle responsive layout in the render method using Tailwind classes
-// instead of hardcoded grid spans here for mobile.
-const CATEGORY_LAYOUT = [
-  { key: "Cafes", colSpan: 3, rowSpan: 2, h: "480px" },
-  { key: "Restaurants", colSpan: 3, rowSpan: 2, h: "480px" },
-  { key: "Food Trucks", colSpan: 2, rowSpan: 1, h: "350px" },
-  { key: "Breakfast", colSpan: 2, rowSpan: 1, h: "350px" },
-  { key: "Fast Food", colSpan: 2, rowSpan: 1, h: "350px" },
-  { key: "Snacks", colSpan: 3, rowSpan: 1, h: "300px" },
-  { key: "Desserts", colSpan: 3, rowSpan: 1, h: "300px" },
-];
-
-/* ====== Inside-category grid settings ====== */
-// We'll use Tailwind grid classes instead of inline styles for responsiveness
-const INSIDE_GRID_SETTINGS: Record<string, { columns: number; rowHeight: string }> = {
-  default: { columns: 3, rowHeight: "1fr" },
-  // ... others kept for reference if needed, but we'll override with CSS
-};
-
-/* ====== Places Component ====== */
 const Places = () => {
-  const { category } = useParams<{ category?: string }>();
+  const { category } = useParams();
+  const { city } = useCity();
   const navigate = useNavigate();
-  
-  const [places, setPlaces] = useState<Place[]>([]);
-  const [filteredPlaces, setFilteredPlaces] = useState<Place[]>([]);
-  // selectedCategory is now derived from the URL parameter
-  const selectedCategory = category || null;
-  
-  const [loading, setLoading] = useState(true);
-  const { toast } = useToast();
-  const videoRef = useRef<HTMLVideoElement | null>(null);
+  const [params, setParams] = useSearchParams();
+  const query = usePlaces(city.id);
+  const offers = useOffers();
+  const q = params.get("q") ?? "";
+  const area = params.get("area") ?? "";
+  const search = useDeferredValue(q);
+  const dealsOnly = params.get("offers") === "1";
 
-  useEffect(() => {
-    AOS.init({ duration: 1000, once: true });
-  }, []);
+  const [me, setMe] = useState<[number, number]>();
+  const [locating, setLocating] = useState(false);
+  const [limit, setLimit] = useState(PAGE);
+  const [active, setActive] = useState<string>();
+  const [showMap, setShowMap] = useState(false);
 
-  // Fetch places when category changes
-  useEffect(() => {
-    if (selectedCategory) {
-      loadPlacesByCategory(selectedCategory);
-    } else {
-      setFilteredPlaces([]);
-      setPlaces([]);
-      setLoading(false); // Ensure loading is false when no category is selected
+  const set = (key: string, value: string) =>
+    setParams((p) => {
+      if (value) p.set(key, value);
+      else p.delete(key);
+      return p;
+    }, { replace: true });
+
+  const all = useMemo(() => query.data?.places ?? [], [query.data]);
+  const areas = useMemo(() => {
+    const n = new Map<string, number>();
+    all.forEach((p) => p.area && n.set(p.area, (n.get(p.area) ?? 0) + 1));
+    return [...n].sort(([a], [b]) => a.localeCompare(b));
+  }, [all]);
+
+  const withOffers = useMemo(
+    () => new Set(offers.data?.offers.filter((o) => runsIn(o, city.id)).map((o) => o.merchant)),
+    [offers.data, city.id],
+  );
+
+  const found = useMemo(() => {
+    const words = search.toLowerCase().split(/\s+/).filter(Boolean);
+    const list = all.filter((p) => {
+      if (category && p.category !== category) return false;
+      if (area && p.area !== area) return false;
+      if (dealsOnly && !withOffers.has(findMerchant(p.name) ?? "")) return false;
+      const text = `${p.name} ${p.area ?? ""} ${p.address ?? ""} ${kindLabel(p.kind)} ${p.category}`.toLowerCase();
+      return words.every((w) => text.includes(w));
+    });
+    if (me) {
+      const at = new Map(list.map((p) => [p.id, distanceKm(me, [p.lat, p.lng])]));
+      return list.sort((a, b) => at.get(a.id)! - at.get(b.id)!);
     }
-  }, [selectedCategory]);
-
-  async function loadPlacesByCategory(category: string) {
-    try {
-      setLoading(true);
-      const data = await fetchPlacesByCategory(category);
-      setPlaces(data || []);
-      setFilteredPlaces(data || []);
-    } catch (err) {
-      console.error(err);
-      toast({
-        title: "Error",
-        description: "Failed to load places from database. Please check your connection.",
-        variant: "destructive",
-      });
-      setPlaces([]);
-      setFilteredPlaces([]);
-    } finally {
-      setLoading(false);
+    // Names that match come before addresses that match.
+    if (words.length) {
+      const inName = (p: Place) => Number(words.every((w) => p.name.toLowerCase().includes(w)));
+      return list.sort((a, b) => inName(b) - inName(a));
     }
-  }
+    return list;
+  }, [all, category, area, search, me, dealsOnly, withOffers]);
 
-  /* Scroll-controlled background video */
   useEffect(() => {
-    const video = videoRef.current;
-    if (!video) return;
-    let targetTime = 0;
-    let currentTime = 0;
-    let raf = 0;
+    setLimit(PAGE);
+    setActive(undefined);
+  }, [found]);
+  useEffect(() => setMe(undefined), [city.id]);
 
-    const update = () => {
-      if (!isNaN(video.duration) && video.duration > 0) {
-        currentTime += (targetTime - currentTime) * 0.12;
-        video.currentTime = Math.max(0, Math.min(video.duration, currentTime));
-      }
-      raf = requestAnimationFrame(update);
-    };
+  const locate = () => {
+    if (me) return setMe(undefined);
+    if (!navigator.geolocation) return void toast.error("This browser can't share your location");
+    setLocating(true);
+    navigator.geolocation.getCurrentPosition(
+      ({ coords }) => {
+        setLocating(false);
+        const here: [number, number] = [coords.latitude, coords.longitude];
+        if (distanceKm(here, city.centre) > 60) return void toast.error(`You seem to be outside ${city.name}`);
+        setMe(here);
+      },
+      () => {
+        setLocating(false);
+        toast.error("Your location isn't available. Allow it in your browser, or pick an area instead.");
+      },
+      { timeout: 10_000, maximumAge: 300_000 },
+    );
+  };
 
-    const onScroll = () => {
-      const scrollTop = window.scrollY;
-      const maxScroll = document.body.scrollHeight - window.innerHeight;
-      const frac = Math.max(0, Math.min(1, maxScroll > 0 ? scrollTop / maxScroll : 0));
-      if (!isNaN(video.duration) && video.duration > 0) targetTime = frac * video.duration;
-    };
+  const reveal = useCallback(
+    (id: string) => {
+      const at = found.findIndex((p) => p.id === id);
+      if (at < 0) return;
+      setLimit((n) => Math.max(n, at + 5));
+      setActive(id);
+      setShowMap(false);
+      requestAnimationFrame(() =>
+        requestAnimationFrame(() => document.getElementById(`place-${id}`)?.scrollIntoView({ block: "center", behavior: "smooth" })),
+      );
+    },
+    [found],
+  );
 
-    const onLoaded = () => {
-      update();
-      window.addEventListener("scroll", onScroll, { passive: true });
-    };
-
-    video.addEventListener("loadedmetadata", onLoaded);
-    if (!isNaN(video.duration) && video.duration > 0) onLoaded();
-
-    return () => {
-      cancelAnimationFrame(raf);
-      window.removeEventListener("scroll", onScroll);
-      video.removeEventListener("loadedmetadata", onLoaded);
-    };
-  }, []);
-
-  const getCategoryLayout = (name: string) =>
-    CATEGORY_LAYOUT.find((c) => c.key === name) ?? { colSpan: 2, rowSpan: 1, h: "240px" };
-  const getInsideGridSettings = (name?: string) =>
-    INSIDE_GRID_SETTINGS[name ?? ""] ?? INSIDE_GRID_SETTINGS.default;
+  const surprise = () => {
+    // Near you, stay within walking or a short ride; otherwise anywhere in the results.
+    const pool = me ? found.slice(0, 40) : found;
+    const p = pool[Math.floor(Math.random() * pool.length)];
+    if (p) reveal(p.id);
+  };
 
   return (
-    <div className="relative min-h-screen overflow-hidden">
-      <style>{`
-        .category-card {
-          grid-column: span 1;
-          grid-row: span 1;
-          height: 200px;
-        }
-        @media (min-width: 640px) {
-          .category-card {
-            height: 250px;
-          }
-        }
-        @media (min-width: 1024px) {
-          .category-card {
-            grid-column: span var(--col-span);
-            grid-row: span var(--row-span);
-            height: var(--height);
-            min-height: var(--height);
-          }
-        }
-      `}</style>
-      {/* Background Video */}
-      <video
-        ref={videoRef}
-        muted
-        playsInline
-        className="fixed top-0 left-0 w-full h-full object-cover z-[-10]"
-      >
-        <source src="/videos/bg-places.mp4" type="video/mp4" />
-      </video>
-      <div className="fixed inset-0 bg-black/30 z-[-5]" />
+    <div className="mx-auto max-w-6xl px-4 pt-10 sm:px-6">
+      <h1 className="display text-5xl sm:text-6xl">
+        {category ?? "Places to eat"} <span className="text-muted-foreground">in {city.name}</span>
+      </h1>
 
-      <div className="relative z-10 py-12 px-4 sm:px-6 lg:px-8 min-h-screen">
-        <div className="max-w-7xl mx-auto">
-          {/* MAIN: Explore Categories */}
-          {!selectedCategory && (
-            <>
-              <h1
-                className="text-4xl sm:text-5xl font-bold text-white mb-12 text-center"
-                data-aos="fade-up"
-              >
-                Explore Categories
-              </h1>
+      <nav aria-label="Kinds of place" className="no-scrollbar -mx-4 mt-5 flex gap-2 overflow-x-auto px-4 py-1 sm:mx-0 sm:flex-wrap sm:px-0">
+        {[undefined, ...CATEGORIES.map((c) => c.name)].map((name) => (
+          <button
+            key={name ?? "all"}
+            type="button"
+            className="chip"
+            aria-pressed={category === name}
+            onClick={() => navigate({ pathname: name ? `/places/${encodeURIComponent(name)}` : "/places", search: params.toString() })}
+          >
+            {name ?? "All"}
+          </button>
+        ))}
+      </nav>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-4">
-                {categories.map((cat) => {
-                  const layout = getCategoryLayout(cat.name);
-                  
-                  return (
-                    <div
-                      key={cat.name}
-                      role="button"
-                      tabIndex={0}
-                      onClick={() => navigate(`/places/${cat.name}`)}
-                      onKeyDown={(e) =>
-                        e.key === "Enter" && navigate(`/places/${cat.name}`)
-                      }
-                      data-aos="fade-up"
-                      className="category-card relative cursor-pointer overflow-hidden rounded-2xl shadow-2xl transform hover:scale-105 transition-transform"
-                      style={{
-                        '--col-span': layout.colSpan,
-                        '--row-span': layout.rowSpan,
-                        '--height': layout.h,
-                      } as React.CSSProperties}
-                    >
-                      <img src={cat.image} alt={cat.name} className="w-full h-full object-cover" />
-                      <div className="absolute inset-0 bg-black/40 flex items-center justify-center">
-                        <h2 className="text-2xl sm:text-3xl font-bold text-white">{cat.name}</h2>
-                      </div>
-                    </div>
-                  );
-                })}
-              </div>
-            </>
+      <div className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-[1fr_14rem_auto_auto]">
+        <div className="relative max-sm:col-span-2">
+          <Search className="pointer-events-none absolute left-3 top-3 h-5 w-5 text-muted-foreground" aria-hidden />
+          <input type="search" value={q} onChange={(e) => set("q", e.target.value)} aria-label="Search places" placeholder="Name, dish or street" className="field w-full pl-10" />
+        </div>
+        <select aria-label="Area" value={area} onChange={(e) => set("area", e.target.value)} className="field max-sm:col-span-2">
+          <option value="">Every area</option>
+          {areas.map(([name, n]) => (
+            <option key={name} value={name}>
+              {name} ({n})
+            </option>
+          ))}
+        </select>
+        <button type="button" className="chip h-11 justify-center rounded-lg" aria-pressed={!!me} onClick={locate} disabled={locating}>
+          <LocateFixed className="h-4 w-4" aria-hidden /> {locating ? "Finding you…" : "Near me"}
+        </button>
+        <button type="button" className="chip h-11 justify-center rounded-lg" onClick={surprise} disabled={!found.length}>
+          <Dices className="h-4 w-4" aria-hidden /> Pick one for me
+        </button>
+      </div>
+
+      <label className="mt-2 flex min-h-10 w-fit cursor-pointer items-center gap-2">
+        <input type="checkbox" checked={dealsOnly} onChange={(e) => set("offers", e.target.checked ? "1" : "")} className="h-5 w-5 accent-[hsl(var(--primary))]" />
+        Only show places with their own offer
+      </label>
+
+      {query.isError && (
+        <p className="mt-8">
+          Places couldn't be loaded.{" "}
+          <button type="button" className="min-h-10 font-semibold underline underline-offset-4" onClick={() => query.refetch()}>
+            Try again
+          </button>
+        </p>
+      )}
+
+      <div className="mt-5 grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+        <div className={cn(showMap && "max-lg:hidden")}>
+          <p className="text-muted-foreground" role="status">
+            {query.isLoading ? "Loading places…" : `${found.length.toLocaleString("en-IN")} places${me ? ", nearest first" : ""}`}
+          </p>
+          <ul className="mt-2 border-t">
+            {query.isLoading && Array.from({ length: 6 }, (_, i) => <li key={i} className="my-3 h-24 animate-pulse rounded-lg bg-muted" />)}
+            {found.slice(0, limit).map((p) => {
+              const brand = findMerchant(p.name);
+              return (
+                <PlaceRow
+                  key={p.id}
+                  place={p}
+                  city={city.id}
+                  km={me && distanceKm(me, [p.lat, p.lng])}
+                  offersFor={brand && withOffers.has(brand) ? brand : undefined}
+                  active={active === p.id}
+                  onFocus={() => setActive(p.id)}
+                />
+              );
+            })}
+          </ul>
+          {found.length > limit && (
+            <button type="button" className="chip mt-4 h-12 w-full justify-center rounded-lg" onClick={() => setLimit((n) => n + PAGE)}>
+              Show more
+            </button>
           )}
-
-          {/* SELECTED CATEGORY GRID */}
-          {selectedCategory && (
-            <>
-              <h1
-                className="text-4xl sm:text-5xl font-bold text-white mb-6 text-center"
-                data-aos="fade-up"
-              >
-                {selectedCategory}
-              </h1>
-
-              {loading && (
-                <div className="flex justify-center items-center py-20">
-                  <Loader2 className="h-12 w-12 animate-spin text-primary" />
-                </div>
-              )}
-
-              {!loading && filteredPlaces.length > 0 && (() => {
-                return (
-                  <div
-                    data-aos="fade-up"
-                    className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4"
-                  >
-                    {filteredPlaces.map((place, i) => (
-                      <div key={i} className="w-full h-full overflow-hidden">
-                        <PlaceCard place={place} />
-                      </div>
-                    ))}
-                  </div>
-                );
-              })()}
-
-              {!loading && filteredPlaces.length === 0 && (
-                <div className="text-center py-20" data-aos="fade-up">
-                  <p className="text-xl text-white/80">No places found in this category.</p>
-                </div>
-              )}
-            </>
+          {query.data && !found.length && (
+            <div className="py-12 text-center">
+              <p className="text-xl font-bold">No places match</p>
+              <button type="button" className="mt-2 min-h-10 font-semibold underline underline-offset-4" onClick={() => navigate("/places")}>
+                Clear search and filters
+              </button>
+            </div>
           )}
+        </div>
+        <div className={cn("h-[calc(100dvh-13rem)] overflow-hidden rounded-xl border lg:sticky lg:top-20 lg:h-[calc(100dvh-6rem)]", !showMap && "max-lg:hidden")}>
+          <Suspense fallback={<div className="h-full animate-pulse bg-muted" />}>
+            <PlacesMap places={found} centre={city.centre} activeId={active} me={me} onPick={reveal} />
+          </Suspense>
         </div>
       </div>
 
-      {/* Back Button */}
-      {selectedCategory && (
-        <button
-          onClick={() => navigate('/places')}
-          className="fixed bottom-4 left-4 bg-white text-black px-4 py-2 rounded-lg shadow-lg hover:bg-gray-200 z-50 transition"
-        >
-          ← Back
-        </button>
-      )}
+      <button
+        type="button"
+        onClick={() => setShowMap(!showMap)}
+        className="fixed bottom-20 left-1/2 z-30 inline-flex h-12 -translate-x-1/2 items-center gap-2 rounded-full bg-turmeric px-5 font-bold text-ticket-ink shadow-lg md:bottom-6 lg:hidden"
+      >
+        {showMap ? <List className="h-5 w-5" aria-hidden /> : <MapIcon className="h-5 w-5" aria-hidden />}
+        {showMap ? "List" : "Map"}
+      </button>
     </div>
   );
 };

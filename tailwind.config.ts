@@ -1,4 +1,5 @@
 import type { Config } from "tailwindcss";
+import animate from "tailwindcss-animate";
 
 export default {
   darkMode: ["class"],
@@ -13,7 +14,21 @@ export default {
       },
     },
     extend: {
+      fontFamily: {
+        sans: ['"Anek Latin Variable"', "system-ui", "sans-serif"],
+        mono: ['"DM Mono"', "ui-monospace", "monospace"],
+      },
       colors: {
+        turmeric: "hsl(var(--turmeric))",
+        chilli: "hsl(var(--chilli))",
+        ticket: {
+          ink: "hsl(var(--ticket-ink))",
+          food: "hsl(var(--ticket-food))",
+          travel: "hsl(var(--ticket-travel))",
+          grocery: "hsl(var(--ticket-grocery))",
+          shop: "hsl(var(--ticket-shop))",
+          other: "hsl(var(--ticket-other))",
+        },
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
@@ -98,5 +113,5 @@ export default {
       },
     },
   },
-  plugins: [require("tailwindcss-animate")],
+  plugins: [animate],
 } satisfies Config;

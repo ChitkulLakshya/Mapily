@@ -1,92 +1,56 @@
-# Welcome to your Lovable project
+# Mapily
 
-## Project info
+Find somewhere to eat in Hyderabad or Bengaluru, and the card offer that takes the most off the bill.
 
-**URL**: https://lovable.dev/projects/922992e9-c130-4a22-8051-e6f55f446c0d
+- **Offers** are read from the banks' own public offer pages, about every half hour. Nothing is invented: each offer links to its source, and a page that can't be read falls back to the last saved copy, marked as such.
+- **Bill calculator** sorts offers by what they save on your bill, using the minimum spend and cap in the wording.
+- **How you pay** hides offers for cards you don't have. The choice stays in the browser.
+- **Places** lists over 15,000 places on a map, with search, area, distance, saved places and "Pick one for me".
 
-## How can I edit this code?
-
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/922992e9-c130-4a22-8051-e6f55f446c0d) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
-
-Follow these steps:
+## Run it
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
-npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
+npm install
 npm run dev
 ```
 
-## Automatic Importer
+The dev server also answers `/api/offers`, reading the bank pages live.
 
-This project also includes a fully automatic importer that runs on a schedule without any manual intervention.
+| Command | What it does |
+| --- | --- |
+| `npm test` | Checks the offer reading and savings rules |
+| `npm run lint` | Lints the code |
+| `npm run build` | Builds the site into `dist/` |
+| `npm run offers:refresh` | Reads every source now and updates the saved copy in `public/data/offers.json` |
 
-Features:
-- Runs automatically every 24 hours
-- Fetches data for multiple food categories
-- Saves data to MongoDB Atlas
-- Prevents duplicate entries
-- No manual input required
+## Where the data comes from
 
-To set up the automatic importer:
+| Data | Source |
+| --- | --- |
+| Offers | Axis Bank, SBI Card, HSBC India, ICICI Bank |
+| Places | [Overture Maps](https://overturemaps.org), downloaded by `scripts/build-places.py` |
+| Map | [OpenStreetMap](https://www.openstreetmap.org/copyright) |
 
-1. Configure your Google Places API key and MongoDB Atlas connection string in `backend/.env`
-2. Start the backend server: `cd backend && npm start`
-3. The importer will run automatically daily at 2:00 AM
+These were checked and left out:
 
-See `backend/importer/README.md` for detailed instructions.
+| Site | Why |
+| --- | --- |
+| Zomato | `robots.txt` shuts out automated readers |
+| GrabOn | Its terms forbid copying its coupons |
+| Swiggy, EatSure | Refuse automated readers |
+| MobiKwik, Domino's | No offers in the page itself |
+| BOBCARD, HDFC SmartBuy | Could not be reached reliably |
 
-**Edit a file directly in GitHub**
+## Add an offer source
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+1. Check the site's `robots.txt` and terms allow it.
+2. Add a reader in `server/offers/sources/` that turns the page into `RawOffer`s. `hsbc.ts` is a short example.
+3. List it in `server/offers/sources/index.ts` and add a test in `tests/sources.test.ts`.
 
-**Use GitHub Codespaces**
+## How it fits together
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/922992e9-c130-4a22-8051-e6f55f446c0d) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- `src/`: the website (Vite, React, Tailwind)
+- `api/offers.ts`: the Vercel function behind `/api/offers`
+- `server/offers/`: reads the sources
+- `shared/offer.ts`: offer types, and the rules that read discounts, dates and codes
+- `backend/`: the first version's Express and MongoDB server. The website no longer uses it. It needs a `backend/.env`, copied from `backend/.env.example`.

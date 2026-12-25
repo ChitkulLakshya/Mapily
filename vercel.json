@@ -1,0 +1,19 @@
+{
+  "installCommand": "npm ci",
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": [
+    "bom1"
+  ],
+  "functions": {
+    "api/offers.ts": {
+      "maxDuration": 30,
+      "includeFiles": "public/data/offers.json"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/((?!api/).*)",
+      "destination": "/index.html"
+    }
+  ]
+}
