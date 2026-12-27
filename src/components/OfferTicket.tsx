@@ -1,7 +1,7 @@
 import { Check, Copy, ExternalLink } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
-import { ago, daysLeft, headline, inr, isCashback, type Category, type Offer, type Saving } from "@/lib/offers";
+import { ago, daysLeft, headline, inr, isCashback, needsNewCard, type Category, type Offer, type Saving } from "@/lib/offers";
 import { cn } from "@/lib/utils";
 
 const PAPER: Record<Category, string> = {
@@ -65,6 +65,7 @@ export const OfferTicket = ({ offer, saving, bill }: Props) => {
   const limits = [
     min && `On ${inr(min)} or more`,
     offer.onlyOn && `Only on ${offer.onlyOn}`,
+    needsNewCard(offer.title) && "Only when you take out a new card",
     partOnly && "Not off the whole bill",
     offer.termsUnread && "Conditions couldn't be read, so check the terms",
     percent !== undefined && !cap && !upTo && !partOnly && !offer.termsUnread && "The bank may cap this, so check the terms",

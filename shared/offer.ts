@@ -258,6 +258,9 @@ export function readExpiry(text: string): string | undefined {
   return latest;
 }
 
+/** A welcome gift for taking out a new card, which is no use to someone who already has it. */
+export const needsNewCard = (title: string) => /\bapply for an? .*\bcard\b/i.test(title);
+
 /** Today's date in India. */
 export const todayInIndia = (now = new Date()) => new Date(now.getTime() + 5.5 * 3600_000).toISOString().slice(0, 10);
 

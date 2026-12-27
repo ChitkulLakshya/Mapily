@@ -122,6 +122,33 @@ describe("readPage", () => {
       expect(signals.map((s) => s.aborted)).toEqual([true]);
     });
   });
+  describe("when the first try fails", () => {
+    const replies = (...list: (() => Response)[]) => {
+      const page = vi.fn(() => list.shift()!());
+      site({ "https://g.test/x": page });
+      return page;
+    };
+    const broken = () => { throw new TypeError("connection reset"); };
+    const cutOff = () => new Response(new ReadableStream({ start: (c) => c.error(new Error("cut off")) }));
+    const ok = () => new Response("ok");
+
+    it.each([["the connection breaks", broken], ["the page is cut off", cutOff], ["the site has an error", () => new Response("", { status: 503 })]])(
+      "tries once more if %s", async (_, first) => {
+        const page = replies(first, ok);
+        expect(await readPage("https://g.test/x")).toBe("ok");
+        expect(page).toHaveBeenCalledTimes(2);
+      });
+    it("gives up after the second", async () => {
+      const page = replies(broken, broken, ok);
+      await expect(readPage("https://g.test/x")).rejects.toThrow("connection reset");
+      expect(page).toHaveBeenCalledTimes(2);
+    });
+    it("takes a refusal as final", async () => {
+      const page = replies(() => new Response("", { status: 403 }), ok);
+      await expect(readPage("https://g.test/x")).rejects.toThrow("answered 403");
+      expect(page).toHaveBeenCalledTimes(1);
+    });
+  });
   it("reads robots.txt again after an hour", async () => {
     vi.useFakeTimers({ toFake: ["Date"] });
     site({ "https://d.test/x": () => new Response("ok") });

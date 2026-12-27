@@ -66,7 +66,7 @@ const NONE: string[] = [];
 export function useStoredSet(key: string) {
   const [list, set] = useStored<string[]>(key, NONE);
   const toggle = (item: string) => set(list.includes(item) ? list.filter((x) => x !== item) : [...list, item]);
-  return { list, toggle, clear: () => set(NONE) };
+  return { list, set, toggle, clear: () => set(NONE) };
 }
 
 export const useWallet = () => useStoredSet("mapily.payments");

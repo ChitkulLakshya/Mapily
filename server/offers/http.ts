@@ -49,15 +49,29 @@ interface Robots {
   request: AbortController;
 }
 
+/** The site answered, and the answer was no. Asking again won't change it. */
+class Refused extends Error {}
+
+/** Run a request, and once more if it was slow or broke, unless the reader has given up. */
+async function twice<T>(request: () => Promise<T>, signal?: AbortSignal): Promise<T> {
+  try {
+    return await request();
+  } catch (err) {
+    if (signal?.aborted || err instanceof Refused) throw err;
+    return request();
+  }
+}
+
 const robotsCache = new Map<string, Robots>();
 
 function requestRobots(origin: string): Robots {
   const request = new AbortController();
   // A missing robots.txt means no restrictions; a server error means we can't tell, so we stay out.
-  const text = get(`${origin}/robots.txt`, "text/plain", { signal: request.signal }).then((r) => {
+  const text = twice(async () => {
+    const r = await get(`${origin}/robots.txt`, "text/plain", { signal: request.signal });
     if (r.status >= 500) throw new Error(`robots.txt answered ${r.status}`);
     return r.ok ? r.text() : "";
-  });
+  }, request.signal);
   const entry = { text, until: Date.now() + ROBOTS_TTL_MS, waiting: 0, request };
   robotsCache.set(origin, entry);
   text.catch(() => robotsCache.get(origin) === entry && robotsCache.delete(origin));
@@ -82,19 +96,25 @@ async function robotsFor(origin: string, signal?: AbortSignal): Promise<string> 
   }
 }
 
+/** One page's text, or the address it redirects to. */
+async function load(url: string, accept: string, signal?: AbortSignal): Promise<{ text: string } | { to: string }> {
+  const res = await get(url, accept, { signal, redirect: "manual" });
+  const to = res.status >= 300 && res.status < 400 ? res.headers.get("location") : null;
+  if (!to && res.ok) return { text: await res.text() };
+  await res.body?.cancel();
+  if (to) return { to };
+  throw new (res.status < 500 ? Refused : Error)(`answered ${res.status}`);
+}
+
 /** Fetch a page as text, if robots.txt allows it and every page it redirects to. */
 export async function readPage(url: string, signal?: AbortSignal, accept = "text/html,application/json"): Promise<string> {
   let next = new URL(url);
   for (let hop = 0; hop <= MAX_REDIRECTS; hop++) {
     if (!robotsAllow(await robotsFor(next.origin, signal), next.pathname + next.search)) throw new Error("robots.txt does not allow this page");
-    const res = await get(next.href, accept, { signal, redirect: "manual" });
-    const to = res.status >= 300 && res.status < 400 ? res.headers.get("location") : null;
-    if (!to) {
-      if (!res.ok) throw new Error(`answered ${res.status}`);
-      return res.text();
-    }
-    await res.body?.cancel();
-    next = new URL(to, next);
+    const { href } = next;
+    const page = await twice(() => load(href, accept, signal), signal);
+    if ("text" in page) return page.text;
+    next = new URL(page.to, next);
   }
   throw new Error("redirected too many times");
 }

@@ -1,6 +1,6 @@
 import { createHash } from "node:crypto";
 import {
-  categoryOf, findMerchant, findPayments, readCode, readDiscount, readExpiry, readOnlyOn, todayInIndia, type Discount, type Offer,
+  categoryOf, findMerchant, findPayments, needsNewCard, readCode, readDiscount, readExpiry, readOnlyOn, todayInIndia, type Discount, type Offer,
 } from "../../shared/offer.js";
 
 export interface Source {
@@ -103,8 +103,7 @@ export function toOffer(source: Source, raw: RawOffer, fetchedAt: string): Offer
     fromTitle.percent !== undefined || fromTitle.flat !== undefined || fromTitle.cap !== undefined
       ? { ...fromTitle, cap: fromTitle.cap ?? fromText.cap, min: fromTitle.min ?? fromText.min }
       : { ...fromText, ...fromTitle };
-  // A welcome gift for taking out a new card is not money off this bill.
-  if (/\bapply for an? .*\bcard\b/i.test(title)) discount = {};
+  if (needsNewCard(title)) discount = {}; // Not money off this bill.
 
   return {
     id: createHash("sha1").update([source.id, url, merchant, title, code ?? ""].join("|")).digest("hex").slice(0, 12),

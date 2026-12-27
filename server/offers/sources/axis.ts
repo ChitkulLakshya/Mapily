@@ -23,6 +23,9 @@ function payWith(tags: string): string {
   return ["Axis Bank", network, [card, emi].filter(Boolean).join(" or ") || "card"].filter(Boolean).join(" ");
 }
 
+/** How long one offer's own page may take. A slow one must not cost the whole list. */
+const TERMS_MS = 8_000;
+
 /** Detail pages get fetched, so only links within the bank's own site count. */
 function ownPage(href: string): string | undefined {
   if (!href) return undefined;
@@ -70,7 +73,7 @@ async function withTerms(offer: RawOffer, signal: AbortSignal): Promise<RawOffer
   if (category !== "Food & dining" && category !== "Groceries") return offer;
   if (!offer.url) return { ...offer, termsUnread: true };
   try {
-    const terms = parseAxisTerms(await readPage(offer.url, signal));
+    const terms = parseAxisTerms(await readPage(offer.url, AbortSignal.any([signal, AbortSignal.timeout(TERMS_MS)])));
     return { ...offer, terms, termsUnread: !terms.length || undefined };
   } catch {
     return { ...offer, termsUnread: true }; // Still a real offer, but its limits are unknown.

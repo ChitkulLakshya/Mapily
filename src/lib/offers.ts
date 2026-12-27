@@ -1,5 +1,6 @@
 import { useQuery } from "@tanstack/react-query";
-import { isCurrent, savingOn, type Offer, type OffersResponse, type Saving } from "../../shared/offer";
+import { findMerchant, isCurrent, needsNewCard, savingOn, type Offer, type OffersResponse, type Saving } from "../../shared/offer";
+import { cardFits } from "./cards";
 
 export * from "../../shared/offer";
 
@@ -29,11 +30,21 @@ export const useOffers = () =>
 /** Whether an offer runs in a city. Most run everywhere. */
 export const runsIn = (o: Offer, city: string) => !o.cities || o.cities.includes(city);
 
-/** Offers open to everyone always count; the rest need a payment method the person has. */
+/** Offers open to everyone always count; the rest need a payment method, and the right card, that the person has. */
 export const canPay = (o: Offer, wallet: string[]) =>
-  !o.payments.length ||
-  o.payments.some((p) => wallet.includes(p)) ||
-  (o.payments.includes("Any UPI") && wallet.some((p) => ["PhonePe", "Google Pay", "CRED", "Paytm", "Amazon Pay"].includes(p)));
+  !needsNewCard(o.title) &&
+  (!o.payments.length ||
+    o.payments.some((p) => wallet.includes(p) && cardFits(o, p, wallet)) ||
+    (o.payments.includes("Any UPI") && wallet.some((p) => ["PhonePe", "Google Pay", "CRED", "Paytm", "Amazon Pay"].includes(p))));
+
+/** Apps cover many restaurants, so a place that shares a word with one, like "District 150", isn't its branch. */
+const APPS = ["Swiggy Instamart", "Swiggy Dineout", "Swiggy", "District", "Zomato", "EazyDiner", "magicpin", "EatSure"];
+
+/** The brand a place is a branch of, when it is one that runs offers. */
+export function brandOfPlace(name: string): string | undefined {
+  const brand = findMerchant(name);
+  return brand && !APPS.includes(brand) ? brand : undefined;
+}
 
 export interface Ranked {
   offer: Offer;

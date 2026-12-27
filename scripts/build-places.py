@@ -57,6 +57,9 @@ CATEGORY = [
 ]
 # Names often say more than Overture's generic "restaurant" does.
 NOT_A_VENUE = re.compile(r"\b(regional office|head office|corporate office|pvt|private limited|ltd|caterers?|catering)\b", re.I)
+# Filed under food by mistake. A plain "hospital" is no reason to drop a place: many cafés are in one.
+NOT_FOOD = re.compile(r"\b(clinic|surgeon|dental|physician|specialist doctor|preschool|high school|salon|overseas bank)\b"
+                      r"|\b(best|trauma)\b.*\bhospital\b|^manipal hospital blr", re.I)
 NOT_A_WEBSITE = re.compile(r"(facebook|instagram|pinterest|twitter|youtube|goo\.gl|bit\.ly|zomato|swiggy|justdial|google)\.?", re.I)
 NAME_RULES = [
     ("Breakfast", re.compile(r"\b(tiffins?|idl[iy]|dosa|udupi|darshini)\b", re.I)),
@@ -151,7 +154,7 @@ def convert(row, area_of):
         return None
     name = clean((row["names"] or {}).get("primary"))
     # One- and two-character names and bare numbers are data-entry noise.
-    if len(name) < 3 or not re.search(r"[^\W\d_]{2}", name) or NOT_A_VENUE.search(name):
+    if len(name) < 3 or not re.search(r"[^\W\d_]{2}", name) or NOT_A_VENUE.search(name) or NOT_FOOD.search(name):
         return None
     addr = (row["addresses"] or [{}])[0]
     street = clean(addr.get("freeform"))
@@ -178,14 +181,42 @@ def convert(row, area_of):
     return place
 
 
-def dedupe(places):
-    """Drop repeat listings: same name within roughly 150 m keeps the surest one."""
+# Words that don't tell two neighbours apart. "Bakery" does: Paradise and Paradise Bakery are different shops.
+PLAIN = set("the and a n of restaurant restaurants resto family bar pub kitchen cafe café hotel pizza coffee roasters "
+            "house shop center centre multicuisine veg fine dine dining outlet store "
+            "hyderabad secunderabad bangalore bengaluru telangana karnataka india".split())
+
+
+def split_name(name, area_words):
+    """What sets a place apart, and which branch it says it is: "Domino's Pizza | Sun City" → "dominos", "city sun"."""
+    def words(text, skip=frozenset()):
+        found = re.findall(r"\w+", re.sub(r"['’.]", "", text.lower()))
+        return " ".join(sorted({w for w in found if w not in PLAIN and w not in skip}))
+    head, *rest = re.split(r"\s*[|@,]\s*|\s+[-–]\s+", name)
+    return words(head, area_words) or words(name) or squash(name) or name, words(" ".join(rest))
+
+
+def dedupe(places, areas):
+    """Drop repeat listings: the same name close by keeps the surest one, with any details it lacked."""
+    area_words = {w for a in areas for w in re.findall(r"\w+", a.lower()) if len(w) > 3}
     kept, seen = [], {}
     for p in sorted(places, key=lambda p: -p["confidence"]):
-        key = re.sub(r"[^a-z0-9]", "", p["name"].lower()) or p["name"]
-        if any(abs(p["lat"] - q["lat"]) < .0014 and abs(p["lng"] - q["lng"]) < .0014 for q in seen.get(key, [])):
+        core, branch = split_name(p["name"], area_words)
+        same = seen.setdefault(core, [])
+
+        def is_twin(other):
+            q, q_branch = other
+            # Roughly 150 m, or 40 m when each names a different branch: a tech park can hold two Chai Points.
+            near = .0004 if branch and q_branch and branch != q_branch else .0014
+            return abs(p["lat"] - q["lat"]) < near and abs(p["lng"] - q["lng"]) < near
+
+        twin = next((q for q in same if is_twin(q)), None)
+        if twin:
+            for key in ("address", "phone", "website"):
+                if key in p:
+                    twin[0].setdefault(key, p[key])
             continue
-        seen.setdefault(key, []).append(p)
+        same.append((p, branch))
         kept.append(p)
     return kept
 
@@ -200,7 +231,7 @@ def main():
         box = CITIES[city]
         area_of = area_finder(read_all(division_files, box, ["names", "bbox"]), AREAS[city])
         rows = read_all(place_files, box, COLUMNS)
-        places = dedupe([p for p in (convert(r, area_of) for r in rows) if p])
+        places = dedupe([p for p in (convert(r, area_of) for r in rows) if p], AREAS[city])
         doc = {"city": city, "release": release, "source": "Overture Maps Foundation", "places": places}
         path = OUT / f"places-{city}.json"
         path.write_text(json.dumps(doc, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")

@@ -14,16 +14,18 @@ async function loadSaved(): Promise<OffersResponse | undefined> {
   }
 }
 
-/** Fresh for 30 minutes, then served stale for up to a day while a new copy is read. */
+/** Seconds an answer stays fresh. When a source failed, it is tried again sooner. */
+const FRESH = { all: 1800, some: 300, none: 60 };
+
+/** Once no longer fresh, an answer is still served while a new copy is read. */
 export async function offersResponse(): Promise<Response> {
   const body = await collectOffers(SOURCES, await loadSaved());
-  const anyLive = body.sources.some((s) => s.state === "live");
+  const live = body.sources.filter((s) => s.state === "live").length;
+  const fresh = live === body.sources.length ? FRESH.all : live ? FRESH.some : FRESH.none;
   return Response.json(body, {
     headers: {
       "cache-control": "public, max-age=60",
-      "vercel-cdn-cache-control": anyLive
-        ? "max-age=1800, stale-while-revalidate=86400"
-        : "max-age=60, stale-while-revalidate=600",
+      "vercel-cdn-cache-control": `max-age=${fresh}, stale-while-revalidate=${live ? 86400 : 600}`,
     },
   });
 }

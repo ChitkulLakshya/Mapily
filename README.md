@@ -4,7 +4,7 @@ Find somewhere to eat in Hyderabad or Bengaluru, and the card offer that takes t
 
 - **Offers** are read from the banks' own public offer pages, about every half hour. Nothing is invented: each offer links to its source, and a page that can't be read falls back to the last saved copy, marked as such.
 - **Bill calculator** sorts offers by what they save on your bill, using the minimum spend and cap in the wording.
-- **How you pay** hides offers for cards you don't have. The choice stays in the browser.
+- **How you pay** hides offers your cards can't use, down to the network when an offer depends on it. The choice stays in the browser.
 - **Places** lists over 15,000 places on a map, with search, area, distance, saved places and "Pick one for me".
 
 ## Run it

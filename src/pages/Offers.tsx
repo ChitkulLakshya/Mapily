@@ -5,6 +5,7 @@ import { OfferTicket, TicketSkeleton } from "@/components/OfferTicket";
 import { SourceNote } from "@/components/SourceNote";
 import { useWallet } from "@/hooks/use-stored";
 import { useCity } from "@/lib/places";
+import { cardChoices, cardsOf } from "@/lib/cards";
 import { canPay, CATEGORIES, daysLeft, inr, isCashback, PAYMENT_NAMES, rankFor, runsIn, useOffers } from "@/lib/offers";
 
 const EVERYTHING = "Everything";
@@ -52,10 +53,17 @@ const Offers = () => {
   const bestText = () => {
     const { offer, saving } = best!;
     const what = `${inr(saving!.amount)} ${isCashback(offer) ? "cashback" : "off"} at ${offer.merchant}`;
-    if (saving!.atMost) return `Up to ${what}. The exact amount depends on the terms.`;
+    const using = offer.payWith ? ` with ${/^(HSBC|SBI|[AI])/.test(offer.payWith) ? "an" : "a"} ${offer.payWith}` : "";
+    if (saving!.atMost) return `Up to ${what}${using}. The exact amount depends on the terms.`;
     const { percent, cap } = offer.discount;
     const unless = !offer.terms || (percent !== undefined && !cap) ? ", unless the terms limit it" : "";
-    return `Best: ${what}, so ${inr(bill! - saving!.amount)} in the end${unless}${offer.onlyOn ? `. Only on ${offer.onlyOn}` : ""}.`;
+    return `Best: ${what}${using}, so ${inr(bill! - saving!.amount)} in the end${unless}${offer.onlyOn ? `. Only on ${offer.onlyOn}` : ""}.`;
+  };
+  const toggleBank = (name: string) => {
+    if (!wallet.list.length) setMineOnly(true);
+    if (!wallet.list.includes(name)) return wallet.toggle(name);
+    const cards = cardsOf(name, wallet.list);
+    wallet.set(wallet.list.filter((w) => w !== name && !cards.includes(w)));
   };
   const usedPayments = PAYMENT_NAMES.filter((n) => wallet.list.includes(n) || all.some((o) => o.payments.includes(n)));
 
@@ -102,15 +110,30 @@ const Offers = () => {
                 type="button"
                 className="chip"
                 aria-pressed={wallet.list.includes(name)}
-                onClick={() => {
-                  if (!wallet.list.length) setMineOnly(true);
-                  wallet.toggle(name);
-                }}
+                onClick={() => toggleBank(name)}
               >
                 {name}
               </button>
             ))}
           </div>
+          {usedPayments
+            .filter((name) => wallet.list.includes(name))
+            .map((name) => ({ name, cards: cardChoices(name, query.data?.offers ?? [], wallet.list) }))
+            .filter(({ cards }) => cards.length)
+            .map(({ name, cards }) => (
+              <div key={name} role="group" aria-labelledby={`cards-${name}`} className="mt-4">
+                <p id={`cards-${name}`} className="font-semibold">
+                  Which from {name} do you have?
+                </p>
+                <div className="mt-2 flex flex-wrap gap-2">
+                  {cards.map((card) => (
+                    <button key={card} type="button" className="chip" aria-pressed={wallet.list.includes(card)} onClick={() => wallet.toggle(card)}>
+                      {card.slice(name.length + 1).replace(/^./, (c) => c.toUpperCase())}
+                    </button>
+                  ))}
+                </div>
+              </div>
+            ))}
           <label className="mt-3 flex min-h-10 w-fit cursor-pointer items-center gap-2">
             <input type="checkbox" checked={mineOnly} onChange={(e) => setMineOnly(e.target.checked)} className="h-5 w-5 accent-[hsl(var(--primary))]" />
             Only show offers I can use

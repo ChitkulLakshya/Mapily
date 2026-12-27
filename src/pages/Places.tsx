@@ -3,7 +3,7 @@ import { lazy, Suspense, useCallback, useDeferredValue, useEffect, useMemo, useR
 import { useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { toast } from "sonner";
 import { PlaceRow } from "@/components/PlaceRow";
-import { findMerchant, runsIn, useOffers } from "@/lib/offers";
+import { brandOfPlace, needsNewCard, runsIn, useOffers } from "@/lib/offers";
 import { CATEGORIES, distanceKm, kindLabel, useCity, usePlaces, type Place } from "@/lib/places";
 import { cn } from "@/lib/utils";
 
@@ -43,16 +43,20 @@ const Places = () => {
   }, [all]);
 
   const withOffers = useMemo(
-    () => new Set(offers.data?.offers.filter((o) => runsIn(o, city.id)).map((o) => o.merchant)),
+    () => new Set(offers.data?.offers.filter((o) => runsIn(o, city.id) && !needsNewCard(o.title)).map((o) => o.merchant)),
     [offers.data, city.id],
   );
+
+  // Until offers arrive, "no places have one" would be wrong.
+  const waiting = query.isLoading || (dealsOnly && offers.isPending);
+  const offersFailed = dealsOnly && offers.isError;
 
   const found = useMemo(() => {
     const words = search.toLowerCase().split(/\s+/).filter(Boolean);
     const list = all.filter((p) => {
       if (category && p.category !== category) return false;
       if (area && p.area !== area) return false;
-      if (dealsOnly && !withOffers.has(findMerchant(p.name) ?? "")) return false;
+      if (dealsOnly && !withOffers.has(brandOfPlace(p.name) ?? "")) return false;
       const text = `${p.name} ${p.area ?? ""} ${p.address ?? ""} ${kindLabel(p.kind)} ${p.category}`.toLowerCase();
       return words.every((w) => text.includes(w));
     });
@@ -189,12 +193,12 @@ const Places = () => {
       <div className="mt-5 grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <div className={cn(showMap && "max-lg:hidden")}>
           <p className="text-muted-foreground" role="status">
-            {query.isLoading ? "Loading places…" : `${found.length.toLocaleString("en-IN")} places${me ? ", nearest first" : ""}`}
+            {waiting ? (query.isLoading ? "Loading places…" : "Checking which places have offers…") : offersFailed ? "" : `${found.length.toLocaleString("en-IN")} places${me ? ", nearest first" : ""}`}
           </p>
           <ul className="mt-2 border-t">
-            {query.isLoading && Array.from({ length: 6 }, (_, i) => <li key={i} className="my-3 h-24 animate-pulse rounded-lg bg-muted" />)}
+            {waiting && Array.from({ length: 6 }, (_, i) => <li key={i} className="my-3 h-24 animate-pulse rounded-lg bg-muted" />)}
             {found.slice(0, limit).map((p) => {
-              const brand = findMerchant(p.name);
+              const brand = brandOfPlace(p.name);
               return (
                 <PlaceRow
                   key={p.id}
@@ -213,7 +217,15 @@ const Places = () => {
               Show more
             </button>
           )}
-          {query.data && !found.length && (
+          {offersFailed && (
+            <p className="py-6">
+              Offers couldn't be loaded, so places can't be matched to them.{" "}
+              <button type="button" className="min-h-10 font-semibold underline underline-offset-4" onClick={() => offers.refetch()}>
+                Try again
+              </button>
+            </p>
+          )}
+          {query.data && !waiting && !offersFailed && !found.length && (
             <div className="py-12 text-center">
               <p className="text-xl font-bold">No places match</p>
               <button type="button" className="mt-2 min-h-10 font-semibold underline underline-offset-4" onClick={() => navigate("/places")}>
