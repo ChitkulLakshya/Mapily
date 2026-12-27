@@ -49,8 +49,8 @@ export async function loadPlaces(city: string): Promise<PlacesFile> {
   return res.json();
 }
 
-export const usePlaces = (city: string) =>
-  useQuery({ queryKey: ["places", city], queryFn: () => loadPlaces(city), staleTime: Infinity });
+export const placesQuery = (city: string) => ({ queryKey: ["places", city], queryFn: () => loadPlaces(city), staleTime: Infinity });
+export const usePlaces = (city: string) => useQuery(placesQuery(city));
 
 export function distanceKm(a: [number, number], b: [number, number]): number {
   const rad = Math.PI / 180;

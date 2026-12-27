@@ -6,7 +6,7 @@ import { SOURCES } from "./sources/index.js";
 
 export const SNAPSHOT = path.join(process.cwd(), "public", "data", "offers.json");
 
-async function loadSaved(): Promise<OffersResponse | undefined> {
+export async function loadSaved(): Promise<OffersResponse | undefined> {
   try {
     return JSON.parse(await readFile(SNAPSHOT, "utf8"));
   } catch {

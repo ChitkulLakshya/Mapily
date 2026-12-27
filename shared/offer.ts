@@ -270,6 +270,33 @@ export const todayInIndia = (now = new Date()) => new Date(now.getTime() + 5.5 *
 
 export const isCurrent = (o: Offer, today = todayInIndia()) => !o.validTill || o.validTill >= today;
 
+/** Whether an offer runs in a city. Most run everywhere. */
+export const runsIn = (o: Offer, city: string) => !o.cities || o.cities.includes(city);
+
+const WEEKDAY = "(mon|tues|wednes|thurs|fri|satur|sun)day";
+const WEEKDAYS = ["sun", "mon", "tues", "wednes", "thurs", "fri", "satur"];
+const DAY_RANGE = new RegExp(String.raw`\b${WEEKDAY}s?\s*(?:to|till|-|–)\s*${WEEKDAY}s?\b`, "i");
+
+/** Whether an offer works on that day of the week: "Saturdays", or "from Monday to Saturday" in its wording. */
+export function runsOn(o: Offer, day: string): boolean {
+  const at = (name: string) => WEEKDAYS.indexOf(name.toLowerCase());
+  const weekday = new Date(day).getUTCDay();
+  if (o.onlyOn) return at(o.onlyOn.replace(/days?$/i, "")) === weekday;
+  const range = `${o.title} ${o.detail ?? ""}`.match(DAY_RANGE);
+  if (!range) return true;
+  const [from, to] = [at(range[1]), at(range[2])];
+  return from <= to ? weekday >= from && weekday <= to : weekday >= from || weekday <= to;
+}
+
+/** The last day an offer can really be used: a Saturday offer that ends on a Wednesday is over by then. */
+export function lastDay(o: Offer): string | undefined {
+  if (!o.validTill) return undefined;
+  for (let i = 0; i < 7; i++) {
+    const day = new Date(Date.parse(o.validTill) - i * 86_400_000).toISOString().slice(0, 10);
+    if (runsOn(o, day)) return day;
+  }
+}
+
 export function daysLeft(o: Offer, today = todayInIndia()): number | undefined {
   return o.validTill ? Math.round((Date.parse(o.validTill) - Date.parse(today)) / 86_400_000) : undefined;
 }

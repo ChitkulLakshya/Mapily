@@ -1,9 +1,11 @@
 import { MapPin, Trash2 } from "lucide-react";
 import { useState } from "react";
+import { AddToCalendar } from "@/components/AddToCalendar";
 import { PlaceRow } from "@/components/PlaceRow";
 import { useList } from "@/hooks/use-list";
-import { todayInIndia } from "@/lib/offers";
-import { NOTE_LIMIT, type Entry } from "@/lib/list";
+import { todayInIndia, type Offer } from "@/lib/offers";
+import { visitEvent } from "@/lib/calendar";
+import { NOTE_LIMIT, showWhen, type Entry } from "@/lib/list";
 import { mapsUrl, type Place } from "@/lib/places";
 
 interface Props {
@@ -14,14 +16,14 @@ interface Props {
   /** We looked, and it isn't on our map. */
   unlisted?: boolean;
   offersFor?: string;
+  /** Offers there they can pay for, to put in the calendar. */
+  offers?: Offer[];
 }
 
-const day = new Intl.DateTimeFormat("en-IN", { weekday: "short", day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
-const showDay = (date: string) => day.format(new Date(date));
 const link = "min-h-10 font-semibold underline underline-offset-4";
 
 /** Whether they've been, when, and what they want to remember. */
-const Plan = ({ id, entry, name }: { id: string; entry: Entry; name: string }) => {
+const Plan = ({ id, entry, name, place, offers }: { id: string; entry: Entry; name: string; place?: Place; offers?: Offer[] }) => {
   const { edit } = useList();
   const [open, setOpen] = useState(false);
   const been = entry.status === "been";
@@ -42,15 +44,23 @@ const Plan = ({ id, entry, name }: { id: string; entry: Entry; name: string }) =
       </div>
       {open ? (
         <div className="mt-3 grid gap-3">
-          <label className="grid w-fit gap-1 font-medium">
-            {been ? "When you went" : "When you're going"}
-            <input
-              type="date"
-              className="field"
-              value={entry.date ?? ""}
-              onChange={(e) => edit(id, { date: e.target.value || undefined })}
-            />
-          </label>
+          <div className="flex flex-wrap gap-3">
+            <label className="grid w-fit gap-1 font-medium">
+              {been ? "When you went" : "When you're going"}
+              <input
+                type="date"
+                className="field"
+                value={entry.date ?? ""}
+                onChange={(e) => edit(id, { date: e.target.value || undefined, ...(!e.target.value && { time: undefined }) })}
+              />
+            </label>
+            {entry.date && (
+              <label className="grid w-fit gap-1 font-medium">
+                Time, if you know it
+                <input type="time" className="field" value={entry.time ?? ""} onChange={(e) => edit(id, { time: e.target.value || undefined })} />
+              </label>
+            )}
+          </div>
           <label className="grid gap-1 font-medium">
             Note
             <textarea
@@ -66,7 +76,7 @@ const Plan = ({ id, entry, name }: { id: string; entry: Entry; name: string }) =
         <>
           {entry.date && (
             <p className="mt-2 font-semibold">
-              {been ? "Went" : passed ? "Planned for" : "Going"} {showDay(entry.date)}
+              {been ? "Went" : passed ? "Planned for" : "Going"} {showWhen(entry)}
               {passed && (
                 <>
                   . Did you go?{" "}
@@ -77,6 +87,7 @@ const Plan = ({ id, entry, name }: { id: string; entry: Entry; name: string }) =
               )}
             </p>
           )}
+          {entry.date && !been && !passed && <AddToCalendar event={visitEvent(id, entry, place, offers)} />}
           {entry.note && <p className="mt-1 whitespace-pre-line break-words">{entry.note}</p>}
         </>
       )}
@@ -84,12 +95,12 @@ const Plan = ({ id, entry, name }: { id: string; entry: Entry; name: string }) =
   );
 };
 
-export const ListRow = ({ id, entry, place, unlisted, offersFor }: Props) => {
+export const ListRow = ({ id, entry, place, unlisted, offersFor, offers }: Props) => {
   const { remove } = useList();
   if (place)
     return (
       <PlaceRow place={place} city={entry.city!} offersFor={offersFor}>
-        <Plan id={id} entry={entry} name={place.name} />
+        <Plan id={id} entry={entry} name={place.name} place={place} offers={offers} />
       </PlaceRow>
     );
   const name = entry.name || "A place you saved";

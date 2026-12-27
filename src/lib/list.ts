@@ -15,6 +15,8 @@ export interface Entry {
   note?: string;
   /** Day they plan to go, or went, as YYYY-MM-DD. */
   date?: string;
+  /** Time on that day, as HH:MM. */
+  time?: string;
   /** When it was added and last changed, as ISO times. */
   added: string;
   updated: string;
@@ -53,6 +55,7 @@ export function cleanList(raw: unknown, now = new Date().toISOString()): List {
       lng: number(e.lng),
       note: text(e.note, NOTE_LIMIT),
       date: day(e.date),
+      time: day(e.date) && matching(e.time, /^([01]\d|2[0-3]):[0-5]\d$/),
       added: matching(e.added, /^\d{4}-\d{2}-\d{2}T/) ?? now,
       updated: matching(e.updated, /^\d{4}-\d{2}-\d{2}T/) ?? now,
     };
@@ -65,7 +68,7 @@ export function mergeLists(mine: List, extra: List): List {
   const merged = { ...mine };
   for (const [id, e] of Object.entries(extra)) {
     const had = mine[id];
-    merged[id] = had ? { ...had, note: had.note ?? e.note, date: had.date ?? e.date } : e;
+    merged[id] = had ? { ...had, note: had.note ?? e.note, ...(!had.date && { date: e.date, time: e.time }) } : e;
   }
   return merged;
 }
@@ -77,7 +80,16 @@ export function byPlan([, a]: [string, Entry], [, b]: [string, Entry]): number {
     if (!a.date || !b.date) return a.date ? -1 : 1;
     return a.date.localeCompare(b.date) * (a.status === "want" ? 1 : -1);
   }
+  const [x, y] = [a.time ?? "", b.time ?? ""];
+  if (x !== y) return x.localeCompare(y) * (a.status === "want" ? 1 : -1);
   return b.added.localeCompare(a.added);
 }
+
+const dayFormat = new Intl.DateTimeFormat("en-IN", { weekday: "short", day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
+const timeFormat = new Intl.DateTimeFormat("en-IN", { hour: "numeric", minute: "2-digit", hour12: true, timeZone: "UTC" });
+export const showDay = (date: string) => dayFormat.format(new Date(date));
+/** "Sat, 2 Jan, 2027 at 8:00 pm" */
+export const showWhen = ({ date, time }: Entry) =>
+  date ? showDay(date) + (time ? ` at ${timeFormat.format(new Date(`${date}T${time}:00Z`))}` : "") : "";
 
 export const backupOf = (list: List) => JSON.stringify({ app: "mapily", version: 1, list }, null, 1);

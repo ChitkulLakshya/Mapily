@@ -1,8 +1,8 @@
 import { useQuery } from "@tanstack/react-query";
-import { findMerchant, isCurrent, needsNewCard, savingOn, type Offer, type OffersResponse, type Saving } from "../../shared/offer";
-import { cardFits } from "./cards";
+import { findMerchant, isCurrent, savingOn, type Offer, type OffersResponse, type Saving } from "../../shared/offer";
 
 export * from "../../shared/offer";
+export * from "../../shared/cards";
 
 async function loadOffers(): Promise<OffersResponse> {
   for (const url of ["/api/offers", "/data/offers.json"]) {
@@ -26,16 +26,6 @@ async function loadOffers(): Promise<OffersResponse> {
 
 export const useOffers = () =>
   useQuery({ queryKey: ["offers"], queryFn: loadOffers, staleTime: 10 * 60_000, refetchInterval: 30 * 60_000 });
-
-/** Whether an offer runs in a city. Most run everywhere. */
-export const runsIn = (o: Offer, city: string) => !o.cities || o.cities.includes(city);
-
-/** Offers open to everyone always count; the rest need a payment method, and the right card, that the person has. */
-export const canPay = (o: Offer, wallet: string[]) =>
-  !needsNewCard(o.title) &&
-  (!o.payments.length ||
-    o.payments.some((p) => wallet.includes(p) && cardFits(o, p, wallet)) ||
-    (o.payments.includes("Any UPI") && wallet.some((p) => ["PhonePe", "Google Pay", "CRED", "Paytm", "Amazon Pay"].includes(p))));
 
 /** Apps cover many restaurants, so a place that shares a word with one, like "District 150", isn't its branch. */
 const APPS = ["Swiggy Instamart", "Swiggy Dineout", "Swiggy", "District", "Zomato", "EazyDiner", "magicpin", "EatSure"];

@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useList } from "@/hooks/use-list";
+import { download } from "@/lib/calendar";
 import { backupOf, mergeLists, type List } from "@/lib/list";
 import { CITIES, loadPlaces } from "@/lib/places";
 import { todayInIndia } from "@/lib/offers";
@@ -54,13 +55,6 @@ export const ListTools = () => {
     setList((now) => mergeLists(now, chosen!));
     setPreview(undefined);
     setMessage(fresh ? `Added ${count(fresh)} to your list.` : "Your list already had all of these.");
-  };
-
-  const download = () => {
-    const href = URL.createObjectURL(new Blob([backupOf(list)], { type: "application/json" }));
-    const a = Object.assign(document.createElement("a"), { href, download: `mapily-list-${todayInIndia()}.json` });
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(href), 10_000);
   };
 
   return (
@@ -126,7 +120,7 @@ export const ListTools = () => {
       {Object.keys(list).length > 0 && (
         <p className="mt-5 border-t pt-4">
           Your list stays in this browser. Clearing its data deletes the list, so keep a copy.{" "}
-          <button type="button" className={link} onClick={download}>
+          <button type="button" className={link} onClick={() => download(`mapily-list-${todayInIndia()}.json`, "application/json", backupOf(list))}>
             Download a copy
           </button>
         </p>

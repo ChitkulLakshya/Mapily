@@ -1,9 +1,14 @@
 import { useMemo, useState } from "react";
 import { Link } from "react-router-dom";
+import { ComingUp } from "@/components/ComingUp";
 import { ListRow } from "@/components/ListRow";
 import { ListTools } from "@/components/ListTools";
+import { OfferFeed } from "@/components/OfferFeed";
 import { useList } from "@/hooks/use-list";
 import { useOffersFor } from "@/hooks/use-offers-for";
+import { useWallet } from "@/hooks/use-stored";
+import { worksOn } from "@/lib/alerts";
+import { canPay } from "@/lib/offers";
 import { byPlan, type Entry, type Status } from "@/lib/list";
 import { CITIES, useCity, usePlaces, type Place } from "@/lib/places";
 
@@ -14,7 +19,9 @@ const CityList = ({ city, name, items }: { city: string; name: string; items: It
   const query = usePlaces(city);
   const { setCity } = useCity();
   const places = query.data?.places ?? NO_PLACES;
-  const { offersFor } = useOffersFor(city, places);
+  const { offersAt, offersFor } = useOffersFor(city, places);
+  const wallet = useWallet().list;
+  const usable = (p: Place, day: string) => offersAt(p).filter((o) => worksOn(o, day) && canPay(o, wallet.length ? wallet : o.payments));
   const byId = useMemo(() => new Map(places.map((p) => [p.id, p])), [places]);
   return (
     <section className="mt-8">
@@ -40,7 +47,7 @@ const CityList = ({ city, name, items }: { city: string; name: string; items: It
         ) : (
           items.map(([id, entry]) => {
             const place = byId.get(id);
-            return <ListRow key={id} id={id} entry={entry} place={place} unlisted={query.isSuccess} offersFor={place && offersFor(place)} />;
+            return <ListRow key={id} id={id} entry={entry} place={place} unlisted={query.isSuccess} offersFor={place && offersFor(place)} offers={place && entry.date ? usable(place, entry.date) : undefined} />;
           })
         )}
       </ul>
@@ -65,7 +72,9 @@ const Saved = () => {
       <h1 className="display text-5xl sm:text-6xl">My list</h1>
       {all.length ? (
         <>
-          <div className="mt-5 flex flex-wrap gap-2" role="group" aria-label="Show">
+          <ComingUp />
+          <h2 className="sr-only">All places</h2>
+          <div className="mt-8 flex flex-wrap gap-2" role="group" aria-label="Show">
             {filters.map(([status, label]) => (
               <button key={label} type="button" className="chip" aria-pressed={only === status} onClick={() => setOnly(status)}>
                 {label} {all.filter(([, e]) => !status || e.status === status).length}
@@ -96,6 +105,7 @@ const Saved = () => {
           to add it, or bring in the places you've saved on Google Maps.
         </p>
       )}
+      <OfferFeed />
       <ListTools />
     </div>
   );

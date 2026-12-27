@@ -8,6 +8,8 @@ Find somewhere to eat in Hyderabad or Bengaluru, and the card offer that takes t
 - **Dine-in offers** at named restaurants show on the map too. RBL Bank gives these no end date, so they say to call first and never count as the best saving.
 - **Places** lists over 15,000 places on a map, with search, area, distance and "Pick one for me".
 - **My list** keeps the places you want to go to and the ones you've been to, with dates and notes. It can bring in places saved on Google Maps from a [Google Takeout](https://takeout.google.com/) export (Google has no way for apps to read them directly). The file is read in the browser, never uploaded. The list stays in the browser too, and can be downloaded as a copy and opened on another device.
+- **Coming up** shows planned visits in the next two weeks with the offers that work that day, and which places on the list have an offer, marking new ones. Visits and end dates can be added to Google, Apple or Outlook calendars.
+- **`/api/calendar?pay=Axis Bank,HSBC&city=hyderabad`** is a calendar to subscribe to, with the last day of each food offer for those banks.
 
 ## Run it
 

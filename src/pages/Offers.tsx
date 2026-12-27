@@ -5,8 +5,7 @@ import { OfferTicket, TicketSkeleton } from "@/components/OfferTicket";
 import { SourceNote } from "@/components/SourceNote";
 import { useWallet } from "@/hooks/use-stored";
 import { useCity } from "@/lib/places";
-import { cardChoices, cardsOf } from "@/lib/cards";
-import { canPay, CATEGORIES, daysLeft, inr, isCashback, PAYMENT_NAMES, rankFor, runsIn, useOffers } from "@/lib/offers";
+import { canPay, cardChoices, cardsOf, CATEGORIES, daysLeft, inr, isCashback, PAYMENT_NAMES, rankFor, runsIn, useOffers } from "@/lib/offers";
 
 const EVERYTHING = "Everything";
 const MAX_BILL = 1_000_000;

@@ -5,7 +5,9 @@ import { OfferTicket, TicketSkeleton } from "@/components/OfferTicket";
 import { SourceNote } from "@/components/SourceNote";
 import { daysLeft, runsIn, useOffers, type Offer } from "@/lib/offers";
 import { CATEGORIES, useCity, usePlaces } from "@/lib/places";
+import { useAlerts, useSeenOffers } from "@/hooks/use-alerts";
 import { useIsMobile } from "@/hooks/use-mobile";
+import { showWhen } from "@/lib/list";
 
 /** One offer per brand: food, then groceries, soonest to end first, preferring ones with a figure on them. */
 function pickOffers(offers: Offer[]): Offer[] {
@@ -14,6 +16,29 @@ function pickOffers(offers: Offer[]): Offer[] {
   const sorted = [...offers].sort((a, b) => value(a) + (daysLeft(a) ?? 400) - value(b) - (daysLeft(b) ?? 400));
   return sorted.filter((o, i) => sorted.findIndex((x) => x.merchant === o.merchant) === i).slice(0, 4);
 }
+
+/** One line about someone's list, when there's something to say. */
+const ListAlert = () => {
+  const [seen] = useSeenOffers();
+  const { visits: [next], running, placesWithOffers: n } = useAlerts(seen);
+  const fresh = running.filter((r) => r.fresh).length;
+  const parts = [
+    next && `${next.place?.name ?? (next.entry.name || "A place you saved")}, ${showWhen(next.entry)}`,
+    n > 0 && `${n} ${n === 1 ? "place on your list has" : "places on your list have"} an offer`,
+    fresh > 0 && `${fresh} new`,
+  ].filter(Boolean);
+  if (!parts.length) return null;
+  return (
+    <div className="border-b bg-turmeric text-ticket-ink">
+      <Link to="/saved" className="mx-auto flex min-h-14 max-w-6xl items-center justify-between gap-4 px-4 py-3 text-lg font-semibold sm:px-6">
+        <span className="min-w-0 break-words">{parts.join(" · ")}</span>
+        <span className="inline-flex shrink-0 items-center gap-1.5 underline underline-offset-4">
+          My list <ArrowRight className="h-4 w-4" aria-hidden />
+        </span>
+      </Link>
+    </div>
+  );
+};
 
 const Home = () => {
   const navigate = useNavigate();
@@ -70,6 +95,8 @@ const Home = () => {
           </form>
         </div>
       </section>
+
+      <ListAlert />
 
       <section className="mx-auto max-w-6xl px-4 pt-14 sm:px-6">
         <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">

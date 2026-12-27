@@ -1,4 +1,4 @@
-import type { Offer } from "../../shared/offer";
+import { brandOfPlace, needsNewCard, type Offer } from "./offers";
 import type { Place } from "./places";
 
 /** Words two listings of one restaurant often disagree on. */
@@ -30,4 +30,13 @@ export function placesWithDineIn(offers: Offer[], places: Place[]): Map<string, 
     if (only && !others.length) found.set(only.id, [...(found.get(only.id) ?? []), o]);
   }
   return found;
+}
+
+/** Looks up the offers a place has: ones for its brand, and ones for it by name. */
+export function offersByPlace(offers: Offer[], places: Place[]): (p: Place) => Offer[] {
+  const open = offers.filter((o) => !needsNewCard(o.title));
+  const dineIn = placesWithDineIn(open, places);
+  const byBrand = new Map<string, Offer[]>();
+  for (const o of open) byBrand.set(o.merchant, [...(byBrand.get(o.merchant) ?? []), o]);
+  return (p) => byBrand.get(brandOfPlace(p.name) ?? "") ?? dineIn.get(p.id) ?? [];
 }

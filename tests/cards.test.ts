@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { cardChoices } from "../src/lib/cards";
+import { cardChoices } from "../shared/cards";
 import { brandOfPlace, canPay, type Offer } from "../src/lib/offers";
 
 const offer = (bank: string, payWith: string, title = "10% off"): Offer => ({

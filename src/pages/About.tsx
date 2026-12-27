@@ -54,7 +54,8 @@ const About = () => {
         <h2 className="text-2xl font-bold">What stays private</h2>
         <p>
           Your list, with its dates and notes, and the payment methods you pick stay in this browser. A Google export you
-          bring in is read on your device and never uploaded. Your location is never sent to
+          bring in is read on your device and never uploaded. When you add a visit to a calendar, that calendar gets
+          its details. The link for the calendar of offer end dates holds your city, banks and cards, never your list. Your location is never sent to
           Mapily. If you use "Near me", places are sorted on your device and the map opens where you are, so OpenStreetMap, which
           sends the map images, can tell roughly which area you are viewing.
         </p>

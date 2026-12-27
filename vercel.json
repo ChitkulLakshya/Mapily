@@ -8,6 +8,10 @@
     "api/offers.ts": {
       "maxDuration": 30,
       "includeFiles": "public/data/offers.json"
+    },
+    "api/calendar.ts": {
+      "maxDuration": 30,
+      "includeFiles": "public/data/offers.json"
     }
   },
   "rewrites": [

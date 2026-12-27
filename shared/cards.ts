@@ -1,4 +1,4 @@
-import type { Offer } from "../../shared/offer";
+import { needsNewCard, type Offer } from "./offer.js";
 
 const KINDS = ["credit", "debit", "net banking"] as const;
 const NETWORKS = ["Visa", "Mastercard", "RuPay", "American Express"];
@@ -53,3 +53,10 @@ export function cardChoices(bank: string, offers: Offer[], wallet: string[]): st
   const all = [...new Set([...found, ...named, ...cardsOf(bank, wallet)])];
   return all.length > 1 ? all : [];
 }
+
+/** Offers open to everyone always count; the rest need a payment method, and the right card, that the person has. */
+export const canPay = (o: Offer, wallet: string[]) =>
+  !needsNewCard(o.title) &&
+  (!o.payments.length ||
+    o.payments.some((p) => wallet.includes(p) && cardFits(o, p, wallet)) ||
+    (o.payments.includes("Any UPI") && wallet.some((p) => ["PhonePe", "Google Pay", "CRED", "Paytm", "Amazon Pay"].includes(p))));
