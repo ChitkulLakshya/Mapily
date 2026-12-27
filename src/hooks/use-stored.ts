@@ -41,10 +41,11 @@ function subscribe(fn: () => void) {
 }
 
 /** State kept in this browser and shared by every component that uses the same key. */
-export function useStored<T>(key: string, initial: T): [T, (next: T) => void] {
+export function useStored<T>(key: string, initial: T): [T, (next: T | ((now: T) => T)) => void] {
   const value = useSyncExternalStore(subscribe, () => read(key, initial));
   const set = useCallback(
-    (next: T) => {
+    (change: T | ((now: T) => T)) => {
+      const next = change instanceof Function ? change(read(key, initial)) : change;
       const raw = JSON.stringify(next);
       cache.set(key, { raw, value: next });
       try {
@@ -55,7 +56,7 @@ export function useStored<T>(key: string, initial: T): [T, (next: T) => void] {
       }
       listeners.forEach((fn) => fn());
     },
-    [key],
+    [key, initial],
   );
   return [value, set];
 }
@@ -70,5 +71,3 @@ export function useStoredSet(key: string) {
 }
 
 export const useWallet = () => useStoredSet("mapily.payments");
-export const useSavedPlaces = () => useStored<Record<string, string>>("mapily.places", EMPTY);
-const EMPTY: Record<string, string> = {};

@@ -1,6 +1,7 @@
 import { Globe, Heart, Navigation, Phone, Ticket } from "lucide-react";
+import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
-import { useSavedPlaces } from "@/hooks/use-stored";
+import { useList } from "@/hooks/use-list";
 import { directionsUrl, formatKm, kindLabel, type Place } from "@/lib/places";
 import { cn } from "@/lib/utils";
 
@@ -12,19 +13,14 @@ interface Props {
   offersFor?: string;
   active?: boolean;
   onFocus?: () => void;
+  children?: ReactNode;
 }
 
 const action = "inline-flex min-h-10 items-center gap-1.5 text-base font-medium underline-offset-4 hover:underline";
 
-export const PlaceRow = ({ place, city, km, offersFor, active, onFocus }: Props) => {
-  const [saved, setSaved] = useSavedPlaces();
-  const isSaved = place.id in saved;
-  const toggle = () => {
-    const next = { ...saved };
-    if (isSaved) delete next[place.id];
-    else next[place.id] = city;
-    setSaved(next);
-  };
+export const PlaceRow = ({ place, city, km, offersFor, active, onFocus, children }: Props) => {
+  const { list, toggle } = useList();
+  const isSaved = place.id in list;
   return (
     <li
       id={`place-${place.id}`}
@@ -42,9 +38,9 @@ export const PlaceRow = ({ place, city, km, offersFor, active, onFocus }: Props)
         </div>
         <button
           type="button"
-          onClick={toggle}
+          onClick={() => toggle(place, city)}
           aria-pressed={isSaved}
-          aria-label={isSaved ? `Remove ${place.name} from saved` : `Save ${place.name}`}
+          aria-label={isSaved ? `Remove ${place.name} from your list` : `Add ${place.name} to your list`}
           className="grid h-11 w-11 shrink-0 place-items-center rounded-lg hover:bg-accent"
         >
           <Heart className={cn("h-5 w-5", isSaved && "fill-chilli text-chilli")} />
@@ -70,6 +66,7 @@ export const PlaceRow = ({ place, city, km, offersFor, active, onFocus }: Props)
           </Link>
         )}
       </div>
+      {children}
     </li>
   );
 };

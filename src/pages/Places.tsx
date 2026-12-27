@@ -3,8 +3,8 @@ import { lazy, Suspense, useCallback, useDeferredValue, useEffect, useMemo, useR
 import { useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { toast } from "sonner";
 import { PlaceRow } from "@/components/PlaceRow";
-import { brandOfPlace, needsNewCard, runsIn, useOffers } from "@/lib/offers";
-import { placesWithDineIn } from "@/lib/dine-in";
+import { useList } from "@/hooks/use-list";
+import { useOffersFor } from "@/hooks/use-offers-for";
 import { CATEGORIES, distanceKm, kindLabel, useCity, usePlaces, type Place } from "@/lib/places";
 import { cn } from "@/lib/utils";
 
@@ -17,11 +17,12 @@ const Places = () => {
   const navigate = useNavigate();
   const [params, setParams] = useSearchParams();
   const query = usePlaces(city.id);
-  const offers = useOffers();
+  const { list: myList } = useList();
   const q = params.get("q") ?? "";
   const area = params.get("area") ?? "";
   const search = useDeferredValue(q);
   const dealsOnly = params.get("offers") === "1";
+  const mineOnly = params.get("mine") === "1";
 
   const [me, setMe] = useState<[number, number]>();
   const [locating, setLocating] = useState(false);
@@ -43,31 +44,21 @@ const Places = () => {
     return [...n].sort(([a], [b]) => a.localeCompare(b));
   }, [all]);
 
-  const withOffers = useMemo(
-    () => new Set(offers.data?.offers.filter((o) => runsIn(o, city.id) && !needsNewCard(o.title)).map((o) => o.merchant)),
-    [offers.data, city.id],
-  );
-
-  const dineIn = useMemo(() => placesWithDineIn((offers.data?.offers ?? []).filter((o) => runsIn(o, city.id)), all), [offers.data, city.id, all]);
-  /** What to look a place's offers up by, when it has any. */
-  const offersFor = useCallback(
-    (p: Place) => {
-      const brand = brandOfPlace(p.name);
-      return brand && withOffers.has(brand) ? brand : dineIn.get(p.id)?.[0].merchant;
-    },
-    [withOffers, dineIn],
-  );
+  const { offers, offersFor } = useOffersFor(city.id, all);
 
   // Until offers arrive, "no places have one" would be wrong.
   const waiting = query.isLoading || (dealsOnly && offers.isPending);
   const offersFailed = dealsOnly && offers.isError;
 
+  // Only when filtering by it, so tapping a heart doesn't reset the results.
+  const mine = mineOnly ? myList : undefined;
   const found = useMemo(() => {
     const words = search.toLowerCase().split(/\s+/).filter(Boolean);
     const list = all.filter((p) => {
       if (category && p.category !== category) return false;
       if (area && p.area !== area) return false;
       if (dealsOnly && !offersFor(p)) return false;
+      if (mine && !(p.id in mine)) return false;
       const text = `${p.name} ${p.area ?? ""} ${p.address ?? ""} ${kindLabel(p.kind)} ${p.category}`.toLowerCase();
       return words.every((w) => text.includes(w));
     });
@@ -81,7 +72,7 @@ const Places = () => {
       return list.sort((a, b) => inName(b) - inName(a));
     }
     return list;
-  }, [all, category, area, search, me, dealsOnly, offersFor]);
+  }, [all, category, area, search, me, dealsOnly, offersFor, mine]);
 
   useEffect(() => {
     setLimit(PAGE);
@@ -190,6 +181,10 @@ const Places = () => {
       <label className="mt-2 flex min-h-10 w-fit cursor-pointer items-center gap-2">
         <input type="checkbox" checked={dealsOnly} onChange={(e) => set("offers", e.target.checked ? "1" : "")} className="h-5 w-5 accent-[hsl(var(--primary))]" />
         Only show places with their own offer
+      </label>
+      <label className="flex min-h-10 w-fit cursor-pointer items-center gap-2">
+        <input type="checkbox" checked={mineOnly} onChange={(e) => set("mine", e.target.checked ? "1" : "")} className="h-5 w-5 accent-[hsl(var(--primary))]" />
+        Only show places on my list
       </label>
 
       {query.isError && (

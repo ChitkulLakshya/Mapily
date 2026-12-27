@@ -6,7 +6,8 @@ Find somewhere to eat in Hyderabad or Bengaluru, and the card offer that takes t
 - **Bill calculator** sorts offers by what they save on your bill, using the minimum spend and cap in the wording.
 - **How you pay** hides offers your cards can't use, down to the network when an offer depends on it. The choice stays in the browser.
 - **Dine-in offers** at named restaurants show on the map too. RBL Bank gives these no end date, so they say to call first and never count as the best saving.
-- **Places** lists over 15,000 places on a map, with search, area, distance, saved places and "Pick one for me".
+- **Places** lists over 15,000 places on a map, with search, area, distance and "Pick one for me".
+- **My list** keeps the places you want to go to and the ones you've been to, with dates and notes. It can bring in places saved on Google Maps from a [Google Takeout](https://takeout.google.com/) export (Google has no way for apps to read them directly). The file is read in the browser, never uploaded. The list stays in the browser too, and can be downloaded as a copy and opened on another device.
 
 ## Run it
 

@@ -5,7 +5,7 @@ import type { Place } from "./places";
 const PLAIN = new Set("the and a restaurant restaurants resto bar pub kitchen cafe hotel lounge hyderabad secunderabad bangalore bengaluru".split(" "));
 
 /** "The Fisherman's Wharf, Hyderabad" and "Fishermans Wharf" are both "fishermans wharf". */
-function coreName(name: string): string {
+export function coreName(name: string): string {
   const head = name.split(/\s*[|@,(]\s*|\s+[-–]\s+/)[0];
   const words = head.normalize("NFKD").replace(/[\u0300-\u036f'’.]/g, "").toLowerCase().match(/[\p{L}\p{N}]+/gu) ?? [];
   const core = words.filter((w) => !PLAIN.has(w));

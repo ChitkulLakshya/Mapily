@@ -43,7 +43,7 @@ export function useCity() {
   return { city: CITIES.find((c) => c.id === id) ?? CITIES[0], setCity };
 }
 
-async function loadPlaces(city: string): Promise<PlacesFile> {
+export async function loadPlaces(city: string): Promise<PlacesFile> {
   const res = await fetch(`/data/places-${city}.json`);
   if (!res.ok) throw new Error(`Places answered ${res.status}`);
   return res.json();
@@ -74,5 +74,5 @@ export const directionsUrl = (p: Place) =>
     p.address ? [p.name, p.address, p.area].filter(Boolean).join(", ") : `${p.lat},${p.lng}`,
   )}`;
 
-export const mapsUrl = (p: Place) =>
+export const mapsUrl = (p: Pick<Place, "name" | "lat" | "lng">) =>
   `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${p.name} ${p.lat},${p.lng}`)}`;

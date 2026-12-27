@@ -8,7 +8,7 @@ const LINKS = [
   { to: "/", label: "Home", icon: Home },
   { to: "/offers", label: "Offers", icon: Ticket },
   { to: "/places", label: "Places", icon: MapPin },
-  { to: "/saved", label: "Saved", icon: Heart },
+  { to: "/saved", label: "My list", icon: Heart },
 ];
 
 export const CityPicker = ({ className }: { className?: string }) => {

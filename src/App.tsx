@@ -13,7 +13,7 @@ import Saved from "@/pages/Saved";
 
 const queryClient = new QueryClient();
 
-const TITLES: Record<string, string> = { offers: "Offers", places: "Places", saved: "Saved", about: "About" };
+const TITLES: Record<string, string> = { offers: "Offers", places: "Places", saved: "My list", about: "About" };
 
 const Layout = () => {
   const { pathname } = useLocation();
