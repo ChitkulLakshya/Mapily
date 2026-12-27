@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T16:58:59.565Z",
+ "generatedAt": "2026-12-27T17:17:25.070Z",
  "offers": [
   {
    "id": "829ae5634bcf",
@@ -17,7 +17,7 @@
     "cap": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "335370420241",
@@ -36,7 +36,7 @@
     "cap": 1000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "46e7e9800af5",
@@ -60,7 +60,7 @@
     "The offer is valid once per user and once per card during the offer period"
    ],
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "478a8cc61489",
@@ -79,7 +79,7 @@
     "cap": 6500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "c49e49ac0d4d",
@@ -98,7 +98,7 @@
     "cap": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "754d18a7f2e4",
@@ -117,7 +117,7 @@
     "cap": 12000
    },
    "validTill": "2027-02-03",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "2935e39a94fe",
@@ -136,7 +136,7 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "1345290df52b",
@@ -155,7 +155,7 @@
     "cap": 1500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "b13970ef064f",
@@ -174,7 +174,7 @@
     "cap": 1000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "38a81aa81c0e",
@@ -193,7 +193,7 @@
     "cap": 7000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "fbbfd4f6a122",
@@ -212,7 +212,7 @@
     "cap": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "3706e6ffe3e1",
@@ -231,7 +231,7 @@
     "cap": 3000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "a9c9e2f509c1",
@@ -249,7 +249,7 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "9726ee1d858c",
@@ -274,7 +274,7 @@
     "To avail an EMI plan, the bill total must be paid in full while placing the order."
    ],
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "e1b7906c2547",
@@ -293,7 +293,7 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "fc6a4b97f389",
@@ -311,7 +311,7 @@
     "cap": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "935529126293",
@@ -330,7 +330,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "91092f82b7b5",
@@ -349,7 +349,7 @@
     "cap": 2000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "95a062456a3e",
@@ -365,7 +365,7 @@
    "category": "Shopping",
    "discount": {},
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "c025698eafaa",
@@ -384,7 +384,7 @@
     "percent": 20
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "c824a29d72ef",
@@ -401,7 +401,7 @@
    "category": "Travel",
    "discount": {},
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "658b172b3d86",
@@ -420,7 +420,7 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "60a9cc6d8389",
@@ -440,7 +440,7 @@
     "flat": 500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "8b2b7966697e",
@@ -459,7 +459,7 @@
     "cap": 7500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "16630f1b7d0b",
@@ -479,7 +479,7 @@
     "flat": 400
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "67f2cb1ee5c6",
@@ -499,7 +499,7 @@
     "flat": 500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "a181aaa5fa7c",
@@ -517,7 +517,7 @@
     "cap": 12500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "07be4a79dbd6",
@@ -536,7 +536,7 @@
     "cap": 15000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "8b6e4fad307f",
@@ -555,7 +555,7 @@
     "cap": 6299
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "317f830b2699",
@@ -575,7 +575,7 @@
     "min": 30000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "23bb7cc314af",
@@ -593,7 +593,7 @@
     "cap": 3500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "4da064df5891",
@@ -612,7 +612,7 @@
     "cap": 8000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "321f24e8b6ee",
@@ -631,7 +631,7 @@
     "cap": 20000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "1b78d14748ab",
@@ -650,7 +650,7 @@
     "cap": 4000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "a69fe97a6543",
@@ -670,7 +670,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "1fb5ba2e84f1",
@@ -689,7 +689,7 @@
     "min": 999
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "2a0a3c9e88ee",
@@ -708,7 +708,7 @@
     "cap": 4500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "99e8fb2f5bc1",
@@ -727,7 +727,7 @@
     "cap": 3000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "fdf92f7fe149",
@@ -746,7 +746,7 @@
     "cap": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "3c8562ff0c51",
@@ -762,7 +762,7 @@
    "category": "Travel",
    "discount": {},
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "0267b75b3d54",
@@ -780,7 +780,7 @@
     "cap": 18000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "12af42973584",
@@ -799,7 +799,7 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "e2822ac58a87",
@@ -818,7 +818,7 @@
     "cap": 26000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "6fd7ace5a291",
@@ -837,7 +837,7 @@
     "cap": 27500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "4cacb106d0ec",
@@ -856,15 +856,15 @@
     "cap": 8000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
-   "id": "15eadb657c37",
+   "id": "88cf79acaa6d",
    "sourceId": "axis",
    "sourceName": "Axis Bank",
    "url": "https://www.axis.bank.in/offers/ixigo-offers/flat-12-percent-off-up-to-inr-1200",
    "title": "Flat 12% off up ₹1,200 on Ixigo",
-   "merchant": "Ixigo",
+   "merchant": "ixigo",
    "payments": [
     "Axis Bank"
    ],
@@ -875,7 +875,7 @@
     "cap": 1200
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "218e81d821df",
@@ -894,7 +894,7 @@
     "cap": 20000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "e8d90eceadb6",
@@ -913,7 +913,7 @@
     "cap": 9000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "0870897a3ef6",
@@ -932,7 +932,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "68bf775f1cd9",
@@ -951,7 +951,7 @@
     "cap": 4000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "790d29a9a156",
@@ -971,7 +971,7 @@
     "cap": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "72b82d13b727",
@@ -990,7 +990,7 @@
     "min": 40000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "02bfe5bccb12",
@@ -1009,7 +1009,7 @@
     "percent": 25
    },
    "validTill": "2027-07-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "0f5acfa87ada",
@@ -1028,7 +1028,7 @@
     "percent": 15
    },
    "validTill": "2027-07-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "046bdb52d9dd",
@@ -1048,7 +1048,7 @@
     "flat": 500
    },
    "validTill": "2027-07-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "203a636c4c47",
@@ -1067,7 +1067,7 @@
     "cap": 500
    },
    "validTill": "2027-07-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "7c391499ff1f",
@@ -1091,7 +1091,7 @@
     "The coupon code to avail this offer is INES30."
    ],
    "validTill": "2027-07-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "9fbd3803e8d1",
@@ -1110,7 +1110,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "8fdfa96659aa",
@@ -1129,7 +1129,7 @@
     "percent": 15
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "395a74211124",
@@ -1148,7 +1148,7 @@
     "cap": 1250
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "f523c06a750d",
@@ -1167,7 +1167,7 @@
     "percent": 20
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "6c47bb5f5a24",
@@ -1186,7 +1186,7 @@
     "cap": 500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "5d4ca51ce8e2",
@@ -1206,7 +1206,7 @@
     "cap": 20000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "ef618db7b453",
@@ -1227,7 +1227,7 @@
     "The coupon code to avail this offer is ADNETOUSP."
    ],
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "3f59d0ff4cab",
@@ -1244,7 +1244,7 @@
    "category": "Health",
    "discount": {},
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "09c83cda8aa2",
@@ -1264,7 +1264,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "fc65f4da2d60",
@@ -1283,7 +1283,7 @@
     "percent": 28
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "94b525973542",
@@ -1301,7 +1301,7 @@
    "category": "Travel",
    "discount": {},
    "validTill": "2027-03-18",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "5888d91bea99",
@@ -1322,7 +1322,7 @@
     "partOnly": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "23967cb55e62",
@@ -1340,7 +1340,7 @@
    "category": "Travel",
    "discount": {},
    "validTill": "2027-03-18",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "634a1b9eadf2",
@@ -1359,7 +1359,7 @@
     "percent": 12
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "bdbd10d7ff4b",
@@ -1379,7 +1379,7 @@
     "flat": 150
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "868f2590dc8d",
@@ -1398,7 +1398,7 @@
     "flat": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "f7356ea78637",
@@ -1418,7 +1418,7 @@
     "flat": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "2d7c9fc1f124",
@@ -1438,7 +1438,7 @@
     "cap": 11000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "c8eca01d87bb",
@@ -1457,7 +1457,7 @@
     "percent": 18
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "d194fc1d33f3",
@@ -1475,7 +1475,7 @@
     "cap": 15000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "7fa35cad0ae2",
@@ -1495,7 +1495,7 @@
     "flat": 1000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "919cc8e1b552",
@@ -1514,7 +1514,7 @@
     "percent": 20
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "3acc2d83734a",
@@ -1532,7 +1532,7 @@
     "percent": 10
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "40f5c6816556",
@@ -1551,7 +1551,7 @@
     "flat": 500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "7a1227bc971d",
@@ -1571,7 +1571,7 @@
     "min": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "006214ad8b8e",
@@ -1597,7 +1597,7 @@
     "The offer is valid only at select KFC stores and subject to store operating hours."
    ],
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "ecd6cbd18926",
@@ -1613,7 +1613,7 @@
    "category": "Shopping",
    "discount": {},
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "5b3359efe129",
@@ -1631,7 +1631,7 @@
     "flat": 3000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "690eb782a1ea",
@@ -1650,7 +1650,7 @@
     "percent": 25
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "7be99ece3e92",
@@ -1669,7 +1669,7 @@
     "percent": 10
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "9a39c8ca762b",
@@ -1691,7 +1691,7 @@
     "Simply ask for this offer before the bill is generated and pay with your Axis Bank Mastercard card."
    ],
    "validTill": "2026-12-30",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "f6476f00331a",
@@ -1709,7 +1709,7 @@
     "percent": 35
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "16402d33deb3",
@@ -1729,7 +1729,7 @@
     "cap": 150
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "f1c832d2d505",
@@ -1748,7 +1748,7 @@
     "flat": 1000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "311dd22b1b8e",
@@ -1768,7 +1768,7 @@
     "flat": 2000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "34c69c69d0b9",
@@ -1787,7 +1787,7 @@
     "cap": 4000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "df2f52d6d32d",
@@ -1806,7 +1806,7 @@
     "percent": 10
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "4218b7fd6a4f",
@@ -1825,7 +1825,7 @@
     "flat": 500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "c201e39b6266",
@@ -1853,7 +1853,7 @@
     "The offer is applicable only on Saturdays."
    ],
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "81c5387e20f7",
@@ -1871,7 +1871,7 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "fb11ac4b1c33",
@@ -1892,7 +1892,7 @@
     "cap": 3000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "1dfebd3e6f2f",
@@ -1911,7 +1911,7 @@
     "upTo": true
    },
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "f2576a3aeacf",
@@ -1930,7 +1930,7 @@
     "min": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "71a85d270bed",
@@ -1950,7 +1950,7 @@
     "min": 1299
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "d56ab0d973bb",
@@ -1969,7 +1969,7 @@
     "min": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "05f327154d08",
@@ -1989,7 +1989,7 @@
     "cap": 20000
    },
    "validTill": "2026-12-30",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "263196eb9528",
@@ -2008,7 +2008,7 @@
     "percent": 1.5
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "125590be49fa",
@@ -2027,7 +2027,7 @@
     "percent": 10
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "afdd5e497311",
@@ -2046,7 +2046,7 @@
     "flat": 500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "63e678c9559e",
@@ -2065,7 +2065,7 @@
     "upTo": true
    },
    "validTill": "2027-03-01",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "befe683c89ad",
@@ -2084,7 +2084,7 @@
     "percent": 8
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "2d00b6f185a5",
@@ -2104,7 +2104,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "2a2265b6eac4",
@@ -2123,7 +2123,7 @@
     "partOnly": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "30a63573dfc8",
@@ -2142,7 +2142,7 @@
     "percent": 10
    },
    "validTill": "2027-07-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "80a168a1af03",
@@ -2164,7 +2164,7 @@
     "Get ₹1,000* off & more across 10,000+ restaurants via EazyDiner only with eligible Axis Bank credit & debit cards."
    ],
    "validTill": "2027-01-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "27f6b470f06f",
@@ -2193,7 +2193,7 @@
     "The offer is applicable only on Saturdays."
    ],
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "bc859cd2dca6",
@@ -2222,7 +2222,7 @@
     "The offer is valid only on Axis Bank credit cards on American Express network."
    ],
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "59802178e3f1",
@@ -2250,7 +2250,7 @@
     "The offer is applicable only on Saturdays."
    ],
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "ebdd5771fa46",
@@ -2270,7 +2270,7 @@
     "min": 1200
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "6912f50d9731",
@@ -2290,7 +2290,7 @@
     "flat": 500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "7c53ea706c30",
@@ -2309,7 +2309,7 @@
     "cap": 5000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "ca5d5f4ec691",
@@ -2327,25 +2327,7 @@
     "cap": 22000
    },
    "validTill": "2027-01-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
-  },
-  {
-   "id": "5679890ca613",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Spencers-21dec26.page",
-   "title": "5% Instant Discount at Spencers",
-   "merchant": "Spencers",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Groceries",
-   "discount": {
-    "percent": 5
-   },
-   "validTill": "2027-01-03",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "c03e603a6277",
@@ -2366,7 +2348,25 @@
     "cap": 12000
    },
    "validTill": "2027-01-03",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "5679890ca613",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Spencers-21dec26.page",
+   "title": "5% Instant Discount at Spencers",
+   "merchant": "Spencers",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Groceries",
+   "discount": {
+    "percent": 5
+   },
+   "validTill": "2027-01-03",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "a889227751ce",
@@ -2384,7 +2384,7 @@
     "cap": 15000
    },
    "validTill": "2027-01-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "422e3491d56f",
@@ -2402,7 +2402,7 @@
     "percent": 5
    },
    "validTill": "2027-01-04",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "6b35d3c52f0e",
@@ -2420,7 +2420,7 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "fa507fbb6d28",
@@ -2438,7 +2438,7 @@
     "percent": 5
    },
    "validTill": "2027-02-01",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "c131e832571f",
@@ -2456,7 +2456,7 @@
     "percent": 5
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "abd7c093685b",
@@ -2474,25 +2474,7 @@
     "cap": 7500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
-  },
-  {
-   "id": "aee5ba659300",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=amazon-nov26.page",
-   "title": "10% Instant Discount at Amazon",
-   "merchant": "Amazon",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Shopping",
-   "discount": {
-    "percent": 10
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "d899a157461e",
@@ -2510,7 +2492,25 @@
     "percent": 10
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "aee5ba659300",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=amazon-nov26.page",
+   "title": "10% Instant Discount at Amazon",
+   "merchant": "Amazon",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 10
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "982f1cbc0da3",
@@ -2528,7 +2528,7 @@
     "flat": 200
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "00bb689295ab",
@@ -2546,7 +2546,7 @@
     "flat": 100
    },
    "validTill": "2026-12-27",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "4e6c6f28eaa1",
@@ -2565,7 +2565,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "7bd9c14a7667",
@@ -2584,7 +2584,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "28088f9da534",
@@ -2600,45 +2600,7 @@
    "category": "Entertainment",
    "discount": {},
    "validTill": "2027-01-15",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
-  },
-  {
-   "id": "e11fc4480084",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=IFB-dec26.page",
-   "title": "Up to 20% Instant Discount at IFB",
-   "merchant": "IFB",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Electronics",
-   "discount": {
-    "percent": 20,
-    "upTo": true
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
-  },
-  {
-   "id": "3b081a626431",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Bosch-dec26.page",
-   "title": "Up to 20% Instant Discount at Bosch",
-   "merchant": "Bosch",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Electronics",
-   "discount": {
-    "percent": 20,
-    "upTo": true
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "8e3a02b227c2",
@@ -2657,7 +2619,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "1a3406dc5a69",
@@ -2676,7 +2638,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "d93705b970cf",
@@ -2695,26 +2657,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
-  },
-  {
-   "id": "bedf5d019156",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=LG-dec26.page",
-   "title": "Up to 26% Instant discount at LG",
-   "merchant": "LG",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Electronics",
-   "discount": {
-    "percent": 26,
-    "upTo": true
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "485916e1d6d2",
@@ -2733,45 +2676,26 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
-   "id": "0cb2ca22974d",
+   "id": "bedf5d019156",
    "sourceId": "sbi-card",
    "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=samsung-cd-dec26.page",
-   "title": "Up to 27.5% Instant Discount at Samsung",
-   "merchant": "Samsung",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=LG-dec26.page",
+   "title": "Up to 26% Instant discount at LG",
+   "merchant": "LG",
    "payments": [
     "SBI Card"
    ],
    "payWith": "SBI Card",
    "category": "Electronics",
    "discount": {
-    "percent": 27.5,
+    "percent": 26,
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
-  },
-  {
-   "id": "d929d87355f8",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Lloyd-dec26.page",
-   "title": "Up to 25% Instant Discount at Lloyd",
-   "merchant": "Lloyd",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Electronics",
-   "discount": {
-    "percent": 25,
-    "upTo": true
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "923a001e82f7",
@@ -2789,25 +2713,7 @@
     "cap": 6000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
-  },
-  {
-   "id": "07801061904e",
-   "sourceId": "sbi-card",
-   "sourceName": "SBI Card",
-   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=OPPO-dec26.page",
-   "title": "Instant discount Up to ₹20,000 per card at OPPO",
-   "merchant": "OPPO",
-   "payments": [
-    "SBI Card"
-   ],
-   "payWith": "SBI Card",
-   "category": "Electronics",
-   "discount": {
-    "cap": 20000
-   },
-   "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "489de70c07d0",
@@ -2826,7 +2732,83 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "0cb2ca22974d",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=samsung-cd-dec26.page",
+   "title": "Up to 27.5% Instant Discount at Samsung",
+   "merchant": "Samsung",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 27.5,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "d929d87355f8",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Lloyd-dec26.page",
+   "title": "Up to 25% Instant Discount at Lloyd",
+   "merchant": "Lloyd",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 25,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "3b081a626431",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=Bosch-dec26.page",
+   "title": "Up to 20% Instant Discount at Bosch",
+   "merchant": "Bosch",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 20,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "e11fc4480084",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=IFB-dec26.page",
+   "title": "Up to 20% Instant Discount at IFB",
+   "merchant": "IFB",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "percent": 20,
+    "upTo": true
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "74f90e5c4df8",
@@ -2844,7 +2826,25 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "07801061904e",
+   "sourceId": "sbi-card",
+   "sourceName": "SBI Card",
+   "url": "https://www.sbicard.com/en/personal/offers/offer-detail.page?offer-id=OPPO-dec26.page",
+   "title": "Instant discount Up to ₹20,000 per card at OPPO",
+   "merchant": "OPPO",
+   "payments": [
+    "SBI Card"
+   ],
+   "payWith": "SBI Card",
+   "category": "Electronics",
+   "discount": {
+    "cap": 20000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "c0ce9c8e0dc0",
@@ -2863,7 +2863,7 @@
     "upTo": true
    },
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "052f292ebbdb",
@@ -2881,7 +2881,7 @@
     "percent": 20
    },
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "276854ca4e20",
@@ -2899,7 +2899,7 @@
     "percent": 20
    },
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "8bb62719e388",
@@ -2918,7 +2918,7 @@
     "upTo": true
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "03f92555c85b",
@@ -2935,7 +2935,7 @@
    "category": "Electronics",
    "discount": {},
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "9167641c7c83",
@@ -2955,7 +2955,7 @@
     "cap": 15000
    },
    "validTill": "2027-01-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "2d2af43731de",
@@ -2974,7 +2974,7 @@
     "min": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "cad4dabdbb32",
@@ -2994,7 +2994,7 @@
     "flat": 1100
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "1f1d4e050768",
@@ -3014,7 +3014,7 @@
     "cap": 1000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "d8def9a50005",
@@ -3033,7 +3033,7 @@
     "percent": 10
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "76bafd1209c6",
@@ -3052,7 +3052,7 @@
     "percent": 10
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "0ee100de4809",
@@ -3069,7 +3069,7 @@
    "category": "Food & dining",
    "discount": {},
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "e26b74353eb9",
@@ -3089,7 +3089,7 @@
     "cap": 2500
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "10cd8fa826ee",
@@ -3109,7 +3109,7 @@
     "cap": 15000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "4fe179435c27",
@@ -3129,7 +3129,7 @@
     "cap": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "6eeb7a3a1cf9",
@@ -3149,7 +3149,7 @@
     "cap": 2000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "a96da715e10f",
@@ -3170,7 +3170,7 @@
     "min": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "823f05f978c3",
@@ -3190,7 +3190,7 @@
     "cap": 3000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "f16bc59f3da9",
@@ -3211,7 +3211,7 @@
     "min": 10000
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "31ec70b76fa8",
@@ -3231,7 +3231,7 @@
     "cap": 100
    },
    "validTill": "2026-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "ee5c1b0d0265",
@@ -3250,7 +3250,7 @@
     "percent": 20
    },
    "validTill": "2027-04-30",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "3ccf0dedee09",
@@ -3269,7 +3269,7 @@
     "percent": 10
    },
    "validTill": "2027-12-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "530cd93417b1",
@@ -3288,7 +3288,7 @@
     "percent": 20
    },
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "aaf6997523fb",
@@ -3308,7 +3308,873 @@
     "upTo": true
    },
    "validTill": "2027-03-31",
-   "fetchedAt": "2026-12-27T16:58:59.565Z"
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "bf2d5deef90b",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/ospree",
+   "title": "Flat 15% off up to ₹7,500* on Duty Free Shopping",
+   "merchant": "Ospree",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 15,
+    "cap": 7500
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "bbd915571a8d",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/makemytrip-12",
+   "title": "Get upto 12% discount on Domestic and International Flights & Hotels",
+   "merchant": "MakeMyTrip",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card EMI",
+   "category": "Travel",
+   "discount": {
+    "percent": 12,
+    "upTo": true
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "5821cc27f075",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/eazydiner",
+   "title": "10% Instant Discount up to ₹500 on a minimum spend of ₹3,500",
+   "merchant": "EazyDiner",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Food & dining",
+   "discount": {
+    "percent": 10,
+    "cap": 500,
+    "min": 3500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "25c0490eaa9c",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/akbar-travels",
+   "title": "Enjoy up to 25% Off on Flights & Hotels",
+   "merchant": "Akbar Travels",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Travel",
+   "discount": {
+    "percent": 25,
+    "upTo": true
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "b0aea520e1e4",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/ixigo-domestic-flights-hotels-emi",
+   "title": "Up to 12% off on Domestic Flights and hotels on EMI transactions",
+   "merchant": "ixigo",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card EMI",
+   "category": "Travel",
+   "discount": {
+    "percent": 12,
+    "upTo": true
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "d904e2d4a86d",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/lg",
+   "title": "Get up to 26% Instant Discount* on select LG products",
+   "merchant": "LG",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 26,
+    "upTo": true
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "322ebfc6192d",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/yatra-emi",
+   "title": "Get 15% off upto ₹7,500 on Domestic and International Flights",
+   "merchant": "Yatra",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card EMI",
+   "category": "Travel",
+   "discount": {
+    "percent": 15,
+    "cap": 7500
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "7bfc80254b98",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/easemytrip",
+   "title": "Get upto 25% off on Domestic and International Flights & Hotels (EMI Transactions)",
+   "merchant": "EaseMyTrip",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card EMI",
+   "category": "Travel",
+   "discount": {
+    "percent": 25,
+    "upTo": true
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "abb0185f65b9",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/samsung",
+   "title": "Get Up to 22.5% Instant Discount* on select Samsung products",
+   "merchant": "Samsung",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "percent": 22.5,
+    "upTo": true
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "69624387a3a0",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/paytm-utlities",
+   "title": "Get 3% off upto ₹50 on Recharges & Bill Payments",
+   "merchant": "Paytm",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Other",
+   "discount": {
+    "percent": 3,
+    "cap": 50
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "34345818d90d",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/zepto-emi",
+   "title": "Flat 5% off up to ₹4,000 on orders above ₹3,000 (EMI Transaction)",
+   "merchant": "Zepto",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card EMI",
+   "category": "Groceries",
+   "discount": {
+    "percent": 5,
+    "cap": 4000,
+    "min": 3000
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "47d4bfac794d",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/zepto-hs",
+   "title": "Flat 5% off up to ₹1,000 on orders above ₹2,500",
+   "merchant": "Zepto",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Groceries",
+   "discount": {
+    "percent": 5,
+    "cap": 1000,
+    "min": 2500
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "ea59abe57f7f",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/makemytrip-mmtrblemi",
+   "title": "Get upto ₹30,000 off on holidays",
+   "merchant": "MakeMyTrip",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card EMI",
+   "category": "Travel",
+   "discount": {
+    "cap": 30000
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "0d9ac8bc2188",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/abhibus",
+   "title": "Get up to ₹300 off on bus bookings",
+   "merchant": "AbhiBus",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Travel",
+   "discount": {
+    "cap": 300
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "a44054b3a6b5",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/blinkit",
+   "title": "Flat ₹150 Off on orders above ₹1,499",
+   "merchant": "Blinkit",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Groceries",
+   "discount": {
+    "min": 1499,
+    "flat": 150
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "9f97662cff1f",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/amazon",
+   "title": "Get upto 10% discount on EMI transactions",
+   "merchant": "Amazon",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card EMI",
+   "category": "Shopping",
+   "discount": {
+    "percent": 10,
+    "upTo": true
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "51c1430cea9f",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/ixigo-international-flights-hotels-emi",
+   "title": "Up to 12% off on International Flights and hotels on EMI transactions",
+   "merchant": "ixigo",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card EMI",
+   "category": "Travel",
+   "discount": {
+    "percent": 12,
+    "upTo": true
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "3e01d279af91",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/makemytrip-mmtrblintemi",
+   "title": "Flat 15% instant discount up to ₹2,000 on tours and attractions",
+   "merchant": "MakeMyTrip",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card EMI",
+   "category": "Travel",
+   "discount": {
+    "percent": 15,
+    "cap": 2000
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "db9ec3754b4f",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/zepto",
+   "title": "Get flat ₹100 off on transactions above ₹999",
+   "merchant": "Zepto",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Groceries",
+   "discount": {
+    "min": 999,
+    "flat": 100
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "9299f5bd43a3",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/blinkit-750",
+   "title": "Flat ₹750 Off on orders above ₹5,999",
+   "merchant": "Blinkit",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Groceries",
+   "discount": {
+    "min": 5999,
+    "flat": 750
+   },
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "a2b2cc224965",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/district",
+   "title": "Save 15% up to ₹500 on Dining and Shopping",
+   "merchant": "District",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Food & dining",
+   "discount": {
+    "percent": 15,
+    "cap": 500
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "82695011d7d1",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/croma",
+   "title": "Get Up to ₹4,000 Instant Discount* on iPhone 17 Pro & 17 Pro Max models",
+   "merchant": "Croma",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card EMI",
+   "category": "Electronics",
+   "discount": {
+    "cap": 4000
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "289b086e2482",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/paytm-flights-emi",
+   "title": "Upto 12% Instant Discount on Domestic and International Flights",
+   "merchant": "Paytm Flights",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card EMI",
+   "category": "Travel",
+   "discount": {
+    "percent": 12,
+    "upTo": true
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "59f7e88b8998",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/shopper-stop",
+   "title": "Up to ₹2,000 Cashback on Shoppers Stop Website",
+   "merchant": "Shoppers Stop",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Shopping",
+   "discount": {
+    "cap": 2000
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "9ff400493fc8",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/shopper-stop-stores",
+   "title": "Up to ₹2,000 Cashback on Shoppers Stop Stores",
+   "merchant": "Shoppers Stop",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Shopping",
+   "discount": {
+    "cap": 2000
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "37cc80a9486f",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/rentenpe",
+   "title": "Get ₹750 OFF on your first rent payment through RentenPe",
+   "merchant": "RentenPe",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Other",
+   "discount": {
+    "flat": 750
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "b6b82220df18",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/akbar-visa",
+   "title": "Get Your Visa with Zero Processing Charges",
+   "merchant": "Akbar Travels",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Travel",
+   "discount": {
+    "partOnly": true
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "fa8a6312d6c3",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/akbar-holidays",
+   "title": "Flat 10% Instant Discount up to ₹10,000",
+   "merchant": "Akbar Holidays",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Travel",
+   "discount": {
+    "percent": 10,
+    "cap": 10000
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "c564431c19d4",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/royal-orchid",
+   "title": "Save 20% on Your Stay at Royal Orchid Hotels",
+   "merchant": "Royal Orchid",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Travel",
+   "discount": {
+    "percent": 20
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "08cd3a8b8967",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/atlys",
+   "title": "Get Your Visa with Zero Processing Charges",
+   "merchant": "Atlys",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Travel",
+   "discount": {
+    "partOnly": true
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "f9d6255e0285",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/shopper-stop-website-id",
+   "title": "Up to ₹2,000 Instant Discount on Shoppers Stop Website",
+   "merchant": "Shoppers Stop",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank credit card",
+   "category": "Shopping",
+   "discount": {
+    "cap": 2000
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "724e99d5f3cc",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers-and-promotions/netmeds-visa",
+   "title": "Additional 8% off on prescription meds + 12% website discount",
+   "merchant": "Netmeds",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank debit card",
+   "category": "Health",
+   "discount": {
+    "percent": 8
+   },
+   "termsUnread": true,
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "fd8c51fd497d",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/static-pages/participating-restaurants-for-dining-program",
+   "title": "10% discount on Food & Beverages (*from Monday to Saturday)",
+   "merchant": "Yauatcha",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank card",
+   "category": "Food & dining",
+   "atVenue": true,
+   "checkFirst": "Call RBL Bank Concierge first, to book and to check it's still running",
+   "cities": [
+    "bengaluru"
+   ],
+   "discount": {
+    "percent": 10
+   },
+   "terms": [
+    "The customer needs to call RBL Bank Concierge to avail the benefits.",
+    "The benefits as mentioned herein above cannot be used or redeemed in combination with any other discounts or promotions or vouchers or special events and is also not valid on the Blackout Dates like (24th Dec, 25th Dec, 31st Dec, 14th Feb, Durga Puja Holidays & Public Holidays), unless otherwise stated by the respective merchant partner.",
+    "All offers have validity dates. Please call concierge to know more about the offers and validity dates.",
+    "The benefits offered are subject to change/withdrawal without prior notice.",
+    "This offer has no monetary value, is not transferable, is not for sale or re-sale nor redeemable for cash.",
+    "No two offers can be clubbed together.",
+    "The discounts if any will be valid only on the net amount (excluding taxes or any other charges).",
+    "Any applicable taxes have to be paid by the customer."
+   ],
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "7c480e1b8612",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/static-pages/participating-restaurants-for-dining-program",
+   "title": "Flat 15% off on take away from retail counter valid for purchase from Bakery & Confectionery on all days during restaurant operational hours.",
+   "merchant": "Yauatcha Patisserie",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank card",
+   "category": "Food & dining",
+   "atVenue": true,
+   "checkFirst": "Call RBL Bank Concierge first, to book and to check it's still running",
+   "cities": [
+    "bengaluru"
+   ],
+   "discount": {
+    "percent": 15
+   },
+   "terms": [
+    "The customer needs to call RBL Bank Concierge to avail the benefits.",
+    "The benefits as mentioned herein above cannot be used or redeemed in combination with any other discounts or promotions or vouchers or special events and is also not valid on the Blackout Dates like (24th Dec, 25th Dec, 31st Dec, 14th Feb, Durga Puja Holidays & Public Holidays), unless otherwise stated by the respective merchant partner.",
+    "All offers have validity dates. Please call concierge to know more about the offers and validity dates.",
+    "The benefits offered are subject to change/withdrawal without prior notice.",
+    "This offer has no monetary value, is not transferable, is not for sale or re-sale nor redeemable for cash.",
+    "No two offers can be clubbed together.",
+    "The discounts if any will be valid only on the net amount (excluding taxes or any other charges).",
+    "Any applicable taxes have to be paid by the customer."
+   ],
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "a3ec531fb6f2",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/static-pages/participating-restaurants-for-dining-program",
+   "title": "15% off on bill + one complimentary dessert per table",
+   "merchant": "Olive Bistro",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank card",
+   "category": "Food & dining",
+   "atVenue": true,
+   "checkFirst": "Call RBL Bank Concierge first, to book and to check it's still running",
+   "cities": [
+    "hyderabad"
+   ],
+   "discount": {
+    "percent": 15
+   },
+   "terms": [
+    "The customer needs to call RBL Bank Concierge to avail the benefits.",
+    "The benefits as mentioned herein above cannot be used or redeemed in combination with any other discounts or promotions or vouchers or special events and is also not valid on the Blackout Dates like (24th Dec, 25th Dec, 31st Dec, 14th Feb, Durga Puja Holidays & Public Holidays), unless otherwise stated by the respective merchant partner.",
+    "All offers have validity dates. Please call concierge to know more about the offers and validity dates.",
+    "The benefits offered are subject to change/withdrawal without prior notice.",
+    "This offer has no monetary value, is not transferable, is not for sale or re-sale nor redeemable for cash.",
+    "No two offers can be clubbed together.",
+    "The discounts if any will be valid only on the net amount (excluding taxes or any other charges).",
+    "Any applicable taxes have to be paid by the customer."
+   ],
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "e6ad980901a7",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/static-pages/participating-restaurants-for-dining-program",
+   "title": "One complimentary dessert per table",
+   "merchant": "Karibu",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank card",
+   "category": "Food & dining",
+   "atVenue": true,
+   "checkFirst": "Call RBL Bank Concierge first, to book and to check it's still running",
+   "cities": [
+    "bengaluru"
+   ],
+   "discount": {},
+   "terms": [
+    "The customer needs to call RBL Bank Concierge to avail the benefits.",
+    "The benefits as mentioned herein above cannot be used or redeemed in combination with any other discounts or promotions or vouchers or special events and is also not valid on the Blackout Dates like (24th Dec, 25th Dec, 31st Dec, 14th Feb, Durga Puja Holidays & Public Holidays), unless otherwise stated by the respective merchant partner.",
+    "All offers have validity dates. Please call concierge to know more about the offers and validity dates.",
+    "The benefits offered are subject to change/withdrawal without prior notice.",
+    "This offer has no monetary value, is not transferable, is not for sale or re-sale nor redeemable for cash.",
+    "No two offers can be clubbed together.",
+    "The discounts if any will be valid only on the net amount (excluding taxes or any other charges).",
+    "Any applicable taxes have to be paid by the customer."
+   ],
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "48859e760b26",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/static-pages/participating-restaurants-for-dining-program",
+   "title": "One complimentary dessert per table",
+   "merchant": "Incanto",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank card",
+   "category": "Food & dining",
+   "atVenue": true,
+   "checkFirst": "Call RBL Bank Concierge first, to book and to check it's still running",
+   "cities": [
+    "bengaluru"
+   ],
+   "discount": {},
+   "terms": [
+    "The customer needs to call RBL Bank Concierge to avail the benefits.",
+    "The benefits as mentioned herein above cannot be used or redeemed in combination with any other discounts or promotions or vouchers or special events and is also not valid on the Blackout Dates like (24th Dec, 25th Dec, 31st Dec, 14th Feb, Durga Puja Holidays & Public Holidays), unless otherwise stated by the respective merchant partner.",
+    "All offers have validity dates. Please call concierge to know more about the offers and validity dates.",
+    "The benefits offered are subject to change/withdrawal without prior notice.",
+    "This offer has no monetary value, is not transferable, is not for sale or re-sale nor redeemable for cash.",
+    "No two offers can be clubbed together.",
+    "The discounts if any will be valid only on the net amount (excluding taxes or any other charges).",
+    "Any applicable taxes have to be paid by the customer."
+   ],
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "6fbe78390194",
+   "sourceId": "rbl",
+   "sourceName": "RBL Bank",
+   "url": "https://www.rbl.bank.in/static-pages/participating-restaurants-for-dining-program",
+   "title": "One complimentary dessert per table",
+   "merchant": "Infinity",
+   "payments": [
+    "RBL Bank"
+   ],
+   "payWith": "RBL Bank card",
+   "category": "Food & dining",
+   "atVenue": true,
+   "checkFirst": "Call RBL Bank Concierge first, to book and to check it's still running",
+   "cities": [
+    "bengaluru"
+   ],
+   "discount": {},
+   "terms": [
+    "The customer needs to call RBL Bank Concierge to avail the benefits.",
+    "The benefits as mentioned herein above cannot be used or redeemed in combination with any other discounts or promotions or vouchers or special events and is also not valid on the Blackout Dates like (24th Dec, 25th Dec, 31st Dec, 14th Feb, Durga Puja Holidays & Public Holidays), unless otherwise stated by the respective merchant partner.",
+    "All offers have validity dates. Please call concierge to know more about the offers and validity dates.",
+    "The benefits offered are subject to change/withdrawal without prior notice.",
+    "This offer has no monetary value, is not transferable, is not for sale or re-sale nor redeemable for cash.",
+    "No two offers can be clubbed together.",
+    "The discounts if any will be valid only on the net amount (excluding taxes or any other charges).",
+    "Any applicable taxes have to be paid by the customer."
+   ],
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "877b3cc6783f",
+   "sourceId": "indusind",
+   "sourceName": "IndusInd Bank",
+   "url": "https://www.indusind.bank.in/pioneer/rewards-and-privileges/offers/igp.html",
+   "title": "Get Flat 20% off on IndusInd Bank Cards",
+   "merchant": "IGP",
+   "code": "IGPIND20",
+   "payments": [
+    "IndusInd"
+   ],
+   "payWith": "IndusInd card",
+   "category": "Shopping",
+   "discount": {
+    "percent": 20,
+    "min": 1199
+   },
+   "terms": [
+    "The offers are brought to you by IndusInd Bank Limited (\"IndusInd Bank\") and any participation in the offer is voluntary.",
+    "Cardholders are required to use their IndusInd Bank Credit/Debit Card to pay for the services/product under the offers to avail the discounts.",
+    "The offers cannot be redeemed against cash either in part or in whole",
+    "The offers are on-going till the specified validity date",
+    "Offers made by the participating establishments may not be used in combination with any other offer that is in force",
+    "The offers are subject to force majeure events",
+    "Taxes additional as applicable, Tax liability, if any, will be borne by the Cardholder,",
+    "Regular Credit/Debit Card Terms and Conditions apply"
+   ],
+   "validTill": "2027-03-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "70280ab6a7cb",
+   "sourceId": "indusind",
+   "sourceName": "IndusInd Bank",
+   "url": "https://www.indusind.bank.in/pioneer/rewards-and-privileges/offers/spotify-premium.html",
+   "title": "Enjoy 2 Months of Spotify Premium – Free!",
+   "merchant": "Spotify Premium",
+   "payments": [
+    "IndusInd"
+   ],
+   "payWith": "IndusInd credit card",
+   "category": "Entertainment",
+   "discount": {},
+   "terms": [
+    "The free trial benefits will be activated in your Spotify account as soon as you sign up through the above link within the offer duration",
+    "Offer is available for Spotify Premium Standard Plan only",
+    "Current users of Spotify Premium Standard are not eligible for this offer",
+    "Above link can be used only once for offer redemption",
+    "After the end of two-month trial period, users can select subscription as per their requirement.",
+    "By redeeming this offer, you agree to Spotify’s Terms of Use."
+   ],
+   "validTill": "2026-12-31",
+   "fetchedAt": "2026-12-27T17:17:25.070Z"
   }
  ],
  "sources": [
@@ -3318,7 +4184,7 @@
    "url": "https://www.axis.bank.in/offers",
    "state": "live",
    "count": 118,
-   "checkedAt": "2026-12-27T16:58:59.565Z"
+   "checkedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "sbi-card",
@@ -3326,7 +4192,7 @@
    "url": "https://www.sbicard.com/en/personal/offers.page",
    "state": "live",
    "count": 33,
-   "checkedAt": "2026-12-27T16:58:59.565Z"
+   "checkedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "hsbc",
@@ -3334,7 +4200,7 @@
    "url": "https://www.hsbc.bank.in/credit-cards/offers/",
    "state": "live",
    "count": 16,
-   "checkedAt": "2026-12-27T16:58:59.565Z"
+   "checkedAt": "2026-12-27T17:17:25.070Z"
   },
   {
    "id": "icici",
@@ -3342,7 +4208,23 @@
    "url": "https://www.icici.bank.in/offers",
    "state": "live",
    "count": 4,
-   "checkedAt": "2026-12-27T16:58:59.565Z"
+   "checkedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "rbl",
+   "name": "RBL Bank",
+   "url": "https://www.rbl.bank.in/offers",
+   "state": "live",
+   "count": 38,
+   "checkedAt": "2026-12-27T17:17:25.070Z"
+  },
+  {
+   "id": "indusind",
+   "name": "IndusInd Bank",
+   "url": "https://www.indusind.bank.in/pioneer/rewards-and-privileges/offers.html",
+   "state": "live",
+   "count": 2,
+   "checkedAt": "2026-12-27T17:17:25.070Z"
   }
  ]
 }

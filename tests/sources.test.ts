@@ -1,7 +1,9 @@
-import { describe, expect, it } from "vitest";
+import { describe, expect, it, vi } from "vitest";
 import { parseAxis, parseAxisTerms } from "../server/offers/sources/axis";
 import { parseHsbc } from "../server/offers/sources/hsbc";
 import { parseIcici } from "../server/offers/sources/icici";
+import { indusind, parseIndusindList, parseIndusindOffer } from "../server/offers/sources/indusind";
+import { parseRbl, parseRblRestaurants } from "../server/offers/sources/rbl";
 import { parseSbi } from "../server/offers/sources/sbi";
 import { toOffer, type RawOffer, type Source } from "../server/offers/source";
 import { categoryOf, readDiscount, savingOn } from "../shared/offer";
@@ -117,4 +119,71 @@ it("ICICI: keeps every way to pay", () => {
   expect(pay("Only on ICICI Bank Debit Card EMI")).toBe("ICICI Bank debit card EMI");
   expect(pay("Pay with ICICI Bank Debit Cards or Credit Card EMI")).toBe("ICICI Bank debit card or credit card EMI");
   expect(pay("Pay with ICICI Bank EMI")).toBe("ICICI Bank EMI");
+});
+
+describe("RBL Bank", () => {
+  const card = (slug: string, title: string, label: string, tag: string, ends = "Expires on December 31, 2026") => `
+    <div class="offer-card-adj"><img alt="${label}"><li class="list-group-item">${tag}</li><p class="field_title">${title}</p>
+      <p class="field_offer_expiration_date">${ends}</p><a href="/offers-and-promotions/${slug}">Read More</a></div>`;
+  const read = (html: string, kind = "credit card") => parseRbl(html, kind).map(offer);
+
+  it("reads a card", () =>
+    expect(read(card("eazydiner", "10% Instant Discount up to INR 500 on a minimum spend of INR 3,500", "Eazy Diner", "Food Delivery &amp; Dining"))).toMatchObject([{
+      merchant: "EazyDiner", category: "Food & dining", payWith: "RBL Bank credit card", discount: { percent: 10, cap: 500, min: 3500 },
+      termsUnread: undefined, validTill: "2026-12-31", url: "https://www.rbl.bank.in/offers-and-promotions/eazydiner",
+    }]));
+  it("says so when the headline leaves out the minimum bill", () =>
+    expect(read(card("district", "Save 15% up to INR 500 on Dining and Shopping", "District", "Food Delivery &amp; Dining"))[0].termsUnread).toBe(true));
+  it("tells EMI offers apart", () =>
+    expect(read(card("lg", "Get up to 26% Instant Discount* on select LG products", "LG", "EMI Offers"))[0].payWith).toBe("RBL Bank credit card EMI"));
+  it("names the shop from the link when the logo's label is a sentence", () =>
+    expect(read(card("rentenpe", "Get INR 750 OFF on your first rent payment through RentenPe", "Get INR 750 OFF on your first rent payment", "Others"))[0].merchant).toBe("RentenPe"));
+  it("leaves out bank services and company cards", () =>
+    expect(read(card("split-n-pay", "Split n Pay", "Split n Pay", "Others", "") + card("x", "Offer for Visa Enterprise Debit Cardholders", "Amazon", "Festive"))).toEqual([]));
+
+  it("reads only the restaurants a visitor sees, in cities we cover", () => {
+    const row = (...cells: string[]) => `<tr>${cells.map((c) => `<td>${c}</td>`).join("")}</tr>`;
+    const raws = parseRblRestaurants(`<div class="field__item"><table><thead><tr><th>Restaurant</th><th>Offer</th><th>City</th></tr></thead><tbody>
+      <!-- ${row("Olive Beach", "10% Discount on the bill", "Bangalore")} -->
+      ${row("YAUATCHA", "10% discount on Food & Beverages (*from Monday to Saturday)", "Bangalore")}${row("Olive Bistro Hyd", "15% off on bill", "Hyderabad")}
+      ${row("Hakkasan", "10% discount", "Mumbai")}</tbody></table><ol><li>Not valid on 31st Dec.</li></ol></div>`);
+    const offers = raws.map((r) => toOffer(src, r, "2026-12-25T06:00:00Z")).filter((o) => o !== undefined);
+    expect(offers.map((o) => [o.merchant, o.cities])).toEqual([["Yauatcha", ["bengaluru"]], ["Olive Bistro", ["hyderabad"]]]);
+    expect(offers[0]).toMatchObject({ atVenue: true, category: "Food & dining", terms: ["Not valid on 31st Dec."], checkFirst: expect.stringContaining("Concierge") });
+  });
+});
+
+describe("IndusInd Bank", () => {
+  const listed = { merchant: "Behrouz Biryani", url: "https://www.indusind.bank.in/pioneer/x/offers/behrouz-biryani.html" };
+  const page = (terms: string, code = "INBB30") => `<div class="headingEnjoy"><div class="sub-heading">Get 50% off up to Rs.125 on orders above Rs.249.</div></div>
+    <span class="couponCode">${code} <!-- 1 --></span><span class="couponCode"><a>Click here</a></span>
+    <div class="termsContent">${terms}<ol><li>Once per card.</li></ol><p>Steps</p><ol><li>Click</li><li>Pay via Induslnd Credit &amp; Debit Cards</li></ol></div>`;
+
+  it("finds each brand's own page", () =>
+    expect(parseIndusindList(`<div class="offers-options-content"><div class="title">WOW Momos</div><ul><a href="/pioneer/x/offers/wow.html">Click Here</a></ul>
+      <div class="title">No page</div><ul></ul><div class="title">IGP</div><ul><a href="/pioneer/x/offers/igp.html">Click Here</a></ul></div>`))
+      .toEqual([{ merchant: "WOW Momos", url: "https://www.indusind.bank.in/pioneer/x/offers/wow.html" }, { merchant: "IGP", url: "https://www.indusind.bank.in/pioneer/x/offers/igp.html" }]));
+  it("reads an offer's page", () =>
+    expect(offer(parseIndusindOffer(page("<p>This Offers Expires On : 31.1.2027</p>"), listed)!)).toMatchObject({
+      merchant: "Behrouz Biryani", code: "INBB30", payWith: "IndusInd credit or debit card", validTill: "2027-01-31",
+      discount: { percent: 50, cap: 125, min: 249 }, terms: ["Once per card."], category: "Food & dining",
+    }));
+  it("trusts the earlier of two end dates", () =>
+    expect(parseIndusindOffer(page("<p>This Offers Expires On : 30/09/2026</p><p>Offer valid only till 31st Dec 2026</p>"), listed)?.validTill).toBe("2026-09-30"));
+  it("skips a page that's gone, but fails the read when one can't be reached", async () => {
+    const list = `<div class="offers-options-content"><div class="title">IGP</div><ul><a href="/offers/igp.html">x</a></ul><div class="title">Zouk</div><ul><a href="/offers/zouk.html">x</a></ul></div>`;
+    const answer = (zouk: number) => vi.stubGlobal("fetch", vi.fn(async (url: string) =>
+      url.endsWith("offers.html") ? new Response(list)
+        : url.endsWith("igp.html") ? new Response(page("<p>Offer Validity Date : 31/03/2027</p>"))
+          : new Response("", { status: url.endsWith("zouk.html") ? zouk : 404 })));
+    answer(404);
+    expect((await indusind.read(new AbortController().signal)).map((o) => o.merchant)).toEqual(["IGP"]);
+    answer(503);
+    await expect(indusind.read(new AbortController().signal)).rejects.toThrow("503");
+    vi.unstubAllGlobals();
+  });
+  it("leaves out an offer with no end date, and a missing code", () => {
+    expect(parseIndusindOffer(page(""), listed)).toBeUndefined();
+    expect(parseIndusindOffer(page("<p>Offer Validity Date : 31/03/2027</p>", "NA"), listed)?.code).toBeUndefined();
+  });
 });

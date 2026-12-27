@@ -5,6 +5,7 @@ Find somewhere to eat in Hyderabad or Bengaluru, and the card offer that takes t
 - **Offers** are read from the banks' own public offer pages, about every half hour. Nothing is invented: each offer links to its source, and a page that can't be read falls back to the last saved copy, marked as such.
 - **Bill calculator** sorts offers by what they save on your bill, using the minimum spend and cap in the wording.
 - **How you pay** hides offers your cards can't use, down to the network when an offer depends on it. The choice stays in the browser.
+- **Dine-in offers** at named restaurants show on the map too. RBL Bank gives these no end date, so they say to call first and never count as the best saving.
 - **Places** lists over 15,000 places on a map, with search, area, distance, saved places and "Pick one for me".
 
 ## Run it
@@ -27,7 +28,7 @@ The dev server also answers `/api/offers`, reading the bank pages live.
 
 | Data | Source |
 | --- | --- |
-| Offers | Axis Bank, SBI Card, HSBC India, ICICI Bank |
+| Offers | Axis Bank, SBI Card, HSBC India, ICICI Bank, RBL Bank, IndusInd Bank |
 | Places | [Overture Maps](https://overturemaps.org), downloaded by `scripts/build-places.py` |
 | Map | [OpenStreetMap](https://www.openstreetmap.org/copyright) |
 
@@ -37,6 +38,8 @@ These were checked and left out:
 | --- | --- |
 | Zomato | `robots.txt` shuts out automated readers |
 | GrabOn | Its terms forbid copying its coupons |
+| EazyDiner | Its terms allow personal use only |
+| IndusInd's restaurant list | Hidden on its page, and names no discount |
 | Swiggy, EatSure | Refuse automated readers |
 | MobiKwik, Domino's | No offers in the page itself |
 | BOBCARD, HDFC SmartBuy | Could not be reached reliably |

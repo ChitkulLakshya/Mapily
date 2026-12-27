@@ -33,6 +33,10 @@ export interface Offer {
   category: Category;
   /** Cities it runs in, as this site's city ids. Left out when it runs everywhere. */
   cities?: string[];
+  /** The merchant is one restaurant, and the offer only works there. */
+  atVenue?: true;
+  /** What to do before relying on it, when the source leaves things to be asked. */
+  checkFirst?: string;
   discount: Discount;
   /** Weekday it is limited to, e.g. "Saturdays". */
   onlyOn?: string;
@@ -118,7 +122,7 @@ const MERCHANTS: [string, RegExp][] = [
   ["Cafe Coffee Day", /\bcaf[eé] coffee day\b/i],
   ["Blue Tokai", /\bblue tokai\b/i],
   ["Haldiram's", /\bhaldiram/i],
-  ["Wow! Momo", /\bwow!? ?momo\b/i],
+  ["Wow! Momo", /\bwow!? ?momos?\b/i],
 ];
 
 export function findPayments(text: string): string[] {
@@ -135,7 +139,7 @@ const CATEGORY_RULES: [Category, RegExp][] = [
   ["Other", /\b(tax|itr|cleartax|taxbuddy)\b/i],
   ["Groceries", /\b(grocer\w*|zepto|blinkit|instamart|bigbasket|spencers?|lulu|dept-stores\S*|supermarket|apnamart)\b/i],
   ["Food & dining", /\b(food|dining|dine|restaurants?|pizza|burgers?|biryani|cafes?|coffee|meals?|buffet|ice[\s-]?cream|bakery|cakes?|sweets)\b/i],
-  ["Entertainment", /\b(movies?|cinemas?|pvr|inox|bookmyshow|sony ?liv|lionsgate|entertainment|streaming|journal)\b/i],
+  ["Entertainment", /\b(movies?|cinemas?|pvr|inox|bookmyshow|sony ?liv|spotify|lionsgate|entertainment|streaming|journal)\b/i],
   ["Travel", /\b(travel\S*|flights?|hotels?|bus|holiday|goibibo|makemytrip|yatra|cleartrip|klook|abhibus|intrcity)\b/i],
   ["Health", /\b(health\w*|medicines?|pharmacy|netmeds|apollo|medibuddy|spa|salon|wellness)\b/i],
   ["Electronics", /\b(electronics\S*|mobiles?|laptops?|iphone|apple|dyson|vijay sales|motorola|vivo|oppo|realme|noise)\b/i],

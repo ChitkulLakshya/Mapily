@@ -50,7 +50,7 @@ interface Robots {
 }
 
 /** The site answered, and the answer was no. Asking again won't change it. */
-class Refused extends Error {}
+export class Refused extends Error {}
 
 /** Run a request, and once more if it was slow or broke, unless the reader has given up. */
 async function twice<T>(request: () => Promise<T>, signal?: AbortSignal): Promise<T> {

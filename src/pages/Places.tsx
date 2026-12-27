@@ -4,6 +4,7 @@ import { useNavigate, useParams, useSearchParams } from "react-router-dom";
 import { toast } from "sonner";
 import { PlaceRow } from "@/components/PlaceRow";
 import { brandOfPlace, needsNewCard, runsIn, useOffers } from "@/lib/offers";
+import { placesWithDineIn } from "@/lib/dine-in";
 import { CATEGORIES, distanceKm, kindLabel, useCity, usePlaces, type Place } from "@/lib/places";
 import { cn } from "@/lib/utils";
 
@@ -47,6 +48,16 @@ const Places = () => {
     [offers.data, city.id],
   );
 
+  const dineIn = useMemo(() => placesWithDineIn((offers.data?.offers ?? []).filter((o) => runsIn(o, city.id)), all), [offers.data, city.id, all]);
+  /** What to look a place's offers up by, when it has any. */
+  const offersFor = useCallback(
+    (p: Place) => {
+      const brand = brandOfPlace(p.name);
+      return brand && withOffers.has(brand) ? brand : dineIn.get(p.id)?.[0].merchant;
+    },
+    [withOffers, dineIn],
+  );
+
   // Until offers arrive, "no places have one" would be wrong.
   const waiting = query.isLoading || (dealsOnly && offers.isPending);
   const offersFailed = dealsOnly && offers.isError;
@@ -56,7 +67,7 @@ const Places = () => {
     const list = all.filter((p) => {
       if (category && p.category !== category) return false;
       if (area && p.area !== area) return false;
-      if (dealsOnly && !withOffers.has(brandOfPlace(p.name) ?? "")) return false;
+      if (dealsOnly && !offersFor(p)) return false;
       const text = `${p.name} ${p.area ?? ""} ${p.address ?? ""} ${kindLabel(p.kind)} ${p.category}`.toLowerCase();
       return words.every((w) => text.includes(w));
     });
@@ -70,7 +81,7 @@ const Places = () => {
       return list.sort((a, b) => inName(b) - inName(a));
     }
     return list;
-  }, [all, category, area, search, me, dealsOnly, withOffers]);
+  }, [all, category, area, search, me, dealsOnly, offersFor]);
 
   useEffect(() => {
     setLimit(PAGE);
@@ -197,20 +208,17 @@ const Places = () => {
           </p>
           <ul className="mt-2 border-t">
             {waiting && Array.from({ length: 6 }, (_, i) => <li key={i} className="my-3 h-24 animate-pulse rounded-lg bg-muted" />)}
-            {found.slice(0, limit).map((p) => {
-              const brand = brandOfPlace(p.name);
-              return (
-                <PlaceRow
-                  key={p.id}
-                  place={p}
-                  city={city.id}
-                  km={me && distanceKm(me, [p.lat, p.lng])}
-                  offersFor={brand && withOffers.has(brand) ? brand : undefined}
-                  active={active === p.id}
-                  onFocus={() => setActive(p.id)}
-                />
-              );
-            })}
+            {found.slice(0, limit).map((p) => (
+              <PlaceRow
+                key={p.id}
+                place={p}
+                city={city.id}
+                km={me && distanceKm(me, [p.lat, p.lng])}
+                offersFor={offersFor(p)}
+                active={active === p.id}
+                onFocus={() => setActive(p.id)}
+              />
+            ))}
           </ul>
           {found.length > limit && (
             <button type="button" className="chip mt-4 h-12 w-full justify-center rounded-lg" onClick={() => setLimit((n) => n + PAGE)}>

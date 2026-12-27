@@ -30,6 +30,9 @@ export interface RawOffer {
   termsUnread?: boolean;
   /** City names as the source writes them. Empty or missing means everywhere. */
   cities?: string[];
+  /** The merchant is one restaurant, and the offer only works there. */
+  atVenue?: true;
+  checkFirst?: string;
 }
 
 /** Other names sources use for the cities this site covers. */
@@ -43,19 +46,26 @@ const squash = (x: string) => x.toLowerCase().replace(/&/g, "and").replace(/[^a-
 /** Brands the sources misspell or abbreviate, by squashed name. */
 const BRANDS: Record<string, string> = {
   abhibus: "AbhiBus",
+  akbarvisa: "Akbar Travels",
   applereseller: "Apple resellers",
   chicago: "Chicago Pizza",
+  easemytrip: "EaseMyTrip",
   giva: "GIVA",
   hp: "HP",
   igp: "IGP",
   intrcity: "IntrCity",
   iphoneforlife: "Apple",
+  ixigo: "ixigo",
   liebehrr: "Liebherr",
   makemytrip: "MakeMyTrip",
   medibuddy: "MediBuddy",
   muscleblaze: "MuscleBlaze",
+  paytmutlities: "Paytm",
   realme: "realme",
+  samsung: "Samsung",
   samsungcd: "Samsung",
+  shopperstop: "Shoppers Stop",
+  swarvoski: "Swarovski",
   travelinstyle: "Insight Vacations",
   vivo: "vivo",
 };
@@ -85,7 +95,7 @@ export function toOffer(source: Source, raw: RawOffer, fetchedAt: string): Offer
   const code = raw.code ?? readCode(text);
   const termsCode = terms && readCode(terms.join(". "));
   const payments = raw.payments ?? findPayments(text);
-  const merchant = raw.merchant ? brandName(raw.merchant) : (findMerchant(title) ?? findMerchant(text));
+  const merchant = raw.atVenue ? tidy(raw.merchant) : raw.merchant ? brandName(raw.merchant) : (findMerchant(title) ?? findMerchant(text));
   if (!merchant) return undefined;
   if (raw.validFrom && raw.validFrom > todayInIndia(new Date(fetchedAt))) return undefined;
 
@@ -117,7 +127,9 @@ export function toOffer(source: Source, raw: RawOffer, fetchedAt: string): Offer
     otherCode: termsCode !== code ? termsCode : undefined,
     payments,
     payWith: raw.payWith,
-    category: categoryOf(`${merchant} ${title}`, raw.categoryHint),
+    category: raw.atVenue ? "Food & dining" : categoryOf(`${merchant} ${title}`, raw.categoryHint),
+    atVenue: raw.atVenue,
+    checkFirst: raw.checkFirst,
     cities: cities?.length === Object.keys(CITY_NAMES).length ? undefined : cities,
     discount,
     onlyOn: readOnlyOn(text),

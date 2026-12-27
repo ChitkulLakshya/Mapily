@@ -53,7 +53,7 @@ const Offers = () => {
   const bestText = () => {
     const { offer, saving } = best!;
     const what = `${inr(saving!.amount)} ${isCashback(offer) ? "cashback" : "off"} at ${offer.merchant}`;
-    const using = offer.payWith ? ` with ${/^(HSBC|SBI|[AI])/.test(offer.payWith) ? "an" : "a"} ${offer.payWith}` : "";
+    const using = offer.payWith ? ` with ${/^(HSBC|SBI|RBL|[AI])/.test(offer.payWith) ? "an" : "a"} ${offer.payWith}` : "";
     if (saving!.atMost) return `Up to ${what}${using}. The exact amount depends on the terms.`;
     const { percent, cap } = offer.discount;
     const unless = !offer.terms || (percent !== undefined && !cap) ? ", unless the terms limit it" : "";

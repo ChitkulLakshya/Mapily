@@ -55,7 +55,7 @@ export interface Ranked {
 export function rankFor(bill: number, offers: Offer[]): Ranked[] {
   const score = (s?: Saving) => (!s ? -2e9 : s.short ? -1e9 - s.short : s.atMost ? s.amount - 1e9 : s.amount);
   return offers
-    .map((offer) => ({ offer, saving: offer.termsUnread ? undefined : savingOn(bill, offer.discount) }))
+    .map((offer) => ({ offer, saving: offer.termsUnread || offer.checkFirst ? undefined : savingOn(bill, offer.discount) }))
     .sort((a, b) => score(b.saving) - score(a.saving));
 }
 
@@ -70,7 +70,7 @@ export function headline(offer: Offer): { big: string; small: string } {
   if (d.flat !== undefined) return { big: inr(d.flat), small: off };
   if (d.cap !== undefined) return { big: inr(d.cap), small: `${off}, at most` };
   if (/buy (1|one)[\s-]get[\s-](1|one)/i.test(offer.title)) return { big: "1+1", small: "buy one, get one" };
-  if (/\bfree\b/i.test(offer.title)) return { big: "Free", small: "with your order" };
+  if (/\b(free|complimentary)\b/i.test(offer.title)) return { big: "Free", small: "with your order" };
   return { big: "Deal", small: "see terms" };
 }
 
