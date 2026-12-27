@@ -55,7 +55,8 @@ const About = () => {
         <p>
           Your list, with its dates and notes, and the payment methods you pick stay in this browser. A Google export you
           bring in is read on your device and never uploaded. When you add a visit to a calendar, that calendar gets
-          its details. The link for the calendar of offer end dates holds your city, banks and cards, never your list. Your location is never sent to
+          its details. The link for the calendar of offer end dates holds your city, banks and cards, never your list. A plan made
+          with friends travels inside the link you send, and anyone with that link can see it; Mapily's server never gets it. Your location is never sent to
           Mapily. If you use "Near me", places are sorted on your device and the map opens where you are, so OpenStreetMap, which
           sends the map images, can tell roughly which area you are viewing.
         </p>

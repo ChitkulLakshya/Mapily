@@ -10,10 +10,11 @@ import NotFound from "@/pages/NotFound";
 import Offers from "@/pages/Offers";
 import Places from "@/pages/Places";
 import Saved from "@/pages/Saved";
+import Together from "@/pages/Together";
 
 const queryClient = new QueryClient();
 
-const TITLES: Record<string, string> = { offers: "Offers", places: "Places", saved: "My list", about: "About" };
+const TITLES: Record<string, string> = { offers: "Offers", places: "Places", saved: "My list", together: "Together", about: "About" };
 
 const Layout = () => {
   const { pathname } = useLocation();
@@ -46,6 +47,7 @@ const App = () => (
             <Route path="/places" element={<Places />} />
             <Route path="/places/:category" element={<Places />} />
             <Route path="/saved" element={<Saved />} />
+            <Route path="/together" element={<Together />} />
             <Route path="/about" element={<About />} />
             {/* Old address for the phone version. */}
             <Route path="/mobileview" element={<Navigate to="/" replace />} />

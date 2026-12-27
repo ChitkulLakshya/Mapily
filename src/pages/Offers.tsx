@@ -1,11 +1,12 @@
 import { Search, WalletCards } from "lucide-react";
 import { useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
+import { CardPicker } from "@/components/CardPicker";
 import { OfferTicket, TicketSkeleton } from "@/components/OfferTicket";
 import { SourceNote } from "@/components/SourceNote";
 import { useWallet } from "@/hooks/use-stored";
 import { useCity } from "@/lib/places";
-import { canPay, cardChoices, cardsOf, CATEGORIES, daysLeft, inr, isCashback, PAYMENT_NAMES, rankFor, runsIn, useOffers } from "@/lib/offers";
+import { canPay, CATEGORIES, daysLeft, inr, isCashback, rankFor, runsIn, useOffers } from "@/lib/offers";
 
 const EVERYTHING = "Everything";
 const MAX_BILL = 1_000_000;
@@ -58,13 +59,6 @@ const Offers = () => {
     const unless = !offer.terms || (percent !== undefined && !cap) ? ", unless the terms limit it" : "";
     return `Best: ${what}${using}, so ${inr(bill! - saving!.amount)} in the end${unless}${offer.onlyOn ? `. Only on ${offer.onlyOn}` : ""}.`;
   };
-  const toggleBank = (name: string) => {
-    if (!wallet.list.length) setMineOnly(true);
-    if (!wallet.list.includes(name)) return wallet.toggle(name);
-    const cards = cardsOf(name, wallet.list);
-    wallet.set(wallet.list.filter((w) => w !== name && !cards.includes(w)));
-  };
-  const usedPayments = PAYMENT_NAMES.filter((n) => wallet.list.includes(n) || all.some((o) => o.payments.includes(n)));
 
   return (
     <div className="mx-auto max-w-6xl px-4 pt-10 sm:px-6">
@@ -102,37 +96,15 @@ const Offers = () => {
             <WalletCards className="h-5 w-5" aria-hidden /> How you pay
           </legend>
           <p className="text-base text-muted-foreground">Pick what you have. It stays on this device, and no card numbers are needed.</p>
-          <div className="mt-3 flex flex-wrap gap-2">
-            {usedPayments.map((name) => (
-              <button
-                key={name}
-                type="button"
-                className="chip"
-                aria-pressed={wallet.list.includes(name)}
-                onClick={() => toggleBank(name)}
-              >
-                {name}
-              </button>
-            ))}
-          </div>
-          {usedPayments
-            .filter((name) => wallet.list.includes(name))
-            .map((name) => ({ name, cards: cardChoices(name, query.data?.offers ?? [], wallet.list) }))
-            .filter(({ cards }) => cards.length)
-            .map(({ name, cards }) => (
-              <div key={name} role="group" aria-labelledby={`cards-${name}`} className="mt-4">
-                <p id={`cards-${name}`} className="font-semibold">
-                  Which from {name} do you have?
-                </p>
-                <div className="mt-2 flex flex-wrap gap-2">
-                  {cards.map((card) => (
-                    <button key={card} type="button" className="chip" aria-pressed={wallet.list.includes(card)} onClick={() => wallet.toggle(card)}>
-                      {card.slice(name.length + 1).replace(/^./, (c) => c.toUpperCase())}
-                    </button>
-                  ))}
-                </div>
-              </div>
-            ))}
+          <CardPicker
+            owned={wallet.list}
+            onChange={(next) => {
+              if (!wallet.list.length) setMineOnly(true);
+              wallet.set(next);
+            }}
+            offers={all}
+            cardOffers={query.data?.offers}
+          />
           <label className="mt-3 flex min-h-10 w-fit cursor-pointer items-center gap-2">
             <input type="checkbox" checked={mineOnly} onChange={(e) => setMineOnly(e.target.checked)} className="h-5 w-5 accent-[hsl(var(--primary))]" />
             Only show offers I can use

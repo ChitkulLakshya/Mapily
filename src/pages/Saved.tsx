@@ -69,7 +69,14 @@ const Saved = () => {
   const filters: [Status | undefined, string][] = [[undefined, "All"], ["want", "Want to go"], ["been", "Been"]];
   return (
     <div className="mx-auto max-w-3xl px-4 pt-10 sm:px-6">
-      <h1 className="display text-5xl sm:text-6xl">My list</h1>
+      <div className="flex flex-wrap items-end justify-between gap-x-6 gap-y-2">
+        <h1 className="display text-5xl sm:text-6xl">My list</h1>
+        {all.length > 0 && (
+          <Link to="/together" className="inline-flex min-h-10 items-center font-semibold underline underline-offset-4">
+            Plan with friends
+          </Link>
+        )}
+      </div>
       {all.length ? (
         <>
           <ComingUp />

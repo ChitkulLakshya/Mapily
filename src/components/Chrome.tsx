@@ -1,4 +1,4 @@
-import { Heart, Home, MapPin, Moon, Sun, Ticket } from "lucide-react";
+import { Heart, Home, MapPin, Moon, Sun, Ticket, Users } from "lucide-react";
 import { useTheme } from "next-themes";
 import { Link, NavLink } from "react-router-dom";
 import { CITIES, useCity } from "@/lib/places";
@@ -9,6 +9,7 @@ const LINKS = [
   { to: "/offers", label: "Offers", icon: Ticket },
   { to: "/places", label: "Places", icon: MapPin },
   { to: "/saved", label: "My list", icon: Heart },
+  { to: "/together", label: "Together", icon: Users },
 ];
 
 export const CityPicker = ({ className }: { className?: string }) => {
@@ -61,7 +62,7 @@ export const Header = () => {
 };
 
 export const TabBar = () => (
-  <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-4 border-t bg-background pb-[env(safe-area-inset-bottom)] md:hidden">
+  <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-40 grid grid-cols-5 border-t bg-background pb-[env(safe-area-inset-bottom)] md:hidden">
     {LINKS.map(({ to, label, icon: Icon }) => (
       <NavLink
         key={to}
